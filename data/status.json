@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-11-29T00:22:11.150639Z",
+  "updated_at": "2026-11-29T15:23:05.947699Z",
   "count": 397,
-  "fresh_count": 97,
+  "fresh_count": 94,
   "sources": {
-    "Find a Tender": 2,
+    "Find a Tender": 0,
     "Sell2Wales": 0,
     "Public Contracts Scotland": 38,
     "eTenders Ireland / TED": 53,
-    "Poland / TED": 4
+    "Poland / TED": 3
   },
   "errors": [],
-  "false_positive_removed": 19
+  "false_positive_removed": 17
 }
