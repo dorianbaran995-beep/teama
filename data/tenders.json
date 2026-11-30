@@ -33,7 +33,7 @@
       "website development"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568997",
-    "fetched_at": "2026-11-29T15:22:51.942878Z"
+    "fetched_at": "2026-11-30T01:13:23.172764Z"
   },
   {
     "key": "Public Contracts Scotland:rls-32-NOV568928",
@@ -62,7 +62,7 @@
       "software"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568928",
-    "fetched_at": "2026-11-29T15:22:40.143968Z"
+    "fetched_at": "2026-11-30T01:13:09.332818Z"
   },
   {
     "key": "Public Contracts Scotland:rls-38-NOV568997",
@@ -923,7 +923,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/816280-2026",
-    "fetched_at": "2026-11-29T15:22:53.044604Z"
+    "fetched_at": "2026-11-30T01:13:24.743465Z"
   },
   {
     "key": "eTenders Ireland / TED:764456-2026",
@@ -997,7 +997,7 @@
       "digital service"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568059",
-    "fetched_at": "2026-11-29T15:22:40.149013Z"
+    "fetched_at": "2026-11-30T01:13:09.337154Z"
   },
   {
     "key": "eTenders Ireland / TED:781832-2026",
@@ -1069,7 +1069,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/824857-2026",
-    "fetched_at": "2026-11-29T15:22:53.037850Z"
+    "fetched_at": "2026-11-30T01:13:24.738266Z"
   },
   {
     "key": "Find a Tender:103079-2026",
@@ -1202,7 +1202,63 @@
       "integration"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV569396",
-    "fetched_at": "2026-11-29T15:22:51.940928Z"
+    "fetched_at": "2026-11-30T01:13:23.171097Z"
+  },
+  {
+    "key": "Poland / TED:829394-2026",
+    "id": "829394-2026",
+    "ocid": null,
+    "title": "Poland – Teaching equipment – Doposażenie pracowni w Zespole Szkół Ponadpodstawowych nr 6 w Piotrkowie Trybunalskim.",
+    "buyer": "Zespół Szkół Ponadpodstawowych nr 6 im. Królowej Jadwigi w Piotrkowie Trybunalskim",
+    "description": "Active Polish public procurement notice published through TED.",
+    "source": "Poland / TED",
+    "country": "Poland",
+    "published_at": "2026-11-30T01:00:00Z",
+    "deadline": "2026-12-14T23:00:00Z",
+    "value": null,
+    "currency": "PLN",
+    "cpv": [
+      "39162100",
+      "30200000",
+      "32322000",
+      "39100000",
+      "39162100",
+      "42715000",
+      "32342410",
+      "30200000",
+      "42640000",
+      "42640000",
+      "30190000",
+      "32322000",
+      "48190000",
+      "30230000",
+      "39160000",
+      "39130000",
+      "39112000",
+      "39141300",
+      "37524100",
+      "30200000",
+      "48900000",
+      "39160000",
+      "30200000",
+      "30213300",
+      "30231300",
+      "42341000",
+      "37800000",
+      "39100000",
+      "39130000",
+      "39141300",
+      "39151100"
+    ],
+    "status": "active",
+    "relevance": 53,
+    "matched": [
+      "CPV 30190000",
+      "CPV 30200000",
+      "CPV 48190000"
+    ],
+    "url": "https://ted.europa.eu/en/notice/-/detail/829394-2026",
+    "fetched_at": "2026-11-30T01:13:26.500168Z"
   },
   {
     "key": "eTenders Ireland / TED:766413-2026",
@@ -1422,7 +1478,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/825027-2026",
-    "fetched_at": "2026-11-29T15:22:53.719845Z"
+    "fetched_at": "2026-11-30T01:13:27.448690Z"
   },
   {
     "key": "eTenders Ireland / TED:814242-2026",
@@ -1737,7 +1793,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/814242-2026",
-    "fetched_at": "2026-11-29T15:22:53.047396Z"
+    "fetched_at": "2026-11-30T01:13:24.745594Z"
   },
   {
     "key": "eTenders Ireland / TED:800169-2026",
@@ -1847,7 +1903,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/825956-2026",
-    "fetched_at": "2026-11-29T15:22:53.036178Z"
+    "fetched_at": "2026-11-30T01:13:24.736605Z"
   },
   {
     "key": "eTenders Ireland / TED:791282-2026",
@@ -2905,7 +2961,7 @@
       "cloud"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568180",
-    "fetched_at": "2026-11-29T15:22:40.148614Z"
+    "fetched_at": "2026-11-30T01:13:09.336803Z"
   },
   {
     "key": "eTenders Ireland / TED:806273-2026",
@@ -4934,7 +4990,7 @@
       "database"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568832",
-    "fetched_at": "2026-11-29T15:22:40.145757Z"
+    "fetched_at": "2026-11-30T01:13:09.334365Z"
   },
   {
     "key": "eTenders Ireland / TED:786333-2026",
@@ -5004,6 +5060,42 @@
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/715186-2026",
     "fetched_at": "2026-10-22T21:33:36.165451Z"
+  },
+  {
+    "key": "Poland / TED:831664-2026",
+    "id": "831664-2026",
+    "ocid": null,
+    "title": "Poland – Application service providers – Zakup i wdrożenie systemu finansowo-księgowego",
+    "buyer": "BANKOWY FUNDUSZ GWARANCYJNY",
+    "description": "Active Polish public procurement notice published through TED.",
+    "source": "Poland / TED",
+    "country": "Poland",
+    "published_at": "2026-11-30T01:00:00Z",
+    "deadline": "2026-12-01T00:00:00Z",
+    "value": null,
+    "currency": "PLN",
+    "cpv": [
+      "72416000",
+      "72268000",
+      "72263000",
+      "64227000",
+      "72253200",
+      "72416000",
+      "72268000",
+      "72263000",
+      "64227000",
+      "72253200"
+    ],
+    "status": "active",
+    "relevance": 45,
+    "matched": [
+      "CPV 72253200",
+      "CPV 72263000",
+      "CPV 72268000",
+      "CPV 72416000"
+    ],
+    "url": "https://ted.europa.eu/en/notice/-/detail/831664-2026",
+    "fetched_at": "2026-11-30T01:13:26.503342Z"
   },
   {
     "key": "eTenders Ireland / TED:802020-2026",
@@ -6810,7 +6902,7 @@
       "CPV 72212420"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568387",
-    "fetched_at": "2026-11-29T15:22:40.147762Z"
+    "fetched_at": "2026-11-30T01:13:09.336087Z"
   },
   {
     "key": "Public Contracts Scotland:rls-64-NOV568379",
@@ -6842,7 +6934,7 @@
       "CPV 72212420"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568379",
-    "fetched_at": "2026-11-29T15:22:40.147847Z"
+    "fetched_at": "2026-11-30T01:13:09.336155Z"
   },
   {
     "key": "Find a Tender:108199-2026",
@@ -7814,7 +7906,7 @@
       "CPV 72224000"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568810",
-    "fetched_at": "2026-11-29T15:22:40.146031Z"
+    "fetched_at": "2026-11-30T01:13:09.334590Z"
   },
   {
     "key": "eTenders Ireland / TED:815636-2026",
@@ -7852,7 +7944,7 @@
       "CPV 72910000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/815636-2026",
-    "fetched_at": "2026-11-29T15:22:53.045393Z"
+    "fetched_at": "2026-11-30T01:13:24.743993Z"
   },
   {
     "key": "Public Contracts Scotland:rls-4-NOV568283",
@@ -8527,7 +8619,7 @@
       "hosting"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568283",
-    "fetched_at": "2026-11-29T15:22:51.945314Z"
+    "fetched_at": "2026-11-30T01:13:23.174853Z"
   },
   {
     "key": "Public Contracts Scotland:rls-1-NOV569081",
@@ -8797,7 +8889,7 @@
       "cloud"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV569081",
-    "fetched_at": "2026-11-29T15:22:51.942174Z"
+    "fetched_at": "2026-11-30T01:13:23.172157Z"
   },
   {
     "key": "Find a Tender:106518-2026",
@@ -9472,7 +9564,7 @@
       "software"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568429",
-    "fetched_at": "2026-11-29T15:22:40.147528Z"
+    "fetched_at": "2026-11-30T01:13:09.335861Z"
   },
   {
     "key": "eTenders Ireland / TED:789206-2026",
@@ -9533,7 +9625,7 @@
       "CPV 48813000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/821497-2026",
-    "fetched_at": "2026-11-29T15:22:53.039866Z"
+    "fetched_at": "2026-11-30T01:13:24.739705Z"
   },
   {
     "key": "Public Contracts Scotland:rls-4-NOV569737",
@@ -9560,7 +9652,7 @@
       "website support"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV569737",
-    "fetched_at": "2026-11-29T15:22:51.940180Z"
+    "fetched_at": "2026-11-30T01:13:23.170456Z"
   },
   {
     "key": "Find a Tender:101965-2026",
@@ -10530,7 +10622,7 @@
       "CPV 32520000"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568480",
-    "fetched_at": "2026-11-29T15:22:40.147354Z"
+    "fetched_at": "2026-11-30T01:13:09.335726Z"
   },
   {
     "key": "Find a Tender:096433-2026",
@@ -11492,7 +11584,7 @@
       "website support"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV569404",
-    "fetched_at": "2026-11-29T15:22:51.940794Z"
+    "fetched_at": "2026-11-30T01:13:23.170984Z"
   },
   {
     "key": "Find a Tender:109937-2026",
@@ -11735,7 +11827,7 @@
       "website support"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV569186",
-    "fetched_at": "2026-11-29T15:22:40.143264Z"
+    "fetched_at": "2026-11-30T01:13:09.332200Z"
   },
   {
     "key": "eTenders Ireland / TED:788237-2026",
@@ -11882,7 +11974,7 @@
       "CPV 30200000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/824352-2026",
-    "fetched_at": "2026-11-29T15:22:53.039275Z"
+    "fetched_at": "2026-11-30T01:13:24.739075Z"
   },
   {
     "key": "eTenders Ireland / TED:812212-2026",
@@ -11907,7 +11999,7 @@
       "CPV 72416000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/812212-2026",
-    "fetched_at": "2026-11-29T15:22:53.048424Z"
+    "fetched_at": "2026-11-30T01:13:24.746363Z"
   },
   {
     "key": "eTenders Ireland / TED:812579-2026",
@@ -11981,7 +12073,7 @@
       "CPV 32412000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/827186-2026",
-    "fetched_at": "2026-11-29T15:22:53.038385Z"
+    "fetched_at": "2026-11-30T01:13:24.738694Z"
   },
   {
     "key": "eTenders Ireland / TED:818547-2026",
@@ -12012,7 +12104,34 @@
       "CPV 72242000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/818547-2026",
-    "fetched_at": "2026-11-29T15:22:53.041328Z"
+    "fetched_at": "2026-11-30T01:13:24.741184Z"
+  },
+  {
+    "key": "eTenders Ireland / TED:828407-2026",
+    "id": "828407-2026",
+    "ocid": null,
+    "title": "Ireland – Subscription services – DCU PQQ For the Provision of Subscriptions to a Service Providing Financial Real-time Data and News and Financial Datasets",
+    "buyer": "Education Procurement Service (EPS)",
+    "description": "Active Irish public procurement notice published through TED/eTenders.",
+    "source": "eTenders Ireland / TED",
+    "country": "Ireland",
+    "published_at": "2026-11-30T01:00:00Z",
+    "deadline": "2026-12-17T14:00:00Z",
+    "value": null,
+    "currency": "EUR",
+    "cpv": [
+      "79980000",
+      "72300000",
+      "79980000",
+      "72300000"
+    ],
+    "status": "active",
+    "relevance": 30,
+    "matched": [
+      "CPV 72300000"
+    ],
+    "url": "https://ted.europa.eu/en/notice/-/detail/828407-2026",
+    "fetched_at": "2026-11-30T01:13:24.735208Z"
   },
   {
     "key": "eTenders Ireland / TED:814200-2026",
@@ -12049,7 +12168,7 @@
       "CPV 72253200"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/814200-2026",
-    "fetched_at": "2026-11-29T15:22:53.049365Z"
+    "fetched_at": "2026-11-30T01:13:24.747137Z"
   },
   {
     "key": "Public Contracts Scotland:rls-4-NOV569259",
@@ -12217,7 +12336,7 @@
       "CPV 72221000"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV569259",
-    "fetched_at": "2026-11-29T15:22:51.941807Z"
+    "fetched_at": "2026-11-30T01:13:23.171840Z"
   },
   {
     "key": "Public Contracts Scotland:rls-1-NOV567903",
@@ -13009,7 +13128,7 @@
       "CPV 72000000"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV567903",
-    "fetched_at": "2026-11-29T15:22:51.947051Z"
+    "fetched_at": "2026-11-30T01:13:23.176345Z"
   },
   {
     "key": "Find a Tender:109031-2026",
@@ -13321,7 +13440,7 @@
       "CPV 48000000"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV569002",
-    "fetched_at": "2026-11-29T15:22:40.143679Z"
+    "fetched_at": "2026-11-30T01:13:09.332553Z"
   },
   {
     "key": "Public Contracts Scotland:rls-7-NOV569612",
@@ -13348,7 +13467,7 @@
       "network"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV569612",
-    "fetched_at": "2026-11-29T15:22:40.141760Z"
+    "fetched_at": "2026-11-30T01:13:09.330858Z"
   },
   {
     "key": "Find a Tender:106021-2026",
