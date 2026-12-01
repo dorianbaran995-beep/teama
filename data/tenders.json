@@ -36,35 +36,6 @@
     "fetched_at": "2026-11-30T18:53:37.711294Z"
   },
   {
-    "key": "Public Contracts Scotland:rls-32-NOV568928",
-    "id": "rls-32-NOV568928",
-    "ocid": "ocds-r6ebe6-0000848549",
-    "title": "CeTPD Laboratory Information Management System",
-    "buyer": "University of Dundee",
-    "description": "The Centre for Targeted Protein Degradation (CeTPD) is an academic research center focused on translational chemical biology, currently housing ~60 researchers and technicians across disciplines and experience levels (undergraduate, post graduate students, post-docs, (senior) staff scientists, Principal Investigators). The requirement is a software solution, for all research staff, that provides Laboratory Information Management System (LIMs) capability. This broadly includes scientist electronic lab notebook (across disciplines), reagent inventory and management, compound inventory and management and ideally some capability for processed data databasing and rudimentary visualisation. We are seeking to procure a secure, cloud-based design and Laboratory Information Management System to support collaborative drug discovery workflows. The solution is expected to deliver; - An integrated platform for electronic lab notebooks, reagent inventory management, compound registration and management and ideally data visualisation. - The system must accommodate the needs of scientists in both chemical and biological sciences and their respective workflows. - The system must accommodate that Users may require access relevant to both chemical biological sciences workflows within the same user area. - Seamless integration with existing computational workflows - Seamless integration with third-party applications and/or databases - A secure, stable and scalable cloud deployment which Complies with the University and collaborator cybersecurity, information governance and GDPR requirements Meets with strict performance, reliability and governance standards Meets with the functional and non-functional requirements of the CeTPD (as outlined below) - Improved operational efficiency, regulatory compliance, and scalability to support future growth and evolving scientific needs",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-17T00:00:00Z",
-    "deadline": "2026-12-11T12:00:00Z",
-    "value": 250000.0,
-    "currency": "GBP",
-    "cpv": [
-      "72322000"
-    ],
-    "status": "active",
-    "relevance": 76,
-    "matched": [
-      "CPV 72322000",
-      "cloud",
-      "cybersecurity",
-      "database",
-      "integration",
-      "software"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568928",
-    "fetched_at": "2026-11-30T18:53:18.777622Z"
-  },
-  {
     "key": "Public Contracts Scotland:rls-42-NOV568997",
     "id": "rls-42-NOV568997",
     "ocid": "ocds-r6ebe6-0000838142",
@@ -459,6 +430,81 @@
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568997",
     "fetched_at": "2026-11-18T01:33:42.148140Z"
+  },
+  {
+    "key": "eTenders Ireland / TED:834692-2026",
+    "id": "834692-2026",
+    "ocid": null,
+    "title": "Ireland – Industry specific software development services – TII517 SINGLE SAAS COMMERCIAL PRODUCT PLATFORM FOR AN ENTERPRISE RISK MANAGEMENT SYSTEM – (ERMS)",
+    "buyer": "Transport Infrastructure Ireland (TII)",
+    "description": "Active Irish public procurement notice published through TED/eTenders.",
+    "source": "eTenders Ireland / TED",
+    "country": "Ireland",
+    "published_at": "2026-12-01T01:00:00Z",
+    "deadline": "2027-01-13T12:00:00Z",
+    "value": null,
+    "currency": "EUR",
+    "cpv": [
+      "72212100",
+      "72212170",
+      "72212331",
+      "72212400",
+      "72212422",
+      "72212460",
+      "72212461",
+      "72212462",
+      "72212463",
+      "72212100",
+      "72212170",
+      "72212331",
+      "72212400",
+      "72212422",
+      "72212460",
+      "72212461",
+      "72212462",
+      "72212463"
+    ],
+    "status": "active",
+    "relevance": 71,
+    "matched": [
+      "CPV 72212100",
+      "CPV 72212170",
+      "CPV 72212331",
+      "CPV 72212400",
+      "saas",
+      "software"
+    ],
+    "url": "https://ted.europa.eu/en/notice/-/detail/834692-2026",
+    "fetched_at": "2026-12-01T08:54:06.795290Z"
+  },
+  {
+    "key": "Public Contracts Scotland:rls-32-NOV568928",
+    "id": "rls-32-NOV568928",
+    "ocid": "ocds-r6ebe6-0000848549",
+    "title": "CeTPD Laboratory Information Management System",
+    "buyer": "University of Dundee",
+    "description": "The Centre for Targeted Protein Degradation (CeTPD) is an academic research center focused on translational chemical biology, currently housing ~60 researchers and technicians across disciplines and experience levels (undergraduate, post graduate students, post-docs, (senior) staff scientists, Principal Investigators). The requirement is a software solution, for all research staff, that provides Laboratory Information Management System (LIMs) capability. This broadly includes scientist electronic lab notebook (across disciplines), reagent inventory and management, compound inventory and management and ideally some capability for processed data databasing and rudimentary visualisation. We are seeking to procure a secure, cloud-based design and Laboratory Information Management System to support collaborative drug discovery workflows. The solution is expected to deliver; - An integrated platform for electronic lab notebooks, reagent inventory management, compound registration and management and ideally data visualisation. - The system must accommodate the needs of scientists in both chemical and biological sciences and their respective workflows. - The system must accommodate that Users may require access relevant to both chemical biological sciences workflows within the same user area. - Seamless integration with existing computational workflows - Seamless integration with third-party applications and/or databases - A secure, stable and scalable cloud deployment which Complies with the University and collaborator cybersecurity, information governance and GDPR requirements Meets with strict performance, reliability and governance standards Meets with the functional and non-functional requirements of the CeTPD (as outlined below) - Improved operational efficiency, regulatory compliance, and scalability to support future growth and evolving scientific needs",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-11-17T00:00:00Z",
+    "deadline": "2026-12-11T12:00:00Z",
+    "value": 250000.0,
+    "currency": "GBP",
+    "cpv": [
+      "72322000"
+    ],
+    "status": "active",
+    "relevance": 76,
+    "matched": [
+      "CPV 72322000",
+      "cloud",
+      "cybersecurity",
+      "database",
+      "integration",
+      "software"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568928",
+    "fetched_at": "2026-11-30T18:53:18.777622Z"
   },
   {
     "key": "Public Contracts Scotland:rls-27-NOV568928",
@@ -959,45 +1005,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/816280-2026",
-    "fetched_at": "2026-11-30T18:53:38.533704Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-76-NOV568059",
-    "id": "rls-76-NOV568059",
-    "ocid": "ocds-r6ebe6-0000846370",
-    "title": "Digital Connectivity Programme - 1gb Broadband Install and Service Delivery",
-    "buyer": "North Lanarkshire Council",
-    "description": "North Lanarkshire Council (the âCouncilâ) is undertaking a major digital transformation programme to deliver gigabit capable broadband connectivity to approximately 37,000 Council owned social housing properties across the authority area. The programme is a core component of the Councilâs Digital Connectivity Masterplan and supports wider strategic ambitions including but not limited to: -Inclusive growth, -Tackling digital exclusion, -Improving access to public and digital services, and -Enabling technology enabled living within Council homes The programme reinforces the Councilâs commitment to ensuring that tenants are not disadvantaged by a lack of access to high-quality full-fibre connectivity and recognises that reliable digital connectivity is now an essential utility, underpinning access to employment, education, healthcare, welfare services and community participation.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-04T00:00:00Z",
-    "deadline": "2026-12-08T12:00:00Z",
-    "value": 85450527.0,
-    "currency": "GBP",
-    "cpv": [
-      "32412100",
-      "32412110",
-      "32571000",
-      "45314000",
-      "45314320",
-      "50332000",
-      "64200000",
-      "64227000",
-      "72400000",
-      "72411000",
-      "72420000"
-    ],
-    "status": "active",
-    "relevance": 51,
-    "matched": [
-      "CPV 32412100",
-      "CPV 32412110",
-      "CPV 32571000",
-      "CPV 72400000",
-      "digital service"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568059",
-    "fetched_at": "2026-11-30T18:53:18.783956Z"
+    "fetched_at": "2026-12-01T08:54:06.808282Z"
   },
   {
     "key": "eTenders Ireland / TED:781832-2026",
@@ -1069,7 +1077,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/824857-2026",
-    "fetched_at": "2026-11-30T18:53:38.525858Z"
+    "fetched_at": "2026-12-01T08:54:06.801624Z"
   },
   {
     "key": "Find a Tender:103079-2026",
@@ -1174,37 +1182,6 @@
     "fetched_at": "2026-10-30T12:35:06.230113Z"
   },
   {
-    "key": "Public Contracts Scotland:rls-22-NOV569396",
-    "id": "rls-22-NOV569396",
-    "ocid": "ocds-r6ebe6-0000849183",
-    "title": "Pioneer Catchments: Exploring Options for Climate-Resilient Land and Water Management",
-    "buyer": "Cairngorms National Park Authority",
-    "description": "The Cairngorms National Park Authority seeks a contractor or consortium to deliver this commission in joint collaboration with NatureScotâs Natural Capital Tool (NCT) team, Liverpool John Moores University (LJMU) and Pioneer Catchment Officers. The NCT is the core platform: the contractor will bring established hydrological/water quality tools and expertise to develop a compatible hydrological component for integration within the NCT, initially tested and applied in the Pioneer Catchments, with the intention that other users can subsequently apply the integrated component through the NCT in catchments across Scotland.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-23T00:00:00Z",
-    "deadline": "2026-12-11T10:00:00Z",
-    "value": 151700.0,
-    "currency": "GBP",
-    "cpv": [
-      "71351900",
-      "72212100",
-      "72262000",
-      "73110000",
-      "90700000",
-      "90713000"
-    ],
-    "status": "active",
-    "relevance": 36,
-    "matched": [
-      "CPV 72212100",
-      "CPV 72262000",
-      "integration"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV569396",
-    "fetched_at": "2026-11-30T18:53:37.708920Z"
-  },
-  {
     "key": "Poland / TED:829394-2026",
     "id": "829394-2026",
     "ocid": null,
@@ -1258,7 +1235,7 @@
       "CPV 48190000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/829394-2026",
-    "fetched_at": "2026-11-30T18:53:40.556848Z"
+    "fetched_at": "2026-12-01T08:54:09.621286Z"
   },
   {
     "key": "eTenders Ireland / TED:766413-2026",
@@ -1478,7 +1455,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/825027-2026",
-    "fetched_at": "2026-11-30T18:53:41.396310Z"
+    "fetched_at": "2026-12-01T08:54:11.979799Z"
   },
   {
     "key": "eTenders Ireland / TED:814242-2026",
@@ -1903,7 +1880,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/825956-2026",
-    "fetched_at": "2026-11-30T18:53:38.523724Z"
+    "fetched_at": "2026-12-01T08:54:06.799790Z"
   },
   {
     "key": "eTenders Ireland / TED:791282-2026",
@@ -3017,6 +2994,44 @@
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/795944-2026",
     "fetched_at": "2026-11-23T17:50:42.371688Z"
+  },
+  {
+    "key": "Public Contracts Scotland:rls-76-NOV568059",
+    "id": "rls-76-NOV568059",
+    "ocid": "ocds-r6ebe6-0000846370",
+    "title": "Digital Connectivity Programme - 1gb Broadband Install and Service Delivery",
+    "buyer": "North Lanarkshire Council",
+    "description": "North Lanarkshire Council (the âCouncilâ) is undertaking a major digital transformation programme to deliver gigabit capable broadband connectivity to approximately 37,000 Council owned social housing properties across the authority area. The programme is a core component of the Councilâs Digital Connectivity Masterplan and supports wider strategic ambitions including but not limited to: -Inclusive growth, -Tackling digital exclusion, -Improving access to public and digital services, and -Enabling technology enabled living within Council homes The programme reinforces the Councilâs commitment to ensuring that tenants are not disadvantaged by a lack of access to high-quality full-fibre connectivity and recognises that reliable digital connectivity is now an essential utility, underpinning access to employment, education, healthcare, welfare services and community participation.",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-11-04T00:00:00Z",
+    "deadline": "2026-12-08T12:00:00Z",
+    "value": 85450527.0,
+    "currency": "GBP",
+    "cpv": [
+      "32412100",
+      "32412110",
+      "32571000",
+      "45314000",
+      "45314320",
+      "50332000",
+      "64200000",
+      "64227000",
+      "72400000",
+      "72411000",
+      "72420000"
+    ],
+    "status": "active",
+    "relevance": 51,
+    "matched": [
+      "CPV 32412100",
+      "CPV 32412110",
+      "CPV 32571000",
+      "CPV 72400000",
+      "digital service"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568059",
+    "fetched_at": "2026-11-30T18:53:18.783956Z"
   },
   {
     "key": "Public Contracts Scotland:rls-71-NOV568059",
@@ -4960,78 +4975,6 @@
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568832",
     "fetched_at": "2026-11-30T18:53:18.779842Z"
-  },
-  {
-    "key": "Poland / TED:715186-2026",
-    "id": "715186-2026",
-    "ocid": null,
-    "title": "Poland – Application service providers – Zakup i wdrożenie systemu finansowo-księgowego",
-    "buyer": "BANKOWY FUNDUSZ GWARANCYJNY",
-    "description": "Active Polish public procurement notice published through TED.",
-    "source": "Poland / TED",
-    "country": "Poland",
-    "published_at": "2026-10-16T02:00:00Z",
-    "deadline": "2026-12-01T00:00:00Z",
-    "value": null,
-    "currency": "PLN",
-    "cpv": [
-      "72416000",
-      "72268000",
-      "72263000",
-      "64227000",
-      "72253200",
-      "72416000",
-      "72268000",
-      "72263000",
-      "64227000",
-      "72253200"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 72253200",
-      "CPV 72263000",
-      "CPV 72268000",
-      "CPV 72416000"
-    ],
-    "url": "https://ted.europa.eu/en/notice/-/detail/715186-2026",
-    "fetched_at": "2026-10-22T21:33:36.165451Z"
-  },
-  {
-    "key": "Poland / TED:831664-2026",
-    "id": "831664-2026",
-    "ocid": null,
-    "title": "Poland – Application service providers – Zakup i wdrożenie systemu finansowo-księgowego",
-    "buyer": "BANKOWY FUNDUSZ GWARANCYJNY",
-    "description": "Active Polish public procurement notice published through TED.",
-    "source": "Poland / TED",
-    "country": "Poland",
-    "published_at": "2026-11-30T01:00:00Z",
-    "deadline": "2026-12-01T00:00:00Z",
-    "value": null,
-    "currency": "PLN",
-    "cpv": [
-      "72416000",
-      "72268000",
-      "72263000",
-      "64227000",
-      "72253200",
-      "72416000",
-      "72268000",
-      "72263000",
-      "64227000",
-      "72253200"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 72253200",
-      "CPV 72263000",
-      "CPV 72268000",
-      "CPV 72416000"
-    ],
-    "url": "https://ted.europa.eu/en/notice/-/detail/831664-2026",
-    "fetched_at": "2026-11-30T18:53:40.561255Z"
   },
   {
     "key": "eTenders Ireland / TED:802020-2026",
@@ -7880,7 +7823,7 @@
       "CPV 72910000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/815636-2026",
-    "fetched_at": "2026-11-30T18:53:38.534803Z"
+    "fetched_at": "2026-12-01T08:54:06.808900Z"
   },
   {
     "key": "Public Contracts Scotland:rls-4-NOV568283",
@@ -9615,7 +9558,7 @@
       "CPV 48813000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/821497-2026",
-    "fetched_at": "2026-11-30T18:53:38.527894Z"
+    "fetched_at": "2026-12-01T08:54:06.803634Z"
   },
   {
     "key": "Public Contracts Scotland:rls-4-NOV569737",
@@ -9697,6 +9640,37 @@
     ],
     "url": "https://www.find-tender.service.gov.uk/Notice/101965-2026",
     "fetched_at": "2026-10-30T22:53:52.772923Z"
+  },
+  {
+    "key": "Public Contracts Scotland:rls-22-NOV569396",
+    "id": "rls-22-NOV569396",
+    "ocid": "ocds-r6ebe6-0000849183",
+    "title": "Pioneer Catchments: Exploring Options for Climate-Resilient Land and Water Management",
+    "buyer": "Cairngorms National Park Authority",
+    "description": "The Cairngorms National Park Authority seeks a contractor or consortium to deliver this commission in joint collaboration with NatureScotâs Natural Capital Tool (NCT) team, Liverpool John Moores University (LJMU) and Pioneer Catchment Officers. The NCT is the core platform: the contractor will bring established hydrological/water quality tools and expertise to develop a compatible hydrological component for integration within the NCT, initially tested and applied in the Pioneer Catchments, with the intention that other users can subsequently apply the integrated component through the NCT in catchments across Scotland.",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-11-23T00:00:00Z",
+    "deadline": "2026-12-11T10:00:00Z",
+    "value": 151700.0,
+    "currency": "GBP",
+    "cpv": [
+      "71351900",
+      "72212100",
+      "72262000",
+      "73110000",
+      "90700000",
+      "90713000"
+    ],
+    "status": "active",
+    "relevance": 36,
+    "matched": [
+      "CPV 72212100",
+      "CPV 72262000",
+      "integration"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV569396",
+    "fetched_at": "2026-11-30T18:53:37.708920Z"
   },
   {
     "key": "Public Contracts Scotland:rls-16-NOV569396",
@@ -11996,7 +11970,7 @@
       "CPV 30200000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/824352-2026",
-    "fetched_at": "2026-11-30T18:53:38.527013Z"
+    "fetched_at": "2026-12-01T08:54:06.802769Z"
   },
   {
     "key": "eTenders Ireland / TED:812212-2026",
@@ -12095,7 +12069,7 @@
       "CPV 32412000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/827186-2026",
-    "fetched_at": "2026-11-30T18:53:38.526149Z"
+    "fetched_at": "2026-12-01T08:54:06.802159Z"
   },
   {
     "key": "eTenders Ireland / TED:818547-2026",
@@ -12126,7 +12100,7 @@
       "CPV 72242000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/818547-2026",
-    "fetched_at": "2026-11-30T18:53:38.529713Z"
+    "fetched_at": "2026-12-01T08:54:06.805491Z"
   },
   {
     "key": "eTenders Ireland / TED:828407-2026",
@@ -12153,7 +12127,7 @@
       "CPV 72300000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/828407-2026",
-    "fetched_at": "2026-11-30T18:53:38.520624Z"
+    "fetched_at": "2026-12-01T08:54:06.798098Z"
   },
   {
     "key": "eTenders Ireland / TED:814200-2026",
@@ -13201,6 +13175,39 @@
     "fetched_at": "2026-11-30T18:53:37.716478Z"
   },
   {
+    "key": "eTenders Ireland / TED:832617-2026",
+    "id": "832617-2026",
+    "ocid": null,
+    "title": "Ireland – Real estate services – Single Party Framework Agreement for Compulsory Purchase Order (CPO) Advisory Services, Land / Property Valuation Services and Strategic Land Acquisition Advisory Services",
+    "buyer": "Drogheda Port Company_589",
+    "description": "Active Irish public procurement notice published through TED/eTenders.",
+    "source": "eTenders Ireland / TED",
+    "country": "Ireland",
+    "published_at": "2026-12-01T01:00:00Z",
+    "deadline": "2026-12-11T12:00:00Z",
+    "value": null,
+    "currency": "EUR",
+    "cpv": [
+      "70000000",
+      "70000000",
+      "70332300",
+      "98362000",
+      "70332100",
+      "70330000",
+      "71540000",
+      "72224000",
+      "70122200",
+      "70121000"
+    ],
+    "status": "active",
+    "relevance": 25,
+    "matched": [
+      "CPV 72224000"
+    ],
+    "url": "https://ted.europa.eu/en/notice/-/detail/832617-2026",
+    "fetched_at": "2026-12-01T08:54:06.795609Z"
+  },
+  {
     "key": "Find a Tender:109031-2026",
     "id": "109031-2026",
     "ocid": "ocds-h6vhtk-07bdfb",
@@ -13513,33 +13520,6 @@
     "fetched_at": "2026-11-30T18:53:18.777275Z"
   },
   {
-    "key": "Public Contracts Scotland:rls-7-NOV569612",
-    "id": "rls-7-NOV569612",
-    "ocid": "ocds-r6ebe6-0000849509",
-    "title": "Island Sustainable Travel Masterplans",
-    "buyer": "Argyll and Bute Council",
-    "description": "This commission is to produce a series of STAG based sustainable travel masterplans for identified island communities within Argyll and Bute. The masterplans must utilise a robust STAG based appraisal approach, building a robust body of evidence and data to identify opportunities where walking, wheeling and cycling infrastructure interventions and improving access to existing public transport provision could be implemented to create a safe and coherent sustainable travel network.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-26T00:00:00Z",
-    "deadline": "2027-01-08T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "71311200",
-      "73210000",
-      "79415200"
-    ],
-    "status": "active",
-    "relevance": 12,
-    "matched": [
-      "infrastructure",
-      "network"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV569612",
-    "fetched_at": "2026-11-30T18:53:18.774840Z"
-  },
-  {
     "key": "Find a Tender:106021-2026",
     "id": "106021-2026",
     "ocid": "ocds-h6vhtk-06df9f",
@@ -13568,6 +13548,31 @@
     "fetched_at": "2026-11-12T01:24:56.035240Z"
   },
   {
+    "key": "eTenders Ireland / TED:834785-2026",
+    "id": "834785-2026",
+    "ocid": null,
+    "title": "Ireland – Installation services (except software) – cft: CASWS CAT3 CA and Electrical Works at St Louis Secondary School, Carrickmacross, Co Monaghan",
+    "buyer": "St. Louis Secondary School (Carrickmacross)",
+    "description": "Active Irish public procurement notice published through TED/eTenders.",
+    "source": "eTenders Ireland / TED",
+    "country": "Ireland",
+    "published_at": "2026-12-01T01:00:00Z",
+    "deadline": "2026-12-11T12:00:00Z",
+    "value": null,
+    "currency": "EUR",
+    "cpv": [
+      "51000000",
+      "51000000"
+    ],
+    "status": "active",
+    "relevance": 13,
+    "matched": [
+      "software"
+    ],
+    "url": "https://ted.europa.eu/en/notice/-/detail/834785-2026",
+    "fetched_at": "2026-12-01T08:54:06.796985Z"
+  },
+  {
     "key": "Public Contracts Scotland:rls-2-NOV569822",
     "id": "rls-2-NOV569822",
     "ocid": "ocds-r6ebe6-0000849760",
@@ -13590,6 +13595,33 @@
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV569822",
     "fetched_at": "2026-11-30T18:53:37.706992Z"
+  },
+  {
+    "key": "Public Contracts Scotland:rls-7-NOV569612",
+    "id": "rls-7-NOV569612",
+    "ocid": "ocds-r6ebe6-0000849509",
+    "title": "Island Sustainable Travel Masterplans",
+    "buyer": "Argyll and Bute Council",
+    "description": "This commission is to produce a series of STAG based sustainable travel masterplans for identified island communities within Argyll and Bute. The masterplans must utilise a robust STAG based appraisal approach, building a robust body of evidence and data to identify opportunities where walking, wheeling and cycling infrastructure interventions and improving access to existing public transport provision could be implemented to create a safe and coherent sustainable travel network.",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-11-26T00:00:00Z",
+    "deadline": "2027-01-08T12:00:00Z",
+    "value": null,
+    "currency": null,
+    "cpv": [
+      "71311200",
+      "73210000",
+      "79415200"
+    ],
+    "status": "active",
+    "relevance": 12,
+    "matched": [
+      "infrastructure",
+      "network"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV569612",
+    "fetched_at": "2026-11-30T18:53:18.774840Z"
   },
   {
     "key": "Find a Tender:111990-2026",
