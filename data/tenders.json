@@ -475,7 +475,37 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/834692-2026",
-    "fetched_at": "2026-12-01T08:54:06.795290Z"
+    "fetched_at": "2026-12-02T15:32:36.261533Z"
+  },
+  {
+    "key": "Public Contracts Scotland:rls-11-DEC569850",
+    "id": "rls-11-DEC569850",
+    "ocid": "ocds-r6ebe6-0000849812",
+    "title": "Procurement, Installation and Integration of Digital Infrastructure for an Asset Integrity Test & Demonstration Facility",
+    "buyer": "Net Zero Technology Centre Limited",
+    "description": "The Net Zero Technology Centre (NZTC) invites tenders for the procurement, supply, installation, configuration, integration, testing, commissioning and handover of the Zone 3 digital infrastructure for the Asset Integrity Test & Demonstration Centre (AITC) at the Technology Testing Hub, Bridge of Don, Aberdeen. The successful Supplier will deliver a complete operational digital platform supporting industrial connectivity, data acquisition, edge processing, secure data storage, visualisation, data export and remote collaboration. The scope includes implementation engineering, supply of hardware, software, licences, cabling and associated equipment, installation and configuration, networking, cybersecurity, integration with defined Zone 1 and Zone 2 interfaces, testing, commissioning, documentation, familiarisation and handover. Zone 1 and Zone 2 process equipment, local controls and protective functions are excluded except for the expressly defined digital interfaces.",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-01T00:00:00Z",
+    "deadline": "2026-12-18T16:00:00Z",
+    "value": 50000.0,
+    "currency": "GBP",
+    "cpv": [
+      "32424000"
+    ],
+    "status": "active",
+    "relevance": 82,
+    "matched": [
+      "CPV 32424000",
+      "cybersecurity",
+      "digital platform",
+      "infrastructure",
+      "integration",
+      "network",
+      "software"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC569850",
+    "fetched_at": "2026-12-02T15:32:35.194609Z"
   },
   {
     "key": "Public Contracts Scotland:rls-32-NOV568928",
@@ -1077,7 +1107,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/824857-2026",
-    "fetched_at": "2026-12-01T08:54:06.801624Z"
+    "fetched_at": "2026-12-02T15:32:36.267910Z"
   },
   {
     "key": "Find a Tender:103079-2026",
@@ -1235,46 +1265,7 @@
       "CPV 48190000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/829394-2026",
-    "fetched_at": "2026-12-01T08:54:09.621286Z"
-  },
-  {
-    "key": "eTenders Ireland / TED:766413-2026",
-    "id": "766413-2026",
-    "ocid": null,
-    "title": "Ireland – IT services: consulting, software development, Internet and support – Tender No 20 SIEM-SOC Solution 2026",
-    "buyer": "The Irish Air Navigation Service",
-    "description": "Active Irish public procurement notice published through TED/eTenders.",
-    "source": "eTenders Ireland / TED",
-    "country": "Ireland",
-    "published_at": "2026-11-04T01:00:00Z",
-    "deadline": "2026-12-01T12:00:00Z",
-    "value": null,
-    "currency": "EUR",
-    "cpv": [
-      "72000000",
-      "72300000",
-      "72700000",
-      "72600000",
-      "72500000",
-      "72800000",
-      "72000000",
-      "72300000",
-      "72700000",
-      "72600000",
-      "72500000",
-      "72800000"
-    ],
-    "status": "active",
-    "relevance": 58,
-    "matched": [
-      "CPV 72000000",
-      "CPV 72300000",
-      "CPV 72600000",
-      "CPV 72700000",
-      "software"
-    ],
-    "url": "https://ted.europa.eu/en/notice/-/detail/766413-2026",
-    "fetched_at": "2026-11-11T13:56:27.698058Z"
+    "fetched_at": "2026-12-02T15:32:52.326296Z"
   },
   {
     "key": "Poland / TED:791015-2026",
@@ -1455,7 +1446,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/825027-2026",
-    "fetched_at": "2026-12-01T08:54:11.979799Z"
+    "fetched_at": "2026-12-02T15:32:53.353444Z"
   },
   {
     "key": "eTenders Ireland / TED:814242-2026",
@@ -1805,6 +1796,43 @@
     "fetched_at": "2026-11-25T17:00:43.976569Z"
   },
   {
+    "key": "eTenders Ireland / TED:837825-2026",
+    "id": "837825-2026",
+    "ocid": null,
+    "title": "Ireland – IT services: consulting, software development, Internet and support – P21360 Advanced Video Analysis",
+    "buyer": "daa plc",
+    "description": "Active Irish public procurement notice published through TED/eTenders.",
+    "source": "eTenders Ireland / TED",
+    "country": "Ireland",
+    "published_at": "2026-12-02T01:00:00Z",
+    "deadline": "2026-12-14T12:00:00Z",
+    "value": null,
+    "currency": "EUR",
+    "cpv": [
+      "72000000",
+      "48730000",
+      "48700000",
+      "48900000",
+      "32323500",
+      "72000000",
+      "48730000",
+      "48700000",
+      "48900000",
+      "32323500"
+    ],
+    "status": "active",
+    "relevance": 58,
+    "matched": [
+      "CPV 48700000",
+      "CPV 48730000",
+      "CPV 48900000",
+      "CPV 72000000",
+      "software"
+    ],
+    "url": "https://ted.europa.eu/en/notice/-/detail/837825-2026",
+    "fetched_at": "2026-12-02T15:32:36.258882Z"
+  },
+  {
     "key": "eTenders Ireland / TED:807168-2026",
     "id": "807168-2026",
     "ocid": null,
@@ -1880,7 +1908,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/825956-2026",
-    "fetched_at": "2026-12-01T08:54:06.799790Z"
+    "fetched_at": "2026-12-02T15:32:36.266146Z"
   },
   {
     "key": "eTenders Ireland / TED:791282-2026",
@@ -1926,33 +1954,6 @@
     "fetched_at": "2026-11-20T01:08:39.755841Z"
   },
   {
-    "key": "eTenders Ireland / TED:793287-2026",
-    "id": "793287-2026",
-    "ocid": null,
-    "title": "Ireland – IT services: consulting, software development, Internet and support – Provision of SkyKick Cloud Backup and Recovery Subscriptions for Tailte Éireann",
-    "buyer": "Tailte Éireann",
-    "description": "Active Irish public procurement notice published through TED/eTenders.",
-    "source": "eTenders Ireland / TED",
-    "country": "Ireland",
-    "published_at": "2026-11-16T01:00:00Z",
-    "deadline": "2026-12-01T13:00:00Z",
-    "value": null,
-    "currency": "EUR",
-    "cpv": [
-      "72000000",
-      "72000000"
-    ],
-    "status": "active",
-    "relevance": 56,
-    "matched": [
-      "CPV 72000000",
-      "cloud",
-      "software"
-    ],
-    "url": "https://ted.europa.eu/en/notice/-/detail/793287-2026",
-    "fetched_at": "2026-11-22T14:25:01.808615Z"
-  },
-  {
     "key": "eTenders Ireland / TED:791412-2026",
     "id": "791412-2026",
     "ocid": null,
@@ -1978,6 +1979,34 @@
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/791412-2026",
     "fetched_at": "2026-11-20T01:08:39.756045Z"
+  },
+  {
+    "key": "eTenders Ireland / TED:836778-2026",
+    "id": "836778-2026",
+    "ocid": null,
+    "title": "Belgium, Latvia, Germany, France, Romania, Denmark, Spain, Italy, Ireland, Luxembourg, Slovakia, Hungary, Malta, Netherlands, Greece, Austria, Slovenia, Estonia, Portugal – IT services: consulting, software development, Internet and support – Development, Implementation, Maintenance and Operation of financial IT Systems",
+    "buyer": "European Commission, DG BUDG - Budget EP - European Parliament European External Action Service (EEAS) The General Secretariat of the Council of the European Union Agence Exécutive du Conseil Européen de la Recherche European Innovation Council and SMEs Executive Agency (EISMEA) European Research Executive Agency (REA) Health and Digital Executive Agency (HaDEA) Agency for Support for BEREC (BEREC Office) Authority for Anti-Money Laundering and Countering the Financing of Terrorism Circular Bio-based Europe Joint Undertaking Community Plant Variety Office Europe's Rail Joint Undertaking European Cybersecurity Industrial, Technology and Research Competence Centre European Defence Agency European Environment Agency (EEA) European Fisheries Control Agency (EFCA) European Food Safety Authority European Foundation for the Improvement of Living and Working Conditions European High-Performance Computing Joint Undertaking European Labour Authority (ELA) European Public Prosecutor’s Office European Schools European Securities and Markets Authority European Union Agency For Law Enforcement Training European Union Agency for Asylum European Union Agency for Criminal Justice Cooperation (Eurojust) European Union Agency for Cybersecurity (ENISA) European Union Agency for Fundamental Rights European Union Agency for Law Enforcement Cooperation European Union Agency for Railways European Union Agency for the Cooperation of Energy Regulators European Union Agency for the Operational Management of Large-Scale IT Systems in the Area of Freedom, Security and Justice (eu-LISA) European Union Drugs Agency Global Health EDCTP3 Joint Undertaking Innovative Health Initiative Joint Undertaking (IHI JU) Single Resolution Board (SRB) Committee of the Regions of the European Union European Economic and Social Committee",
+    "description": "Active Irish public procurement notice published through TED/eTenders.",
+    "source": "eTenders Ireland / TED",
+    "country": "Ireland",
+    "published_at": "2026-12-02T01:00:00Z",
+    "deadline": "2026-12-03T22:59:59Z",
+    "value": null,
+    "currency": "EUR",
+    "cpv": [
+      "72000000",
+      "72000000",
+      "72000000"
+    ],
+    "status": "active",
+    "relevance": 54,
+    "matched": [
+      "CPV 72000000",
+      "it system",
+      "software"
+    ],
+    "url": "https://ted.europa.eu/en/notice/-/detail/836778-2026",
+    "fetched_at": "2026-12-02T15:32:36.257818Z"
   },
   {
     "key": "Find a Tender:105246-2026",
@@ -2908,38 +2937,6 @@
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568180",
     "fetched_at": "2026-11-30T18:53:18.783450Z"
-  },
-  {
-    "key": "eTenders Ireland / TED:806273-2026",
-    "id": "806273-2026",
-    "ocid": null,
-    "title": "Ireland – Computer network services – Schools Customer Premise Equipment, Support and Associated Services",
-    "buyer": "Asiera CLG",
-    "description": "Active Irish public procurement notice published through TED/eTenders.",
-    "source": "eTenders Ireland / TED",
-    "country": "Ireland",
-    "published_at": "2026-11-19T01:00:00Z",
-    "deadline": "2026-12-01T14:00:00Z",
-    "value": null,
-    "currency": "EUR",
-    "cpv": [
-      "72700000",
-      "72315000",
-      "32420000",
-      "72700000",
-      "72315000",
-      "32420000"
-    ],
-    "status": "active",
-    "relevance": 51,
-    "matched": [
-      "CPV 32420000",
-      "CPV 72315000",
-      "CPV 72700000",
-      "network"
-    ],
-    "url": "https://ted.europa.eu/en/notice/-/detail/806273-2026",
-    "fetched_at": "2026-11-26T16:42:13.448813Z"
   },
   {
     "key": "eTenders Ireland / TED:795944-2026",
@@ -9558,7 +9555,31 @@
       "CPV 48813000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/821497-2026",
-    "fetched_at": "2026-12-01T08:54:06.803634Z"
+    "fetched_at": "2026-12-02T15:32:36.269804Z"
+  },
+  {
+    "key": "Find a Tender:114212-2026",
+    "id": "114212-2026",
+    "ocid": "ocds-h6vhtk-07c946",
+    "title": "Microsoft Licenses",
+    "buyer": "The City of Liverpool College",
+    "description": "The supply of Microsoft licenses to The City of Liverpool College, procured via a direct award through the Chest agreement framework via desktop exercise.",
+    "source": "Find a Tender",
+    "country": "United Kingdom",
+    "published_at": "2026-12-02T14:51:51Z",
+    "deadline": "2026-12-03T00:00:00Z",
+    "value": null,
+    "currency": null,
+    "cpv": [
+      "48218000"
+    ],
+    "status": "active",
+    "relevance": 25,
+    "matched": [
+      "CPV 48218000"
+    ],
+    "url": "https://www.find-tender.service.gov.uk/Notice/114212-2026",
+    "fetched_at": "2026-12-02T15:31:44.671319Z"
   },
   {
     "key": "Public Contracts Scotland:rls-4-NOV569737",
@@ -10645,6 +10666,53 @@
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568480",
     "fetched_at": "2026-11-30T18:53:18.781827Z"
+  },
+  {
+    "key": "eTenders Ireland / TED:838195-2026",
+    "id": "838195-2026",
+    "ocid": null,
+    "title": "Ireland – Psychiatrist or psychologist services – RFT for the provision of a Mental Health and Disability Needs Analysis of the Prison Population",
+    "buyer": "Irish Prison Service",
+    "description": "Active Irish public procurement notice published through TED/eTenders.",
+    "source": "eTenders Ireland / TED",
+    "country": "Ireland",
+    "published_at": "2026-12-02T01:00:00Z",
+    "deadline": "2026-12-28T12:00:00Z",
+    "value": null,
+    "currency": "EUR",
+    "cpv": [
+      "85121270",
+      "79315000",
+      "73110000",
+      "73210000",
+      "85312320",
+      "85323000",
+      "72316000",
+      "80300000",
+      "85121270",
+      "85121270",
+      "79315000",
+      "73110000",
+      "73210000",
+      "85312320",
+      "85323000",
+      "72316000",
+      "80300000",
+      "79315000",
+      "73110000",
+      "73210000",
+      "85312320",
+      "85323000",
+      "72316000",
+      "80300000"
+    ],
+    "status": "active",
+    "relevance": 35,
+    "matched": [
+      "CPV 72316000"
+    ],
+    "url": "https://ted.europa.eu/en/notice/-/detail/838195-2026",
+    "fetched_at": "2026-12-02T15:32:36.257665Z"
   },
   {
     "key": "Find a Tender:096433-2026",
@@ -11826,63 +11894,6 @@
     "fetched_at": "2026-11-30T18:53:18.776751Z"
   },
   {
-    "key": "eTenders Ireland / TED:788237-2026",
-    "id": "788237-2026",
-    "ocid": null,
-    "title": "Ireland – Electrical machinery, apparatus, equipment and consumables; lighting – Dublin City Council Multi-Party Framework Agreement for the provision of Electrical Wholesale Goods and Equipment",
-    "buyer": "Dublin City Council",
-    "description": "Active Irish public procurement notice published through TED/eTenders.",
-    "source": "eTenders Ireland / TED",
-    "country": "Ireland",
-    "published_at": "2026-11-12T01:00:00Z",
-    "deadline": "2026-12-01T12:00:00Z",
-    "value": null,
-    "currency": "EUR",
-    "cpv": [
-      "31000000",
-      "31500000",
-      "31527200",
-      "31527260",
-      "42992000",
-      "31680000",
-      "31681000",
-      "31681400",
-      "31300000",
-      "31681410",
-      "31200000",
-      "31214500",
-      "31211100",
-      "31530000",
-      "31520000",
-      "31600000",
-      "32581110",
-      "31000000",
-      "31500000",
-      "31527200",
-      "31527260",
-      "42992000",
-      "31680000",
-      "31681000",
-      "31681400",
-      "31300000",
-      "31681410",
-      "31200000",
-      "31214500",
-      "31211100",
-      "31530000",
-      "31520000",
-      "31600000",
-      "32581110"
-    ],
-    "status": "active",
-    "relevance": 30,
-    "matched": [
-      "CPV 32581110"
-    ],
-    "url": "https://ted.europa.eu/en/notice/-/detail/788237-2026",
-    "fetched_at": "2026-11-18T15:29:21.646318Z"
-  },
-  {
     "key": "eTenders Ireland / TED:756046-2026",
     "id": "756046-2026",
     "ocid": null,
@@ -11970,7 +11981,7 @@
       "CPV 30200000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/824352-2026",
-    "fetched_at": "2026-12-01T08:54:06.802769Z"
+    "fetched_at": "2026-12-02T15:32:36.268836Z"
   },
   {
     "key": "eTenders Ireland / TED:812212-2026",
@@ -12069,7 +12080,7 @@
       "CPV 32412000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/827186-2026",
-    "fetched_at": "2026-12-01T08:54:06.802159Z"
+    "fetched_at": "2026-12-02T15:32:36.268435Z"
   },
   {
     "key": "eTenders Ireland / TED:818547-2026",
@@ -12100,7 +12111,7 @@
       "CPV 72242000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/818547-2026",
-    "fetched_at": "2026-12-01T08:54:06.805491Z"
+    "fetched_at": "2026-12-02T15:32:36.271115Z"
   },
   {
     "key": "eTenders Ireland / TED:828407-2026",
@@ -12127,7 +12138,60 @@
       "CPV 72300000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/828407-2026",
-    "fetched_at": "2026-12-01T08:54:06.798098Z"
+    "fetched_at": "2026-12-02T15:32:36.263617Z"
+  },
+  {
+    "key": "eTenders Ireland / TED:838575-2026",
+    "id": "838575-2026",
+    "ocid": null,
+    "title": "Ireland – Technical services – The National College of Art and Design Request for Tender for Consultancy Services - Expert Technical Consultancy Services.",
+    "buyer": "National College of Art and Design ( NCAD )",
+    "description": "Active Irish public procurement notice published through TED/eTenders.",
+    "source": "eTenders Ireland / TED",
+    "country": "Ireland",
+    "published_at": "2026-12-02T01:00:00Z",
+    "deadline": "2026-12-18T12:00:00Z",
+    "value": null,
+    "currency": "EUR",
+    "cpv": [
+      "71356000",
+      "71621000",
+      "71356400",
+      "71356100",
+      "71356300",
+      "71600000",
+      "72220000",
+      "71632000",
+      "80531000",
+      "80531200",
+      "38970000",
+      "80210000",
+      "73220000",
+      "73200000",
+      "73000000",
+      "71356000",
+      "71621000",
+      "71356400",
+      "71356100",
+      "71356300",
+      "71600000",
+      "72220000",
+      "71632000",
+      "80531000",
+      "80531200",
+      "38970000",
+      "80210000",
+      "73220000",
+      "73200000",
+      "73000000"
+    ],
+    "status": "active",
+    "relevance": 30,
+    "matched": [
+      "CPV 72220000"
+    ],
+    "url": "https://ted.europa.eu/en/notice/-/detail/838575-2026",
+    "fetched_at": "2026-12-02T15:32:36.258081Z"
   },
   {
     "key": "eTenders Ireland / TED:814200-2026",
@@ -12165,198 +12229,6 @@
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/814200-2026",
     "fetched_at": "2026-11-30T18:53:38.539858Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-4-NOV569259",
-    "id": "rls-4-NOV569259",
-    "ocid": "ocds-r6ebe6-0000849061",
-    "title": "Compulsory Purchase Compensation Research",
-    "buyer": "Scottish Government",
-    "description": "Compulsory Purchase Compensation Research",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-20T00:00:00Z",
-    "deadline": "2026-12-01T12:00:00Z",
-    "value": 36693.33,
-    "currency": "GBP",
-    "cpv": [
-      "72221000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72221000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV569259",
-    "fetched_at": "2026-11-20T15:14:24.427194Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-7-NOV569259",
-    "id": "rls-7-NOV569259",
-    "ocid": "ocds-r6ebe6-0000849061",
-    "title": "Compulsory Purchase Compensation Research",
-    "buyer": "Scottish Government",
-    "description": "Compulsory Purchase Compensation Research",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-20T00:00:00Z",
-    "deadline": "2026-12-01T12:00:00Z",
-    "value": 36693.33,
-    "currency": "GBP",
-    "cpv": [
-      "72221000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72221000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV569259",
-    "fetched_at": "2026-11-23T00:08:18.002849Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-15-NOV569259",
-    "id": "rls-15-NOV569259",
-    "ocid": "ocds-r6ebe6-0000849061",
-    "title": "Compulsory Purchase Compensation Research",
-    "buyer": "Scottish Government",
-    "description": "Compulsory Purchase Compensation Research",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-20T00:00:00Z",
-    "deadline": "2026-12-01T12:00:00Z",
-    "value": 36693.33,
-    "currency": "GBP",
-    "cpv": [
-      "72221000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72221000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV569259",
-    "fetched_at": "2026-11-24T04:15:10.514275Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-19-NOV569259",
-    "id": "rls-19-NOV569259",
-    "ocid": "ocds-r6ebe6-0000849061",
-    "title": "Compulsory Purchase Compensation Research",
-    "buyer": "Scottish Government",
-    "description": "Compulsory Purchase Compensation Research",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-20T00:00:00Z",
-    "deadline": "2026-12-01T12:00:00Z",
-    "value": 36693.33,
-    "currency": "GBP",
-    "cpv": [
-      "72221000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72221000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV569259",
-    "fetched_at": "2026-11-25T02:58:56.795343Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-21-NOV569259",
-    "id": "rls-21-NOV569259",
-    "ocid": "ocds-r6ebe6-0000849061",
-    "title": "Compulsory Purchase Compensation Research",
-    "buyer": "Scottish Government",
-    "description": "Compulsory Purchase Compensation Research",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-20T00:00:00Z",
-    "deadline": "2026-12-01T12:00:00Z",
-    "value": 36693.33,
-    "currency": "GBP",
-    "cpv": [
-      "72221000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72221000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV569259",
-    "fetched_at": "2026-11-26T02:07:01.892078Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-24-NOV569259",
-    "id": "rls-24-NOV569259",
-    "ocid": "ocds-r6ebe6-0000849061",
-    "title": "Compulsory Purchase Compensation Research",
-    "buyer": "Scottish Government",
-    "description": "Compulsory Purchase Compensation Research",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-20T00:00:00Z",
-    "deadline": "2026-12-01T12:00:00Z",
-    "value": 36693.33,
-    "currency": "GBP",
-    "cpv": [
-      "72221000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72221000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV569259",
-    "fetched_at": "2026-11-27T02:06:11.895832Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-28-NOV569259",
-    "id": "rls-28-NOV569259",
-    "ocid": "ocds-r6ebe6-0000849061",
-    "title": "Compulsory Purchase Compensation Research",
-    "buyer": "Scottish Government",
-    "description": "Compulsory Purchase Compensation Research",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-20T00:00:00Z",
-    "deadline": "2026-12-01T12:00:00Z",
-    "value": 36693.33,
-    "currency": "GBP",
-    "cpv": [
-      "72221000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72221000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV569259",
-    "fetched_at": "2026-11-30T01:13:23.171840Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-34-NOV569259",
-    "id": "rls-34-NOV569259",
-    "ocid": "ocds-r6ebe6-0000849061",
-    "title": "Compulsory Purchase Compensation Research",
-    "buyer": "Scottish Government",
-    "description": "Compulsory Purchase Compensation Research",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-20T00:00:00Z",
-    "deadline": "2026-12-01T12:00:00Z",
-    "value": 36693.33,
-    "currency": "GBP",
-    "cpv": [
-      "72221000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72221000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV569259",
-    "fetched_at": "2026-11-30T18:53:37.710003Z"
   },
   {
     "key": "Public Contracts Scotland:rls-1-NOV567903",
@@ -13205,7 +13077,7 @@
       "CPV 72224000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/832617-2026",
-    "fetched_at": "2026-12-01T08:54:06.795609Z"
+    "fetched_at": "2026-12-02T15:32:36.261850Z"
   },
   {
     "key": "Find a Tender:109031-2026",
@@ -13570,7 +13442,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/834785-2026",
-    "fetched_at": "2026-12-01T08:54:06.796985Z"
+    "fetched_at": "2026-12-02T15:32:36.263245Z"
   },
   {
     "key": "Public Contracts Scotland:rls-2-NOV569822",
