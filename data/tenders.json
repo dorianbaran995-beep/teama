@@ -475,7 +475,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/834692-2026",
-    "fetched_at": "2026-12-02T15:32:36.261533Z"
+    "fetched_at": "2026-12-03T20:07:56.995553Z"
   },
   {
     "key": "Public Contracts Scotland:rls-11-DEC569850",
@@ -506,6 +506,36 @@
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC569850",
     "fetched_at": "2026-12-02T15:32:35.194609Z"
+  },
+  {
+    "key": "Public Contracts Scotland:rls-18-DEC569850",
+    "id": "rls-18-DEC569850",
+    "ocid": "ocds-r6ebe6-0000849812",
+    "title": "Procurement, Installation and Integration of Digital Infrastructure for an Asset Integrity Test & Demonstration Facility",
+    "buyer": "Net Zero Technology Centre Limited",
+    "description": "The Net Zero Technology Centre (NZTC) invites tenders for the procurement, supply, installation, configuration, integration, testing, commissioning and handover of the Zone 3 digital infrastructure for the Asset Integrity Test & Demonstration Centre (AITC) at the Technology Testing Hub, Bridge of Don, Aberdeen. The successful Supplier will deliver a complete operational digital platform supporting industrial connectivity, data acquisition, edge processing, secure data storage, visualisation, data export and remote collaboration. The scope includes implementation engineering, supply of hardware, software, licences, cabling and associated equipment, installation and configuration, networking, cybersecurity, integration with defined Zone 1 and Zone 2 interfaces, testing, commissioning, documentation, familiarisation and handover. Zone 1 and Zone 2 process equipment, local controls and protective functions are excluded except for the expressly defined digital interfaces.",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-01T00:00:00Z",
+    "deadline": "2026-12-18T16:00:00Z",
+    "value": 50000.0,
+    "currency": "GBP",
+    "cpv": [
+      "32424000"
+    ],
+    "status": "active",
+    "relevance": 82,
+    "matched": [
+      "CPV 32424000",
+      "cybersecurity",
+      "digital platform",
+      "infrastructure",
+      "integration",
+      "network",
+      "software"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC569850",
+    "fetched_at": "2026-12-03T20:07:55.284304Z"
   },
   {
     "key": "Public Contracts Scotland:rls-32-NOV568928",
@@ -914,42 +944,6 @@
     "fetched_at": "2026-11-17T15:48:17.051439Z"
   },
   {
-    "key": "eTenders Ireland / TED:795601-2026",
-    "id": "795601-2026",
-    "ocid": null,
-    "title": "Ireland – License management software package – Supplier to provide VMware Cloud Foundation software licences and support and associated Environmental services pursuant to a contract.",
-    "buyer": "Electricity Supply Board ( ESB )",
-    "description": "Active Irish public procurement notice published through TED/eTenders.",
-    "source": "eTenders Ireland / TED",
-    "country": "Ireland",
-    "published_at": "2026-11-16T01:00:00Z",
-    "deadline": "2026-12-03T12:00:00Z",
-    "value": null,
-    "currency": "EUR",
-    "cpv": [
-      "48218000",
-      "48210000",
-      "48517000",
-      "48771000",
-      "48218000",
-      "48210000",
-      "48517000",
-      "48771000"
-    ],
-    "status": "active",
-    "relevance": 71,
-    "matched": [
-      "CPV 48210000",
-      "CPV 48218000",
-      "CPV 48517000",
-      "CPV 48771000",
-      "cloud",
-      "software"
-    ],
-    "url": "https://ted.europa.eu/en/notice/-/detail/795601-2026",
-    "fetched_at": "2026-11-23T17:50:42.371525Z"
-  },
-  {
     "key": "eTenders Ireland / TED:796272-2026",
     "id": "796272-2026",
     "ocid": null,
@@ -1107,7 +1101,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/824857-2026",
-    "fetched_at": "2026-12-02T15:32:36.267910Z"
+    "fetched_at": "2026-12-03T20:07:57.003766Z"
   },
   {
     "key": "Find a Tender:103079-2026",
@@ -1265,7 +1259,7 @@
       "CPV 48190000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/829394-2026",
-    "fetched_at": "2026-12-02T15:32:52.326296Z"
+    "fetched_at": "2026-12-03T20:08:14.347886Z"
   },
   {
     "key": "Poland / TED:791015-2026",
@@ -1830,7 +1824,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/837825-2026",
-    "fetched_at": "2026-12-02T15:32:36.258882Z"
+    "fetched_at": "2026-12-03T20:07:56.991615Z"
   },
   {
     "key": "eTenders Ireland / TED:807168-2026",
@@ -1908,7 +1902,106 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/825956-2026",
-    "fetched_at": "2026-12-02T15:32:36.266146Z"
+    "fetched_at": "2026-12-03T20:07:57.001377Z"
+  },
+  {
+    "key": "eTenders Ireland / TED:841922-2026",
+    "id": "841922-2026",
+    "ocid": null,
+    "title": "Ireland – IT services: consulting, software development, Internet and support – TR6171-Provision of an IT Multi Party Framework Agreement for Application Operations",
+    "buyer": "Electricity Supply Board ( ESB )",
+    "description": "Active Irish public procurement notice published through TED/eTenders.",
+    "source": "eTenders Ireland / TED",
+    "country": "Ireland",
+    "published_at": "2026-12-03T01:00:00Z",
+    "deadline": "2026-12-18T12:00:00Z",
+    "value": null,
+    "currency": "EUR",
+    "cpv": [
+      "72000000",
+      "72100000",
+      "72200000",
+      "72300000",
+      "72400000",
+      "72500000",
+      "72600000",
+      "72700000",
+      "72800000",
+      "72900000",
+      "72590000",
+      "72250000",
+      "72260000",
+      "72253200",
+      "72261000",
+      "72263000",
+      "72265000",
+      "72267000",
+      "72267100",
+      "72320000",
+      "72322000",
+      "72511000",
+      "72512000",
+      "72610000",
+      "72000000",
+      "72000000",
+      "72100000",
+      "72200000",
+      "72300000",
+      "72400000",
+      "72500000",
+      "72600000",
+      "72700000",
+      "72800000",
+      "72900000",
+      "72590000",
+      "72250000",
+      "72260000",
+      "72253200",
+      "72261000",
+      "72263000",
+      "72265000",
+      "72267000",
+      "72267100",
+      "72320000",
+      "72322000",
+      "72511000",
+      "72512000",
+      "72610000",
+      "72100000",
+      "72200000",
+      "72300000",
+      "72400000",
+      "72500000",
+      "72600000",
+      "72700000",
+      "72800000",
+      "72900000",
+      "72590000",
+      "72250000",
+      "72260000",
+      "72253200",
+      "72261000",
+      "72263000",
+      "72265000",
+      "72267000",
+      "72267100",
+      "72320000",
+      "72322000",
+      "72511000",
+      "72512000",
+      "72610000"
+    ],
+    "status": "active",
+    "relevance": 58,
+    "matched": [
+      "CPV 72000000",
+      "CPV 72100000",
+      "CPV 72200000",
+      "CPV 72300000",
+      "software"
+    ],
+    "url": "https://ted.europa.eu/en/notice/-/detail/841922-2026",
+    "fetched_at": "2026-12-03T20:07:56.987699Z"
   },
   {
     "key": "eTenders Ireland / TED:791282-2026",
@@ -2006,7 +2099,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/836778-2026",
-    "fetched_at": "2026-12-02T15:32:36.257818Z"
+    "fetched_at": "2026-12-03T20:07:56.990318Z"
   },
   {
     "key": "Find a Tender:105246-2026",
@@ -2937,60 +3030,6 @@
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568180",
     "fetched_at": "2026-11-30T18:53:18.783450Z"
-  },
-  {
-    "key": "eTenders Ireland / TED:795944-2026",
-    "id": "795944-2026",
-    "ocid": null,
-    "title": "Ireland – General management consultancy services – SPECIALIST DIGITAL CONSULTING SERVICES under the PEACEPLUS Smart Village Network Project (SVNP)",
-    "buyer": "Donegal County Council_1193",
-    "description": "Active Irish public procurement notice published through TED/eTenders.",
-    "source": "eTenders Ireland / TED",
-    "country": "Ireland",
-    "published_at": "2026-11-16T01:00:00Z",
-    "deadline": "2026-12-03T12:00:00Z",
-    "value": null,
-    "currency": "EUR",
-    "cpv": [
-      "79411000",
-      "79900000",
-      "79410000",
-      "80000000",
-      "72000000",
-      "80510000",
-      "79411000",
-      "79411000",
-      "79411000",
-      "79411000",
-      "79900000",
-      "79410000",
-      "80000000",
-      "72000000",
-      "80510000",
-      "79900000",
-      "79410000",
-      "80000000",
-      "72000000",
-      "80510000",
-      "79900000",
-      "79410000",
-      "80000000",
-      "72000000",
-      "80510000",
-      "79900000",
-      "79410000",
-      "80000000",
-      "72000000",
-      "80510000"
-    ],
-    "status": "active",
-    "relevance": 51,
-    "matched": [
-      "CPV 72000000",
-      "network"
-    ],
-    "url": "https://ted.europa.eu/en/notice/-/detail/795944-2026",
-    "fetched_at": "2026-11-23T17:50:42.371688Z"
   },
   {
     "key": "Public Contracts Scotland:rls-76-NOV568059",
@@ -9558,30 +9597,6 @@
     "fetched_at": "2026-12-02T15:32:36.269804Z"
   },
   {
-    "key": "Find a Tender:114212-2026",
-    "id": "114212-2026",
-    "ocid": "ocds-h6vhtk-07c946",
-    "title": "Microsoft Licenses",
-    "buyer": "The City of Liverpool College",
-    "description": "The supply of Microsoft licenses to The City of Liverpool College, procured via a direct award through the Chest agreement framework via desktop exercise.",
-    "source": "Find a Tender",
-    "country": "United Kingdom",
-    "published_at": "2026-12-02T14:51:51Z",
-    "deadline": "2026-12-03T00:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48218000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 48218000"
-    ],
-    "url": "https://www.find-tender.service.gov.uk/Notice/114212-2026",
-    "fetched_at": "2026-12-02T15:31:44.671319Z"
-  },
-  {
     "key": "Public Contracts Scotland:rls-4-NOV569737",
     "id": "rls-4-NOV569737",
     "ocid": "ocds-r6ebe6-0000849663",
@@ -10712,7 +10727,7 @@
       "CPV 72316000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/838195-2026",
-    "fetched_at": "2026-12-02T15:32:36.257665Z"
+    "fetched_at": "2026-12-03T20:07:56.990681Z"
   },
   {
     "key": "Find a Tender:096433-2026",
@@ -11894,31 +11909,6 @@
     "fetched_at": "2026-11-30T18:53:18.776751Z"
   },
   {
-    "key": "eTenders Ireland / TED:756046-2026",
-    "id": "756046-2026",
-    "ocid": null,
-    "title": "Ireland – World wide web (www) site design services – Tionscadal Forbartha Teicneolaíochta: Open competition for the design, implementation, support of an integrated examination management ecosystem for TEG – Phase 1 535",
-    "buyer": "Maynooth University",
-    "description": "Active Irish public procurement notice published through TED/eTenders.",
-    "source": "eTenders Ireland / TED",
-    "country": "Ireland",
-    "published_at": "2026-10-30T01:00:00Z",
-    "deadline": "2026-12-03T12:00:00Z",
-    "value": null,
-    "currency": "EUR",
-    "cpv": [
-      "72413000",
-      "72413000"
-    ],
-    "status": "active",
-    "relevance": 30,
-    "matched": [
-      "CPV 72413000"
-    ],
-    "url": "https://ted.europa.eu/en/notice/-/detail/756046-2026",
-    "fetched_at": "2026-11-05T14:26:43.815323Z"
-  },
-  {
     "key": "eTenders Ireland / TED:824352-2026",
     "id": "824352-2026",
     "ocid": null,
@@ -11981,7 +11971,7 @@
       "CPV 30200000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/824352-2026",
-    "fetched_at": "2026-12-02T15:32:36.268836Z"
+    "fetched_at": "2026-12-03T20:07:57.005244Z"
   },
   {
     "key": "eTenders Ireland / TED:812212-2026",
@@ -12080,7 +12070,7 @@
       "CPV 32412000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/827186-2026",
-    "fetched_at": "2026-12-02T15:32:36.268435Z"
+    "fetched_at": "2026-12-03T20:07:57.004437Z"
   },
   {
     "key": "eTenders Ireland / TED:818547-2026",
@@ -12138,7 +12128,7 @@
       "CPV 72300000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/828407-2026",
-    "fetched_at": "2026-12-02T15:32:36.263617Z"
+    "fetched_at": "2026-12-03T20:07:56.999151Z"
   },
   {
     "key": "eTenders Ireland / TED:838575-2026",
@@ -12191,7 +12181,7 @@
       "CPV 72220000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/838575-2026",
-    "fetched_at": "2026-12-02T15:32:36.258081Z"
+    "fetched_at": "2026-12-03T20:07:56.991319Z"
   },
   {
     "key": "eTenders Ireland / TED:814200-2026",
@@ -12229,6 +12219,58 @@
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/814200-2026",
     "fetched_at": "2026-11-30T18:53:38.539858Z"
+  },
+  {
+    "key": "Find a Tender:114851-2026",
+    "id": "114851-2026",
+    "ocid": "ocds-h6vhtk-07ca9a",
+    "title": "National Screening Services",
+    "buyer": "The Common Services Agency (more commonly known as Public Services Delivery Scotland) (PSD Scotland)",
+    "description": "PSD Scotland intends to procure a National Screening Services contract for the provision of the digital capabilities required to support the continued delivery and transformation of NHS Scotland’s national screening services. The service provider will maintain continuity of nationally critical screening services and establish a future-ready platform capable of supporting evolving screening policy, service and technology requirements.",
+    "source": "Find a Tender",
+    "country": "United Kingdom",
+    "published_at": "2026-12-03T16:33:14Z",
+    "deadline": "2027-01-05T17:00:00Z",
+    "value": 88300000.0,
+    "currency": "GBP",
+    "cpv": [
+      "48000000",
+      "72000000"
+    ],
+    "status": "active",
+    "relevance": 30,
+    "matched": [
+      "CPV 48000000",
+      "CPV 72000000"
+    ],
+    "url": "https://www.find-tender.service.gov.uk/Notice/114851-2026",
+    "fetched_at": "2026-12-03T20:07:05.233058Z"
+  },
+  {
+    "key": "Public Contracts Scotland:rls-2-DEC570140",
+    "id": "rls-2-DEC570140",
+    "ocid": "ocds-r6ebe6-0000849413",
+    "title": "National Screening Services",
+    "buyer": "The Common Services Agency (more commonly known as Public Services Delivery Scotland) (PSD Scotland)",
+    "description": "PSD Scotland intends to procure a National Screening Services contract for the provision of the digital capabilities required to support the continued delivery and transformation of NHS Scotlandâs national screening services. The service provider will maintain continuity of nationally critical screening services and establish a future-ready platform capable of supporting evolving screening policy, service and technology requirements.",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-03T00:00:00Z",
+    "deadline": "2027-01-05T17:00:00Z",
+    "value": 88300000.0,
+    "currency": "GBP",
+    "cpv": [
+      "48000000",
+      "72000000"
+    ],
+    "status": "active",
+    "relevance": 30,
+    "matched": [
+      "CPV 48000000",
+      "CPV 72000000"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570140",
+    "fetched_at": "2026-12-03T20:07:49.783713Z"
   },
   {
     "key": "Public Contracts Scotland:rls-1-NOV567903",
@@ -13077,7 +13119,7 @@
       "CPV 72224000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/832617-2026",
-    "fetched_at": "2026-12-02T15:32:36.261850Z"
+    "fetched_at": "2026-12-03T20:07:56.996038Z"
   },
   {
     "key": "Find a Tender:109031-2026",
@@ -13442,7 +13484,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/834785-2026",
-    "fetched_at": "2026-12-02T15:32:36.263245Z"
+    "fetched_at": "2026-12-03T20:07:56.997808Z"
   },
   {
     "key": "Public Contracts Scotland:rls-2-NOV569822",
