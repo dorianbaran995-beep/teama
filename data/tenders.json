@@ -475,7 +475,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/834692-2026",
-    "fetched_at": "2026-12-03T20:07:56.995553Z"
+    "fetched_at": "2026-12-04T14:36:58.809914Z"
   },
   {
     "key": "Public Contracts Scotland:rls-11-DEC569850",
@@ -536,6 +536,36 @@
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC569850",
     "fetched_at": "2026-12-03T20:07:55.284304Z"
+  },
+  {
+    "key": "Public Contracts Scotland:rls-20-DEC569850",
+    "id": "rls-20-DEC569850",
+    "ocid": "ocds-r6ebe6-0000849812",
+    "title": "Procurement, Installation and Integration of Digital Infrastructure for an Asset Integrity Test & Demonstration Facility",
+    "buyer": "Net Zero Technology Centre Limited",
+    "description": "The Net Zero Technology Centre (NZTC) invites tenders for the procurement, supply, installation, configuration, integration, testing, commissioning and handover of the Zone 3 digital infrastructure for the Asset Integrity Test & Demonstration Centre (AITC) at the Technology Testing Hub, Bridge of Don, Aberdeen. The successful Supplier will deliver a complete operational digital platform supporting industrial connectivity, data acquisition, edge processing, secure data storage, visualisation, data export and remote collaboration. The scope includes implementation engineering, supply of hardware, software, licences, cabling and associated equipment, installation and configuration, networking, cybersecurity, integration with defined Zone 1 and Zone 2 interfaces, testing, commissioning, documentation, familiarisation and handover. Zone 1 and Zone 2 process equipment, local controls and protective functions are excluded except for the expressly defined digital interfaces.",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-01T00:00:00Z",
+    "deadline": "2026-12-18T16:00:00Z",
+    "value": 50000.0,
+    "currency": "GBP",
+    "cpv": [
+      "32424000"
+    ],
+    "status": "active",
+    "relevance": 82,
+    "matched": [
+      "CPV 32424000",
+      "cybersecurity",
+      "digital platform",
+      "infrastructure",
+      "integration",
+      "network",
+      "software"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC569850",
+    "fetched_at": "2026-12-04T14:36:57.461233Z"
   },
   {
     "key": "Public Contracts Scotland:rls-32-NOV568928",
@@ -1259,156 +1289,7 @@
       "CPV 48190000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/829394-2026",
-    "fetched_at": "2026-12-03T20:08:14.347886Z"
-  },
-  {
-    "key": "Poland / TED:791015-2026",
-    "id": "791015-2026",
-    "ocid": null,
-    "title": "Poland – IT services: consulting, software development, Internet and support – Usługa całodobowego zarządzania systemami i infrastrukturą informatyczną w SPZOZ w Puławach.",
-    "buyer": "Samodzielny Publiczny Zakład Opieki Zdrowotnej w Puławach",
-    "description": "Active Polish public procurement notice published through TED.",
-    "source": "Poland / TED",
-    "country": "Poland",
-    "published_at": "2026-11-13T01:00:00Z",
-    "deadline": "2026-12-04T00:00:00Z",
-    "value": null,
-    "currency": "PLN",
-    "cpv": [
-      "72000000",
-      "72250000",
-      "72253000",
-      "72611000",
-      "50312000",
-      "72000000",
-      "72250000",
-      "72253000",
-      "72611000",
-      "50312000"
-    ],
-    "status": "active",
-    "relevance": 58,
-    "matched": [
-      "CPV 72000000",
-      "CPV 72250000",
-      "CPV 72253000",
-      "CPV 72611000",
-      "software"
-    ],
-    "url": "https://ted.europa.eu/en/notice/-/detail/791015-2026",
-    "fetched_at": "2026-11-23T17:51:01.307914Z"
-  },
-  {
-    "key": "Poland / TED:794557-2026",
-    "id": "794557-2026",
-    "ocid": null,
-    "title": "Poland – IT services: consulting, software development, Internet and support – Usługa całodobowego zarządzania systemami i infrastrukturą informatyczną w SPZOZ w Puławach.",
-    "buyer": "Samodzielny Publiczny Zakład Opieki Zdrowotnej w Puławach",
-    "description": "Active Polish public procurement notice published through TED.",
-    "source": "Poland / TED",
-    "country": "Poland",
-    "published_at": "2026-11-16T01:00:00Z",
-    "deadline": "2026-12-04T00:00:00Z",
-    "value": null,
-    "currency": "PLN",
-    "cpv": [
-      "72000000",
-      "72250000",
-      "72253000",
-      "72611000",
-      "50312000",
-      "72000000",
-      "72250000",
-      "72253000",
-      "72611000",
-      "50312000"
-    ],
-    "status": "active",
-    "relevance": 58,
-    "matched": [
-      "CPV 72000000",
-      "CPV 72250000",
-      "CPV 72253000",
-      "CPV 72611000",
-      "software"
-    ],
-    "url": "https://ted.europa.eu/en/notice/-/detail/794557-2026",
-    "fetched_at": "2026-11-23T17:51:01.295625Z"
-  },
-  {
-    "key": "eTenders Ireland / TED:706914-2026",
-    "id": "706914-2026",
-    "ocid": null,
-    "title": "Ireland – Office machinery, equipment and supplies except computers, printers and furniture – Establishment of a panel of qualified suppliers for the supply of Information and Communications Technology (ICT) hardware and associated peripherals.",
-    "buyer": "Rásaíocht Con Éireann",
-    "description": "Active Irish public procurement notice published through TED/eTenders.",
-    "source": "eTenders Ireland / TED",
-    "country": "Ireland",
-    "published_at": "2026-10-13T02:00:00Z",
-    "deadline": "2026-12-04T11:00:00Z",
-    "value": null,
-    "currency": "EUR",
-    "cpv": [
-      "30100000",
-      "30237300",
-      "30200000",
-      "30213000",
-      "30230000",
-      "30231000",
-      "30237120",
-      "30213200",
-      "30100000",
-      "30237300",
-      "30200000",
-      "30213000",
-      "30230000",
-      "30231000",
-      "30237120",
-      "30213200"
-    ],
-    "status": "active",
-    "relevance": 58,
-    "matched": [
-      "CPV 30100000",
-      "CPV 30200000",
-      "CPV 30213000",
-      "CPV 30237300",
-      "ict"
-    ],
-    "url": "https://ted.europa.eu/en/notice/-/detail/706914-2026",
-    "fetched_at": "2026-10-20T21:36:35.933538Z"
-  },
-  {
-    "key": "eTenders Ireland / TED:810127-2026",
-    "id": "810127-2026",
-    "ocid": null,
-    "title": "Ireland – IT services: consulting, software development, Internet and support – Request for tenders for the provision of an IT Service Management Platform for the Central Statistics Office",
-    "buyer": "Central Statistics Office",
-    "description": "Active Irish public procurement notice published through TED/eTenders.",
-    "source": "eTenders Ireland / TED",
-    "country": "Ireland",
-    "published_at": "2026-11-20T01:00:00Z",
-    "deadline": "2026-12-04T12:00:00Z",
-    "value": null,
-    "currency": "EUR",
-    "cpv": [
-      "72000000",
-      "72500000",
-      "72600000",
-      "72000000",
-      "72500000",
-      "72600000"
-    ],
-    "status": "active",
-    "relevance": 58,
-    "matched": [
-      "CPV 72000000",
-      "CPV 72500000",
-      "CPV 72600000",
-      "software"
-    ],
-    "url": "https://ted.europa.eu/en/notice/-/detail/810127-2026",
-    "fetched_at": "2026-11-29T15:22:53.052397Z"
+    "fetched_at": "2026-12-04T14:37:15.279816Z"
   },
   {
     "key": "Poland / TED:825027-2026",
@@ -1440,7 +1321,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/825027-2026",
-    "fetched_at": "2026-12-02T15:32:53.353444Z"
+    "fetched_at": "2026-12-04T14:37:16.317696Z"
   },
   {
     "key": "eTenders Ireland / TED:814242-2026",
@@ -1824,7 +1705,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/837825-2026",
-    "fetched_at": "2026-12-03T20:07:56.991615Z"
+    "fetched_at": "2026-12-04T14:36:58.807601Z"
   },
   {
     "key": "eTenders Ireland / TED:807168-2026",
@@ -2001,7 +1882,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/841922-2026",
-    "fetched_at": "2026-12-03T20:07:56.987699Z"
+    "fetched_at": "2026-12-04T14:36:58.804339Z"
   },
   {
     "key": "eTenders Ireland / TED:791282-2026",
@@ -2072,34 +1953,6 @@
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/791412-2026",
     "fetched_at": "2026-11-20T01:08:39.756045Z"
-  },
-  {
-    "key": "eTenders Ireland / TED:836778-2026",
-    "id": "836778-2026",
-    "ocid": null,
-    "title": "Belgium, Latvia, Germany, France, Romania, Denmark, Spain, Italy, Ireland, Luxembourg, Slovakia, Hungary, Malta, Netherlands, Greece, Austria, Slovenia, Estonia, Portugal – IT services: consulting, software development, Internet and support – Development, Implementation, Maintenance and Operation of financial IT Systems",
-    "buyer": "European Commission, DG BUDG - Budget EP - European Parliament European External Action Service (EEAS) The General Secretariat of the Council of the European Union Agence Exécutive du Conseil Européen de la Recherche European Innovation Council and SMEs Executive Agency (EISMEA) European Research Executive Agency (REA) Health and Digital Executive Agency (HaDEA) Agency for Support for BEREC (BEREC Office) Authority for Anti-Money Laundering and Countering the Financing of Terrorism Circular Bio-based Europe Joint Undertaking Community Plant Variety Office Europe's Rail Joint Undertaking European Cybersecurity Industrial, Technology and Research Competence Centre European Defence Agency European Environment Agency (EEA) European Fisheries Control Agency (EFCA) European Food Safety Authority European Foundation for the Improvement of Living and Working Conditions European High-Performance Computing Joint Undertaking European Labour Authority (ELA) European Public Prosecutor’s Office European Schools European Securities and Markets Authority European Union Agency For Law Enforcement Training European Union Agency for Asylum European Union Agency for Criminal Justice Cooperation (Eurojust) European Union Agency for Cybersecurity (ENISA) European Union Agency for Fundamental Rights European Union Agency for Law Enforcement Cooperation European Union Agency for Railways European Union Agency for the Cooperation of Energy Regulators European Union Agency for the Operational Management of Large-Scale IT Systems in the Area of Freedom, Security and Justice (eu-LISA) European Union Drugs Agency Global Health EDCTP3 Joint Undertaking Innovative Health Initiative Joint Undertaking (IHI JU) Single Resolution Board (SRB) Committee of the Regions of the European Union European Economic and Social Committee",
-    "description": "Active Irish public procurement notice published through TED/eTenders.",
-    "source": "eTenders Ireland / TED",
-    "country": "Ireland",
-    "published_at": "2026-12-02T01:00:00Z",
-    "deadline": "2026-12-03T22:59:59Z",
-    "value": null,
-    "currency": "EUR",
-    "cpv": [
-      "72000000",
-      "72000000",
-      "72000000"
-    ],
-    "status": "active",
-    "relevance": 54,
-    "matched": [
-      "CPV 72000000",
-      "it system",
-      "software"
-    ],
-    "url": "https://ted.europa.eu/en/notice/-/detail/836778-2026",
-    "fetched_at": "2026-12-03T20:07:56.990318Z"
   },
   {
     "key": "Find a Tender:105246-2026",
@@ -5013,6 +4866,40 @@
     "fetched_at": "2026-11-30T18:53:18.779842Z"
   },
   {
+    "key": "eTenders Ireland / TED:844489-2026",
+    "id": "844489-2026",
+    "ocid": null,
+    "title": "Ireland – Support services of personal computers – Stage II - Establishment of a Multi-Party Framework Agreement for the Provision, Support and Maintenance of Computer Hardware on a Hardware as a Service (HaaS) basis, in two lots.",
+    "buyer": "Galway Roscommon Education and Training Board_92189",
+    "description": "Active Irish public procurement notice published through TED/eTenders.",
+    "source": "eTenders Ireland / TED",
+    "country": "Ireland",
+    "published_at": "2026-12-04T01:00:00Z",
+    "deadline": "2027-01-05T12:00:00Z",
+    "value": null,
+    "currency": "EUR",
+    "cpv": [
+      "50324000",
+      "30230000",
+      "30213100",
+      "50324000",
+      "50324000",
+      "30230000",
+      "30213100",
+      "30230000",
+      "30213100"
+    ],
+    "status": "active",
+    "relevance": 51,
+    "matched": [
+      "CPV 30213100",
+      "CPV 30230000",
+      "support and maintenance"
+    ],
+    "url": "https://ted.europa.eu/en/notice/-/detail/844489-2026",
+    "fetched_at": "2026-12-04T14:36:58.800284Z"
+  },
+  {
     "key": "eTenders Ireland / TED:802020-2026",
     "id": "802020-2026",
     "ocid": null,
@@ -7862,708 +7749,6 @@
     "fetched_at": "2026-12-01T08:54:06.808900Z"
   },
   {
-    "key": "Public Contracts Scotland:rls-4-NOV568283",
-    "id": "rls-4-NOV568283",
-    "ocid": "ocds-r6ebe6-0000847844",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "NHS Grampian is undertaking this procurement for the provision, implementation, configuration, licensing, hosting, support, maintenance and ongoing enhancement of a Computerised Maintenance Management System (CMMS/CAFM) Solution. The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes. This procurement seeks to secure a suitably qualified and experienced Provider capable of delivering a configurable, scalable and sustainable CMMS/CAFM Solution that supports NHS Grampian's operational and strategic requirements. The Solution shall support the Authority in maintaining statutory and regulatory compliance whilst enabling the effective planning, scheduling, delivery, monitoring and recording of maintenance and compliance activities throughout the Estate.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-06T00:00:00Z",
-    "deadline": "2026-12-04T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48000000",
-      "48421000"
-    ],
-    "status": "active",
-    "relevance": 43,
-    "matched": [
-      "CPV 48000000",
-      "CPV 48421000",
-      "hosting"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568283",
-    "fetched_at": "2026-11-08T22:44:10.802320Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-7-NOV568283",
-    "id": "rls-7-NOV568283",
-    "ocid": "ocds-r6ebe6-0000847844",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "NHS Grampian is undertaking this procurement for the provision, implementation, configuration, licensing, hosting, support, maintenance and ongoing enhancement of a Computerised Maintenance Management System (CMMS/CAFM) Solution. The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes. This procurement seeks to secure a suitably qualified and experienced Provider capable of delivering a configurable, scalable and sustainable CMMS/CAFM Solution that supports NHS Grampian's operational and strategic requirements. The Solution shall support the Authority in maintaining statutory and regulatory compliance whilst enabling the effective planning, scheduling, delivery, monitoring and recording of maintenance and compliance activities throughout the Estate.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-06T00:00:00Z",
-    "deadline": "2026-12-04T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48000000",
-      "48421000"
-    ],
-    "status": "active",
-    "relevance": 43,
-    "matched": [
-      "CPV 48000000",
-      "CPV 48421000",
-      "hosting"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568283",
-    "fetched_at": "2026-11-09T15:50:16.068981Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-9-NOV568283",
-    "id": "rls-9-NOV568283",
-    "ocid": "ocds-r6ebe6-0000847844",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "NHS Grampian is undertaking this procurement for the provision, implementation, configuration, licensing, hosting, support, maintenance and ongoing enhancement of a Computerised Maintenance Management System (CMMS/CAFM) Solution. The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes. This procurement seeks to secure a suitably qualified and experienced Provider capable of delivering a configurable, scalable and sustainable CMMS/CAFM Solution that supports NHS Grampian's operational and strategic requirements. The Solution shall support the Authority in maintaining statutory and regulatory compliance whilst enabling the effective planning, scheduling, delivery, monitoring and recording of maintenance and compliance activities throughout the Estate.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-06T00:00:00Z",
-    "deadline": "2026-12-04T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48000000",
-      "48421000"
-    ],
-    "status": "active",
-    "relevance": 43,
-    "matched": [
-      "CPV 48000000",
-      "CPV 48421000",
-      "hosting"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568283",
-    "fetched_at": "2026-11-10T01:57:07.759105Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-13-NOV568283",
-    "id": "rls-13-NOV568283",
-    "ocid": "ocds-r6ebe6-0000847844",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "NHS Grampian is undertaking this procurement for the provision, implementation, configuration, licensing, hosting, support, maintenance and ongoing enhancement of a Computerised Maintenance Management System (CMMS/CAFM) Solution. The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes. This procurement seeks to secure a suitably qualified and experienced Provider capable of delivering a configurable, scalable and sustainable CMMS/CAFM Solution that supports NHS Grampian's operational and strategic requirements. The Solution shall support the Authority in maintaining statutory and regulatory compliance whilst enabling the effective planning, scheduling, delivery, monitoring and recording of maintenance and compliance activities throughout the Estate.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-06T00:00:00Z",
-    "deadline": "2026-12-04T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48000000",
-      "48421000"
-    ],
-    "status": "active",
-    "relevance": 43,
-    "matched": [
-      "CPV 48000000",
-      "CPV 48421000",
-      "hosting"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568283",
-    "fetched_at": "2026-11-10T14:40:48.397837Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-15-NOV568283",
-    "id": "rls-15-NOV568283",
-    "ocid": "ocds-r6ebe6-0000847844",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "NHS Grampian is undertaking this procurement for the provision, implementation, configuration, licensing, hosting, support, maintenance and ongoing enhancement of a Computerised Maintenance Management System (CMMS/CAFM) Solution. The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes. This procurement seeks to secure a suitably qualified and experienced Provider capable of delivering a configurable, scalable and sustainable CMMS/CAFM Solution that supports NHS Grampian's operational and strategic requirements. The Solution shall support the Authority in maintaining statutory and regulatory compliance whilst enabling the effective planning, scheduling, delivery, monitoring and recording of maintenance and compliance activities throughout the Estate.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-06T00:00:00Z",
-    "deadline": "2026-12-04T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48000000",
-      "48421000"
-    ],
-    "status": "active",
-    "relevance": 43,
-    "matched": [
-      "CPV 48000000",
-      "CPV 48421000",
-      "hosting"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568283",
-    "fetched_at": "2026-11-10T23:58:07.912353Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-17-NOV568283",
-    "id": "rls-17-NOV568283",
-    "ocid": "ocds-r6ebe6-0000847844",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "NHS Grampian is undertaking this procurement for the provision, implementation, configuration, licensing, hosting, support, maintenance and ongoing enhancement of a Computerised Maintenance Management System (CMMS/CAFM) Solution. The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes. This procurement seeks to secure a suitably qualified and experienced Provider capable of delivering a configurable, scalable and sustainable CMMS/CAFM Solution that supports NHS Grampian's operational and strategic requirements. The Solution shall support the Authority in maintaining statutory and regulatory compliance whilst enabling the effective planning, scheduling, delivery, monitoring and recording of maintenance and compliance activities throughout the Estate.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-06T00:00:00Z",
-    "deadline": "2026-12-04T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48000000",
-      "48421000"
-    ],
-    "status": "active",
-    "relevance": 43,
-    "matched": [
-      "CPV 48000000",
-      "CPV 48421000",
-      "hosting"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568283",
-    "fetched_at": "2026-11-11T13:56:26.429928Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-18-NOV568283",
-    "id": "rls-18-NOV568283",
-    "ocid": "ocds-r6ebe6-0000847844",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "NHS Grampian is undertaking this procurement for the provision, implementation, configuration, licensing, hosting, support, maintenance and ongoing enhancement of a Computerised Maintenance Management System (CMMS/CAFM) Solution. The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes. This procurement seeks to secure a suitably qualified and experienced Provider capable of delivering a configurable, scalable and sustainable CMMS/CAFM Solution that supports NHS Grampian's operational and strategic requirements. The Solution shall support the Authority in maintaining statutory and regulatory compliance whilst enabling the effective planning, scheduling, delivery, monitoring and recording of maintenance and compliance activities throughout the Estate.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-06T00:00:00Z",
-    "deadline": "2026-12-04T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48000000",
-      "48421000"
-    ],
-    "status": "active",
-    "relevance": 43,
-    "matched": [
-      "CPV 48000000",
-      "CPV 48421000",
-      "hosting"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568283",
-    "fetched_at": "2026-11-12T01:25:23.264353Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-26-NOV568283",
-    "id": "rls-26-NOV568283",
-    "ocid": "ocds-r6ebe6-0000847844",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "NHS Grampian is undertaking this procurement for the provision, implementation, configuration, licensing, hosting, support, maintenance and ongoing enhancement of a Computerised Maintenance Management System (CMMS/CAFM) Solution. The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes. This procurement seeks to secure a suitably qualified and experienced Provider capable of delivering a configurable, scalable and sustainable CMMS/CAFM Solution that supports NHS Grampian's operational and strategic requirements. The Solution shall support the Authority in maintaining statutory and regulatory compliance whilst enabling the effective planning, scheduling, delivery, monitoring and recording of maintenance and compliance activities throughout the Estate.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-06T00:00:00Z",
-    "deadline": "2026-12-04T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48000000",
-      "48421000"
-    ],
-    "status": "active",
-    "relevance": 43,
-    "matched": [
-      "CPV 48000000",
-      "CPV 48421000",
-      "hosting"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568283",
-    "fetched_at": "2026-11-12T14:57:28.075965Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-27-NOV568283",
-    "id": "rls-27-NOV568283",
-    "ocid": "ocds-r6ebe6-0000847844",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "NHS Grampian is undertaking this procurement for the provision, implementation, configuration, licensing, hosting, support, maintenance and ongoing enhancement of a Computerised Maintenance Management System (CMMS/CAFM) Solution. The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes. This procurement seeks to secure a suitably qualified and experienced Provider capable of delivering a configurable, scalable and sustainable CMMS/CAFM Solution that supports NHS Grampian's operational and strategic requirements. The Solution shall support the Authority in maintaining statutory and regulatory compliance whilst enabling the effective planning, scheduling, delivery, monitoring and recording of maintenance and compliance activities throughout the Estate.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-06T00:00:00Z",
-    "deadline": "2026-12-04T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48000000",
-      "48421000"
-    ],
-    "status": "active",
-    "relevance": 43,
-    "matched": [
-      "CPV 48000000",
-      "CPV 48421000",
-      "hosting"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568283",
-    "fetched_at": "2026-11-13T00:02:33.285597Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-30-NOV568283",
-    "id": "rls-30-NOV568283",
-    "ocid": "ocds-r6ebe6-0000847844",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "NHS Grampian is undertaking this procurement for the provision, implementation, configuration, licensing, hosting, support, maintenance and ongoing enhancement of a Computerised Maintenance Management System (CMMS/CAFM) Solution. The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes. This procurement seeks to secure a suitably qualified and experienced Provider capable of delivering a configurable, scalable and sustainable CMMS/CAFM Solution that supports NHS Grampian's operational and strategic requirements. The Solution shall support the Authority in maintaining statutory and regulatory compliance whilst enabling the effective planning, scheduling, delivery, monitoring and recording of maintenance and compliance activities throughout the Estate.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-06T00:00:00Z",
-    "deadline": "2026-12-04T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48000000",
-      "48421000"
-    ],
-    "status": "active",
-    "relevance": 43,
-    "matched": [
-      "CPV 48000000",
-      "CPV 48421000",
-      "hosting"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568283",
-    "fetched_at": "2026-11-13T14:23:10.544893Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-32-NOV568283",
-    "id": "rls-32-NOV568283",
-    "ocid": "ocds-r6ebe6-0000847844",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "NHS Grampian is undertaking this procurement for the provision, implementation, configuration, licensing, hosting, support, maintenance and ongoing enhancement of a Computerised Maintenance Management System (CMMS/CAFM) Solution. The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes. This procurement seeks to secure a suitably qualified and experienced Provider capable of delivering a configurable, scalable and sustainable CMMS/CAFM Solution that supports NHS Grampian's operational and strategic requirements. The Solution shall support the Authority in maintaining statutory and regulatory compliance whilst enabling the effective planning, scheduling, delivery, monitoring and recording of maintenance and compliance activities throughout the Estate.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-06T00:00:00Z",
-    "deadline": "2026-12-04T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48000000",
-      "48421000"
-    ],
-    "status": "active",
-    "relevance": 43,
-    "matched": [
-      "CPV 48000000",
-      "CPV 48421000",
-      "hosting"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568283",
-    "fetched_at": "2026-11-15T23:21:58.784696Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-36-NOV568283",
-    "id": "rls-36-NOV568283",
-    "ocid": "ocds-r6ebe6-0000847844",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "NHS Grampian is undertaking this procurement for the provision, implementation, configuration, licensing, hosting, support, maintenance and ongoing enhancement of a Computerised Maintenance Management System (CMMS/CAFM) Solution. The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes. This procurement seeks to secure a suitably qualified and experienced Provider capable of delivering a configurable, scalable and sustainable CMMS/CAFM Solution that supports NHS Grampian's operational and strategic requirements. The Solution shall support the Authority in maintaining statutory and regulatory compliance whilst enabling the effective planning, scheduling, delivery, monitoring and recording of maintenance and compliance activities throughout the Estate.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-06T00:00:00Z",
-    "deadline": "2026-12-04T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48000000",
-      "48421000"
-    ],
-    "status": "active",
-    "relevance": 43,
-    "matched": [
-      "CPV 48000000",
-      "CPV 48421000",
-      "hosting"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568283",
-    "fetched_at": "2026-11-16T15:27:18.188880Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-40-NOV568283",
-    "id": "rls-40-NOV568283",
-    "ocid": "ocds-r6ebe6-0000847844",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "NHS Grampian is undertaking this procurement for the provision, implementation, configuration, licensing, hosting, support, maintenance and ongoing enhancement of a Computerised Maintenance Management System (CMMS/CAFM) Solution. The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes. This procurement seeks to secure a suitably qualified and experienced Provider capable of delivering a configurable, scalable and sustainable CMMS/CAFM Solution that supports NHS Grampian's operational and strategic requirements. The Solution shall support the Authority in maintaining statutory and regulatory compliance whilst enabling the effective planning, scheduling, delivery, monitoring and recording of maintenance and compliance activities throughout the Estate.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-06T00:00:00Z",
-    "deadline": "2026-12-04T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48000000",
-      "48421000"
-    ],
-    "status": "active",
-    "relevance": 43,
-    "matched": [
-      "CPV 48000000",
-      "CPV 48421000",
-      "hosting"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568283",
-    "fetched_at": "2026-11-17T02:24:32.553672Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-42-NOV568283",
-    "id": "rls-42-NOV568283",
-    "ocid": "ocds-r6ebe6-0000847844",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "NHS Grampian is undertaking this procurement for the provision, implementation, configuration, licensing, hosting, support, maintenance and ongoing enhancement of a Computerised Maintenance Management System (CMMS/CAFM) Solution. The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes. This procurement seeks to secure a suitably qualified and experienced Provider capable of delivering a configurable, scalable and sustainable CMMS/CAFM Solution that supports NHS Grampian's operational and strategic requirements. The Solution shall support the Authority in maintaining statutory and regulatory compliance whilst enabling the effective planning, scheduling, delivery, monitoring and recording of maintenance and compliance activities throughout the Estate.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-06T00:00:00Z",
-    "deadline": "2026-12-04T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48000000",
-      "48421000"
-    ],
-    "status": "active",
-    "relevance": 43,
-    "matched": [
-      "CPV 48000000",
-      "CPV 48421000",
-      "hosting"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568283",
-    "fetched_at": "2026-11-17T15:48:28.102564Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-45-NOV568283",
-    "id": "rls-45-NOV568283",
-    "ocid": "ocds-r6ebe6-0000847844",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "NHS Grampian is undertaking this procurement for the provision, implementation, configuration, licensing, hosting, support, maintenance and ongoing enhancement of a Computerised Maintenance Management System (CMMS/CAFM) Solution. The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes. This procurement seeks to secure a suitably qualified and experienced Provider capable of delivering a configurable, scalable and sustainable CMMS/CAFM Solution that supports NHS Grampian's operational and strategic requirements. The Solution shall support the Authority in maintaining statutory and regulatory compliance whilst enabling the effective planning, scheduling, delivery, monitoring and recording of maintenance and compliance activities throughout the Estate.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-06T00:00:00Z",
-    "deadline": "2026-12-04T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48000000",
-      "48421000"
-    ],
-    "status": "active",
-    "relevance": 43,
-    "matched": [
-      "CPV 48000000",
-      "CPV 48421000",
-      "hosting"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568283",
-    "fetched_at": "2026-11-18T01:33:42.150594Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-51-NOV568283",
-    "id": "rls-51-NOV568283",
-    "ocid": "ocds-r6ebe6-0000847844",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "NHS Grampian is undertaking this procurement for the provision, implementation, configuration, licensing, hosting, support, maintenance and ongoing enhancement of a Computerised Maintenance Management System (CMMS/CAFM) Solution. The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes. This procurement seeks to secure a suitably qualified and experienced Provider capable of delivering a configurable, scalable and sustainable CMMS/CAFM Solution that supports NHS Grampian's operational and strategic requirements. The Solution shall support the Authority in maintaining statutory and regulatory compliance whilst enabling the effective planning, scheduling, delivery, monitoring and recording of maintenance and compliance activities throughout the Estate.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-06T00:00:00Z",
-    "deadline": "2026-12-04T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48000000",
-      "48421000"
-    ],
-    "status": "active",
-    "relevance": 43,
-    "matched": [
-      "CPV 48000000",
-      "CPV 48421000",
-      "hosting"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568283",
-    "fetched_at": "2026-11-19T01:02:18.532025Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-52-NOV568283",
-    "id": "rls-52-NOV568283",
-    "ocid": "ocds-r6ebe6-0000847844",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "NHS Grampian is undertaking this procurement for the provision, implementation, configuration, licensing, hosting, support, maintenance and ongoing enhancement of a Computerised Maintenance Management System (CMMS/CAFM) Solution. The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes. This procurement seeks to secure a suitably qualified and experienced Provider capable of delivering a configurable, scalable and sustainable CMMS/CAFM Solution that supports NHS Grampian's operational and strategic requirements. The Solution shall support the Authority in maintaining statutory and regulatory compliance whilst enabling the effective planning, scheduling, delivery, monitoring and recording of maintenance and compliance activities throughout the Estate.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-06T00:00:00Z",
-    "deadline": "2026-12-04T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48000000",
-      "48421000"
-    ],
-    "status": "active",
-    "relevance": 43,
-    "matched": [
-      "CPV 48000000",
-      "CPV 48421000",
-      "hosting"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568283",
-    "fetched_at": "2026-11-19T15:35:38.752646Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-53-NOV568283",
-    "id": "rls-53-NOV568283",
-    "ocid": "ocds-r6ebe6-0000847844",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "NHS Grampian is undertaking this procurement for the provision, implementation, configuration, licensing, hosting, support, maintenance and ongoing enhancement of a Computerised Maintenance Management System (CMMS/CAFM) Solution. The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes. This procurement seeks to secure a suitably qualified and experienced Provider capable of delivering a configurable, scalable and sustainable CMMS/CAFM Solution that supports NHS Grampian's operational and strategic requirements. The Solution shall support the Authority in maintaining statutory and regulatory compliance whilst enabling the effective planning, scheduling, delivery, monitoring and recording of maintenance and compliance activities throughout the Estate.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-06T00:00:00Z",
-    "deadline": "2026-12-04T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48000000",
-      "48421000"
-    ],
-    "status": "active",
-    "relevance": 43,
-    "matched": [
-      "CPV 48000000",
-      "CPV 48421000",
-      "hosting"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568283",
-    "fetched_at": "2026-11-20T01:08:38.435243Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-61-NOV568283",
-    "id": "rls-61-NOV568283",
-    "ocid": "ocds-r6ebe6-0000847844",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "NHS Grampian is undertaking this procurement for the provision, implementation, configuration, licensing, hosting, support, maintenance and ongoing enhancement of a Computerised Maintenance Management System (CMMS/CAFM) Solution. The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes. This procurement seeks to secure a suitably qualified and experienced Provider capable of delivering a configurable, scalable and sustainable CMMS/CAFM Solution that supports NHS Grampian's operational and strategic requirements. The Solution shall support the Authority in maintaining statutory and regulatory compliance whilst enabling the effective planning, scheduling, delivery, monitoring and recording of maintenance and compliance activities throughout the Estate.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-06T00:00:00Z",
-    "deadline": "2026-12-04T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48000000",
-      "48421000"
-    ],
-    "status": "active",
-    "relevance": 43,
-    "matched": [
-      "CPV 48000000",
-      "CPV 48421000",
-      "hosting"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568283",
-    "fetched_at": "2026-11-20T15:14:24.430613Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-64-NOV568283",
-    "id": "rls-64-NOV568283",
-    "ocid": "ocds-r6ebe6-0000847844",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "NHS Grampian is undertaking this procurement for the provision, implementation, configuration, licensing, hosting, support, maintenance and ongoing enhancement of a Computerised Maintenance Management System (CMMS/CAFM) Solution. The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes. This procurement seeks to secure a suitably qualified and experienced Provider capable of delivering a configurable, scalable and sustainable CMMS/CAFM Solution that supports NHS Grampian's operational and strategic requirements. The Solution shall support the Authority in maintaining statutory and regulatory compliance whilst enabling the effective planning, scheduling, delivery, monitoring and recording of maintenance and compliance activities throughout the Estate.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-06T00:00:00Z",
-    "deadline": "2026-12-04T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48000000",
-      "48421000"
-    ],
-    "status": "active",
-    "relevance": 43,
-    "matched": [
-      "CPV 48000000",
-      "CPV 48421000",
-      "hosting"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568283",
-    "fetched_at": "2026-11-23T00:08:18.006955Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-72-NOV568283",
-    "id": "rls-72-NOV568283",
-    "ocid": "ocds-r6ebe6-0000847844",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "NHS Grampian is undertaking this procurement for the provision, implementation, configuration, licensing, hosting, support, maintenance and ongoing enhancement of a Computerised Maintenance Management System (CMMS/CAFM) Solution. The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes. This procurement seeks to secure a suitably qualified and experienced Provider capable of delivering a configurable, scalable and sustainable CMMS/CAFM Solution that supports NHS Grampian's operational and strategic requirements. The Solution shall support the Authority in maintaining statutory and regulatory compliance whilst enabling the effective planning, scheduling, delivery, monitoring and recording of maintenance and compliance activities throughout the Estate.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-06T00:00:00Z",
-    "deadline": "2026-12-04T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48000000",
-      "48421000"
-    ],
-    "status": "active",
-    "relevance": 43,
-    "matched": [
-      "CPV 48000000",
-      "CPV 48421000",
-      "hosting"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568283",
-    "fetched_at": "2026-11-24T04:15:10.518356Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-76-NOV568283",
-    "id": "rls-76-NOV568283",
-    "ocid": "ocds-r6ebe6-0000847844",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "NHS Grampian is undertaking this procurement for the provision, implementation, configuration, licensing, hosting, support, maintenance and ongoing enhancement of a Computerised Maintenance Management System (CMMS/CAFM) Solution. The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes. This procurement seeks to secure a suitably qualified and experienced Provider capable of delivering a configurable, scalable and sustainable CMMS/CAFM Solution that supports NHS Grampian's operational and strategic requirements. The Solution shall support the Authority in maintaining statutory and regulatory compliance whilst enabling the effective planning, scheduling, delivery, monitoring and recording of maintenance and compliance activities throughout the Estate.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-06T00:00:00Z",
-    "deadline": "2026-12-04T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48000000",
-      "48421000"
-    ],
-    "status": "active",
-    "relevance": 43,
-    "matched": [
-      "CPV 48000000",
-      "CPV 48421000",
-      "hosting"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568283",
-    "fetched_at": "2026-11-25T02:58:56.799547Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-78-NOV568283",
-    "id": "rls-78-NOV568283",
-    "ocid": "ocds-r6ebe6-0000847844",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "NHS Grampian is undertaking this procurement for the provision, implementation, configuration, licensing, hosting, support, maintenance and ongoing enhancement of a Computerised Maintenance Management System (CMMS/CAFM) Solution. The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes. This procurement seeks to secure a suitably qualified and experienced Provider capable of delivering a configurable, scalable and sustainable CMMS/CAFM Solution that supports NHS Grampian's operational and strategic requirements. The Solution shall support the Authority in maintaining statutory and regulatory compliance whilst enabling the effective planning, scheduling, delivery, monitoring and recording of maintenance and compliance activities throughout the Estate.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-06T00:00:00Z",
-    "deadline": "2026-12-04T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48000000",
-      "48421000"
-    ],
-    "status": "active",
-    "relevance": 43,
-    "matched": [
-      "CPV 48000000",
-      "CPV 48421000",
-      "hosting"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568283",
-    "fetched_at": "2026-11-26T02:07:01.896212Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-81-NOV568283",
-    "id": "rls-81-NOV568283",
-    "ocid": "ocds-r6ebe6-0000847844",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "NHS Grampian is undertaking this procurement for the provision, implementation, configuration, licensing, hosting, support, maintenance and ongoing enhancement of a Computerised Maintenance Management System (CMMS/CAFM) Solution. The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes. This procurement seeks to secure a suitably qualified and experienced Provider capable of delivering a configurable, scalable and sustainable CMMS/CAFM Solution that supports NHS Grampian's operational and strategic requirements. The Solution shall support the Authority in maintaining statutory and regulatory compliance whilst enabling the effective planning, scheduling, delivery, monitoring and recording of maintenance and compliance activities throughout the Estate.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-06T00:00:00Z",
-    "deadline": "2026-12-04T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48000000",
-      "48421000"
-    ],
-    "status": "active",
-    "relevance": 43,
-    "matched": [
-      "CPV 48000000",
-      "CPV 48421000",
-      "hosting"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568283",
-    "fetched_at": "2026-11-27T02:06:11.899260Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-85-NOV568283",
-    "id": "rls-85-NOV568283",
-    "ocid": "ocds-r6ebe6-0000847844",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "NHS Grampian is undertaking this procurement for the provision, implementation, configuration, licensing, hosting, support, maintenance and ongoing enhancement of a Computerised Maintenance Management System (CMMS/CAFM) Solution. The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes. This procurement seeks to secure a suitably qualified and experienced Provider capable of delivering a configurable, scalable and sustainable CMMS/CAFM Solution that supports NHS Grampian's operational and strategic requirements. The Solution shall support the Authority in maintaining statutory and regulatory compliance whilst enabling the effective planning, scheduling, delivery, monitoring and recording of maintenance and compliance activities throughout the Estate.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-06T00:00:00Z",
-    "deadline": "2026-12-04T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48000000",
-      "48421000"
-    ],
-    "status": "active",
-    "relevance": 43,
-    "matched": [
-      "CPV 48000000",
-      "CPV 48421000",
-      "hosting"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568283",
-    "fetched_at": "2026-11-30T01:13:23.174853Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-91-NOV568283",
-    "id": "rls-91-NOV568283",
-    "ocid": "ocds-r6ebe6-0000847844",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "NHS Grampian is undertaking this procurement for the provision, implementation, configuration, licensing, hosting, support, maintenance and ongoing enhancement of a Computerised Maintenance Management System (CMMS/CAFM) Solution. The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes. This procurement seeks to secure a suitably qualified and experienced Provider capable of delivering a configurable, scalable and sustainable CMMS/CAFM Solution that supports NHS Grampian's operational and strategic requirements. The Solution shall support the Authority in maintaining statutory and regulatory compliance whilst enabling the effective planning, scheduling, delivery, monitoring and recording of maintenance and compliance activities throughout the Estate.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-06T00:00:00Z",
-    "deadline": "2026-12-04T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48000000",
-      "48421000"
-    ],
-    "status": "active",
-    "relevance": 43,
-    "matched": [
-      "CPV 48000000",
-      "CPV 48421000",
-      "hosting"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568283",
-    "fetched_at": "2026-11-30T18:53:37.714288Z"
-  },
-  {
     "key": "Public Contracts Scotland:rls-1-NOV569081",
     "id": "rls-1-NOV569081",
     "ocid": "ocds-r6ebe6-0000848831",
@@ -9536,6 +8721,84 @@
     "fetched_at": "2026-11-30T18:53:18.782040Z"
   },
   {
+    "key": "eTenders Ireland / TED:844163-2026",
+    "id": "844163-2026",
+    "ocid": null,
+    "title": "Ireland – Energy and related services – P21320 Microgrid and Power Management System Consultant Services",
+    "buyer": "daa plc",
+    "description": "Active Irish public procurement notice published through TED/eTenders.",
+    "source": "eTenders Ireland / TED",
+    "country": "Ireland",
+    "published_at": "2026-12-04T01:00:00Z",
+    "deadline": "2026-12-16T12:00:00Z",
+    "value": null,
+    "currency": "EUR",
+    "cpv": [
+      "71314000",
+      "72246000",
+      "71314300",
+      "71313000",
+      "72220000",
+      "71323100",
+      "71300000",
+      "71314000",
+      "72246000",
+      "71314300",
+      "71313000",
+      "72220000",
+      "71323100",
+      "71300000"
+    ],
+    "status": "active",
+    "relevance": 40,
+    "matched": [
+      "CPV 72220000",
+      "CPV 72246000"
+    ],
+    "url": "https://ted.europa.eu/en/notice/-/detail/844163-2026",
+    "fetched_at": "2026-12-04T14:36:58.800749Z"
+  },
+  {
+    "key": "eTenders Ireland / TED:843357-2026",
+    "id": "843357-2026",
+    "ocid": null,
+    "title": "Ireland – Call centre – TR4235 - Provision of NCCC Overflow Contact Centre Services",
+    "buyer": "Electricity Supply Board ( ESB )",
+    "description": "Active Irish public procurement notice published through TED/eTenders.",
+    "source": "eTenders Ireland / TED",
+    "country": "Ireland",
+    "published_at": "2026-12-04T01:00:00Z",
+    "deadline": "2026-12-16T12:00:00Z",
+    "value": null,
+    "currency": "EUR",
+    "cpv": [
+      "79512000",
+      "79342300",
+      "79342320",
+      "79510000",
+      "79511000",
+      "72253000",
+      "72253100",
+      "71356300",
+      "79512000",
+      "79342300",
+      "79342320",
+      "79510000",
+      "79511000",
+      "72253000",
+      "72253100",
+      "71356300"
+    ],
+    "status": "active",
+    "relevance": 40,
+    "matched": [
+      "CPV 72253000",
+      "CPV 72253100"
+    ],
+    "url": "https://ted.europa.eu/en/notice/-/detail/843357-2026",
+    "fetched_at": "2026-12-04T14:36:58.801703Z"
+  },
+  {
     "key": "eTenders Ireland / TED:789206-2026",
     "id": "789206-2026",
     "ocid": null,
@@ -9597,6 +8860,31 @@
     "fetched_at": "2026-12-02T15:32:36.269804Z"
   },
   {
+    "key": "Find a Tender:114959-2026",
+    "id": "114959-2026",
+    "ocid": "ocds-h6vhtk-07cad5",
+    "title": "Software - On Premise",
+    "buyer": "The City of Liverpool College",
+    "description": "Direct award via Vertical Application Solutions framework ref RM6259, Lot 2: Education, Community Health and Social Care Solutions. Services include ProSolution software and related subscriptions. This contract is for 3 years, with the option to extend for an additional 2 x 1 years",
+    "source": "Find a Tender",
+    "country": "United Kingdom",
+    "published_at": "2026-12-04T09:49:38Z",
+    "deadline": "2026-12-05T00:00:00Z",
+    "value": null,
+    "currency": null,
+    "cpv": [
+      "48000000"
+    ],
+    "status": "active",
+    "relevance": 38,
+    "matched": [
+      "CPV 48000000",
+      "software"
+    ],
+    "url": "https://www.find-tender.service.gov.uk/Notice/114959-2026",
+    "fetched_at": "2026-12-04T14:36:16.179954Z"
+  },
+  {
     "key": "Public Contracts Scotland:rls-4-NOV569737",
     "id": "rls-4-NOV569737",
     "ocid": "ocds-r6ebe6-0000849663",
@@ -9649,33 +8937,6 @@
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV569737",
     "fetched_at": "2026-11-30T18:53:37.708027Z"
-  },
-  {
-    "key": "Find a Tender:101965-2026",
-    "id": "101965-2026",
-    "ocid": "ocds-h6vhtk-079230",
-    "title": "Supply, Installation and Support of On-Bus Destination Display Equipment and Audio Visual Announcements (AVA)",
-    "buyer": "South Yorkshire Mayoral Combined Authority",
-    "description": "South Yorkshire Mayoral Combined Authority is seeking a supplier for the design, supply, installation, commissioning, integration, maintenance and support of on-bus destination display equipment and an audio visual announcement system for the franchised bus fleet. The requirement covers 723 vehicles, with equipment fitted at the vehicle manufacturer’s premises during vehicle build. The Authority reserves the right to order up to a maximum of 1,100 destination display units and up to a maximum of 1,100 AVA units during the contract period at the tendered rates, without a further tendering exercise, to allow for fleet growth and replacements. The contract has an initial term to 10 September 2032, with up to four further periods of twelve months each at the Authority’s sole discretion, to a maximum end date of 10 September 2036. The estimated value includes the optional additional orders and the extension periods.",
-    "source": "Find a Tender",
-    "country": "United Kingdom",
-    "published_at": "2026-10-28T11:19:55Z",
-    "deadline": "2026-12-04T12:00:00Z",
-    "value": 20000000.0,
-    "currency": "GBP",
-    "cpv": [
-      "48813000",
-      "48813200"
-    ],
-    "status": "active",
-    "relevance": 36,
-    "matched": [
-      "CPV 48813000",
-      "CPV 48813200",
-      "integration"
-    ],
-    "url": "https://www.find-tender.service.gov.uk/Notice/101965-2026",
-    "fetched_at": "2026-10-30T22:53:52.772923Z"
   },
   {
     "key": "Public Contracts Scotland:rls-22-NOV569396",
@@ -10727,7 +9988,7 @@
       "CPV 72316000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/838195-2026",
-    "fetched_at": "2026-12-03T20:07:56.990681Z"
+    "fetched_at": "2026-12-04T14:36:58.806825Z"
   },
   {
     "key": "Find a Tender:096433-2026",
@@ -12128,7 +11389,7 @@
       "CPV 72300000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/828407-2026",
-    "fetched_at": "2026-12-03T20:07:56.999151Z"
+    "fetched_at": "2026-12-04T14:36:58.811658Z"
   },
   {
     "key": "eTenders Ireland / TED:838575-2026",
@@ -12181,7 +11442,7 @@
       "CPV 72220000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/838575-2026",
-    "fetched_at": "2026-12-03T20:07:56.991319Z"
+    "fetched_at": "2026-12-04T14:36:58.807145Z"
   },
   {
     "key": "eTenders Ireland / TED:814200-2026",
@@ -12244,7 +11505,7 @@
       "CPV 72000000"
     ],
     "url": "https://www.find-tender.service.gov.uk/Notice/114851-2026",
-    "fetched_at": "2026-12-03T20:07:05.233058Z"
+    "fetched_at": "2026-12-04T14:36:16.180152Z"
   },
   {
     "key": "Public Contracts Scotland:rls-2-DEC570140",
@@ -12270,823 +11531,7 @@
       "CPV 72000000"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570140",
-    "fetched_at": "2026-12-03T20:07:49.783713Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-1-NOV567903",
-    "id": "rls-1-NOV567903",
-    "ocid": "ocds-r6ebe6-0000847310",
-    "title": "Provision of IT Disaster Recovery plan",
-    "buyer": "Cairngorms National Park Authority",
-    "description": "The Park Authority is seeking specialist support to review and strengthen the alignment between Business Continuity (BC) and IT Disaster Recovery (ITDR) arrangements.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-02T00:00:00Z",
-    "deadline": "2026-12-04T10:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72000000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72000000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV567903",
-    "fetched_at": "2026-11-03T01:29:34.142094Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-5-NOV567903",
-    "id": "rls-5-NOV567903",
-    "ocid": "ocds-r6ebe6-0000847310",
-    "title": "Provision of IT Disaster Recovery plan",
-    "buyer": "Cairngorms National Park Authority",
-    "description": "The Park Authority is seeking specialist support to review and strengthen the alignment between Business Continuity (BC) and IT Disaster Recovery (ITDR) arrangements.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-02T00:00:00Z",
-    "deadline": "2026-12-04T10:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72000000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72000000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV567903",
-    "fetched_at": "2026-11-03T13:57:09.705790Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-6-NOV567903",
-    "id": "rls-6-NOV567903",
-    "ocid": "ocds-r6ebe6-0000847310",
-    "title": "Provision of IT Disaster Recovery plan",
-    "buyer": "Cairngorms National Park Authority",
-    "description": "The Park Authority is seeking specialist support to review and strengthen the alignment between Business Continuity (BC) and IT Disaster Recovery (ITDR) arrangements.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-02T00:00:00Z",
-    "deadline": "2026-12-04T10:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72000000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72000000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV567903",
-    "fetched_at": "2026-11-03T23:55:57.146315Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-7-NOV567903",
-    "id": "rls-7-NOV567903",
-    "ocid": "ocds-r6ebe6-0000847310",
-    "title": "Provision of IT Disaster Recovery plan",
-    "buyer": "Cairngorms National Park Authority",
-    "description": "The Park Authority is seeking specialist support to review and strengthen the alignment between Business Continuity (BC) and IT Disaster Recovery (ITDR) arrangements.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-02T00:00:00Z",
-    "deadline": "2026-12-04T10:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72000000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72000000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV567903",
-    "fetched_at": "2026-11-04T14:11:21.655122Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-12-NOV567903",
-    "id": "rls-12-NOV567903",
-    "ocid": "ocds-r6ebe6-0000847310",
-    "title": "Provision of IT Disaster Recovery plan",
-    "buyer": "Cairngorms National Park Authority",
-    "description": "The Park Authority is seeking specialist support to review and strengthen the alignment between Business Continuity (BC) and IT Disaster Recovery (ITDR) arrangements.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-02T00:00:00Z",
-    "deadline": "2026-12-04T10:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72000000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72000000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV567903",
-    "fetched_at": "2026-11-05T00:15:57.597213Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-17-NOV567903",
-    "id": "rls-17-NOV567903",
-    "ocid": "ocds-r6ebe6-0000847310",
-    "title": "Provision of IT Disaster Recovery plan",
-    "buyer": "Cairngorms National Park Authority",
-    "description": "The Park Authority is seeking specialist support to review and strengthen the alignment between Business Continuity (BC) and IT Disaster Recovery (ITDR) arrangements.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-02T00:00:00Z",
-    "deadline": "2026-12-04T10:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72000000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72000000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV567903",
-    "fetched_at": "2026-11-05T14:26:41.887903Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-20-NOV567903",
-    "id": "rls-20-NOV567903",
-    "ocid": "ocds-r6ebe6-0000847310",
-    "title": "Provision of IT Disaster Recovery plan",
-    "buyer": "Cairngorms National Park Authority",
-    "description": "The Park Authority is seeking specialist support to review and strengthen the alignment between Business Continuity (BC) and IT Disaster Recovery (ITDR) arrangements.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-02T00:00:00Z",
-    "deadline": "2026-12-04T10:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72000000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72000000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV567903",
-    "fetched_at": "2026-11-06T00:00:38.487616Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-25-NOV567903",
-    "id": "rls-25-NOV567903",
-    "ocid": "ocds-r6ebe6-0000847310",
-    "title": "Provision of IT Disaster Recovery plan",
-    "buyer": "Cairngorms National Park Authority",
-    "description": "The Park Authority is seeking specialist support to review and strengthen the alignment between Business Continuity (BC) and IT Disaster Recovery (ITDR) arrangements.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-02T00:00:00Z",
-    "deadline": "2026-12-04T10:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72000000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72000000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV567903",
-    "fetched_at": "2026-11-06T14:03:11.086069Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-30-NOV567903",
-    "id": "rls-30-NOV567903",
-    "ocid": "ocds-r6ebe6-0000847310",
-    "title": "Provision of IT Disaster Recovery plan",
-    "buyer": "Cairngorms National Park Authority",
-    "description": "The Park Authority is seeking specialist support to review and strengthen the alignment between Business Continuity (BC) and IT Disaster Recovery (ITDR) arrangements.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-02T00:00:00Z",
-    "deadline": "2026-12-04T10:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72000000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72000000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV567903",
-    "fetched_at": "2026-11-08T22:44:10.804068Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-33-NOV567903",
-    "id": "rls-33-NOV567903",
-    "ocid": "ocds-r6ebe6-0000847310",
-    "title": "Provision of IT Disaster Recovery plan",
-    "buyer": "Cairngorms National Park Authority",
-    "description": "The Park Authority is seeking specialist support to review and strengthen the alignment between Business Continuity (BC) and IT Disaster Recovery (ITDR) arrangements.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-02T00:00:00Z",
-    "deadline": "2026-12-04T10:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72000000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72000000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV567903",
-    "fetched_at": "2026-11-09T15:50:16.071076Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-35-NOV567903",
-    "id": "rls-35-NOV567903",
-    "ocid": "ocds-r6ebe6-0000847310",
-    "title": "Provision of IT Disaster Recovery plan",
-    "buyer": "Cairngorms National Park Authority",
-    "description": "The Park Authority is seeking specialist support to review and strengthen the alignment between Business Continuity (BC) and IT Disaster Recovery (ITDR) arrangements.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-02T00:00:00Z",
-    "deadline": "2026-12-04T10:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72000000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72000000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV567903",
-    "fetched_at": "2026-11-10T01:57:07.761674Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-39-NOV567903",
-    "id": "rls-39-NOV567903",
-    "ocid": "ocds-r6ebe6-0000847310",
-    "title": "Provision of IT Disaster Recovery plan",
-    "buyer": "Cairngorms National Park Authority",
-    "description": "The Park Authority is seeking specialist support to review and strengthen the alignment between Business Continuity (BC) and IT Disaster Recovery (ITDR) arrangements.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-02T00:00:00Z",
-    "deadline": "2026-12-04T10:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72000000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72000000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV567903",
-    "fetched_at": "2026-11-10T14:40:48.399897Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-41-NOV567903",
-    "id": "rls-41-NOV567903",
-    "ocid": "ocds-r6ebe6-0000847310",
-    "title": "Provision of IT Disaster Recovery plan",
-    "buyer": "Cairngorms National Park Authority",
-    "description": "The Park Authority is seeking specialist support to review and strengthen the alignment between Business Continuity (BC) and IT Disaster Recovery (ITDR) arrangements.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-02T00:00:00Z",
-    "deadline": "2026-12-04T10:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72000000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72000000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV567903",
-    "fetched_at": "2026-11-10T23:58:07.914086Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-43-NOV567903",
-    "id": "rls-43-NOV567903",
-    "ocid": "ocds-r6ebe6-0000847310",
-    "title": "Provision of IT Disaster Recovery plan",
-    "buyer": "Cairngorms National Park Authority",
-    "description": "The Park Authority is seeking specialist support to review and strengthen the alignment between Business Continuity (BC) and IT Disaster Recovery (ITDR) arrangements.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-02T00:00:00Z",
-    "deadline": "2026-12-04T10:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72000000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72000000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV567903",
-    "fetched_at": "2026-11-11T13:56:26.431680Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-44-NOV567903",
-    "id": "rls-44-NOV567903",
-    "ocid": "ocds-r6ebe6-0000847310",
-    "title": "Provision of IT Disaster Recovery plan",
-    "buyer": "Cairngorms National Park Authority",
-    "description": "The Park Authority is seeking specialist support to review and strengthen the alignment between Business Continuity (BC) and IT Disaster Recovery (ITDR) arrangements.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-02T00:00:00Z",
-    "deadline": "2026-12-04T10:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72000000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72000000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV567903",
-    "fetched_at": "2026-11-12T01:25:23.266092Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-52-NOV567903",
-    "id": "rls-52-NOV567903",
-    "ocid": "ocds-r6ebe6-0000847310",
-    "title": "Provision of IT Disaster Recovery plan",
-    "buyer": "Cairngorms National Park Authority",
-    "description": "The Park Authority is seeking specialist support to review and strengthen the alignment between Business Continuity (BC) and IT Disaster Recovery (ITDR) arrangements.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-02T00:00:00Z",
-    "deadline": "2026-12-04T10:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72000000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72000000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV567903",
-    "fetched_at": "2026-11-12T14:57:28.077424Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-53-NOV567903",
-    "id": "rls-53-NOV567903",
-    "ocid": "ocds-r6ebe6-0000847310",
-    "title": "Provision of IT Disaster Recovery plan",
-    "buyer": "Cairngorms National Park Authority",
-    "description": "The Park Authority is seeking specialist support to review and strengthen the alignment between Business Continuity (BC) and IT Disaster Recovery (ITDR) arrangements.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-02T00:00:00Z",
-    "deadline": "2026-12-04T10:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72000000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72000000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV567903",
-    "fetched_at": "2026-11-13T00:02:33.287724Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-56-NOV567903",
-    "id": "rls-56-NOV567903",
-    "ocid": "ocds-r6ebe6-0000847310",
-    "title": "Provision of IT Disaster Recovery plan",
-    "buyer": "Cairngorms National Park Authority",
-    "description": "The Park Authority is seeking specialist support to review and strengthen the alignment between Business Continuity (BC) and IT Disaster Recovery (ITDR) arrangements.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-02T00:00:00Z",
-    "deadline": "2026-12-04T10:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72000000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72000000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV567903",
-    "fetched_at": "2026-11-13T14:23:10.546925Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-58-NOV567903",
-    "id": "rls-58-NOV567903",
-    "ocid": "ocds-r6ebe6-0000847310",
-    "title": "Provision of IT Disaster Recovery plan",
-    "buyer": "Cairngorms National Park Authority",
-    "description": "The Park Authority is seeking specialist support to review and strengthen the alignment between Business Continuity (BC) and IT Disaster Recovery (ITDR) arrangements.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-02T00:00:00Z",
-    "deadline": "2026-12-04T10:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72000000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72000000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV567903",
-    "fetched_at": "2026-11-15T23:21:58.786197Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-62-NOV567903",
-    "id": "rls-62-NOV567903",
-    "ocid": "ocds-r6ebe6-0000847310",
-    "title": "Provision of IT Disaster Recovery plan",
-    "buyer": "Cairngorms National Park Authority",
-    "description": "The Park Authority is seeking specialist support to review and strengthen the alignment between Business Continuity (BC) and IT Disaster Recovery (ITDR) arrangements.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-02T00:00:00Z",
-    "deadline": "2026-12-04T10:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72000000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72000000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV567903",
-    "fetched_at": "2026-11-16T15:27:18.190411Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-66-NOV567903",
-    "id": "rls-66-NOV567903",
-    "ocid": "ocds-r6ebe6-0000847310",
-    "title": "Provision of IT Disaster Recovery plan",
-    "buyer": "Cairngorms National Park Authority",
-    "description": "The Park Authority is seeking specialist support to review and strengthen the alignment between Business Continuity (BC) and IT Disaster Recovery (ITDR) arrangements.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-02T00:00:00Z",
-    "deadline": "2026-12-04T10:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72000000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72000000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV567903",
-    "fetched_at": "2026-11-17T02:24:32.555402Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-68-NOV567903",
-    "id": "rls-68-NOV567903",
-    "ocid": "ocds-r6ebe6-0000847310",
-    "title": "Provision of IT Disaster Recovery plan",
-    "buyer": "Cairngorms National Park Authority",
-    "description": "The Park Authority is seeking specialist support to review and strengthen the alignment between Business Continuity (BC) and IT Disaster Recovery (ITDR) arrangements.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-02T00:00:00Z",
-    "deadline": "2026-12-04T10:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72000000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72000000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV567903",
-    "fetched_at": "2026-11-17T15:48:28.104585Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-71-NOV567903",
-    "id": "rls-71-NOV567903",
-    "ocid": "ocds-r6ebe6-0000847310",
-    "title": "Provision of IT Disaster Recovery plan",
-    "buyer": "Cairngorms National Park Authority",
-    "description": "The Park Authority is seeking specialist support to review and strengthen the alignment between Business Continuity (BC) and IT Disaster Recovery (ITDR) arrangements.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-02T00:00:00Z",
-    "deadline": "2026-12-04T10:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72000000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72000000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV567903",
-    "fetched_at": "2026-11-18T01:33:42.152269Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-77-NOV567903",
-    "id": "rls-77-NOV567903",
-    "ocid": "ocds-r6ebe6-0000847310",
-    "title": "Provision of IT Disaster Recovery plan",
-    "buyer": "Cairngorms National Park Authority",
-    "description": "The Park Authority is seeking specialist support to review and strengthen the alignment between Business Continuity (BC) and IT Disaster Recovery (ITDR) arrangements.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-02T00:00:00Z",
-    "deadline": "2026-12-04T10:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72000000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72000000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV567903",
-    "fetched_at": "2026-11-19T01:02:18.534068Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-78-NOV567903",
-    "id": "rls-78-NOV567903",
-    "ocid": "ocds-r6ebe6-0000847310",
-    "title": "Provision of IT Disaster Recovery plan",
-    "buyer": "Cairngorms National Park Authority",
-    "description": "The Park Authority is seeking specialist support to review and strengthen the alignment between Business Continuity (BC) and IT Disaster Recovery (ITDR) arrangements.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-02T00:00:00Z",
-    "deadline": "2026-12-04T10:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72000000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72000000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV567903",
-    "fetched_at": "2026-11-19T15:35:38.754707Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-79-NOV567903",
-    "id": "rls-79-NOV567903",
-    "ocid": "ocds-r6ebe6-0000847310",
-    "title": "Provision of IT Disaster Recovery plan",
-    "buyer": "Cairngorms National Park Authority",
-    "description": "The Park Authority is seeking specialist support to review and strengthen the alignment between Business Continuity (BC) and IT Disaster Recovery (ITDR) arrangements.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-02T00:00:00Z",
-    "deadline": "2026-12-04T10:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72000000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72000000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV567903",
-    "fetched_at": "2026-11-20T01:08:38.436764Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-87-NOV567903",
-    "id": "rls-87-NOV567903",
-    "ocid": "ocds-r6ebe6-0000847310",
-    "title": "Provision of IT Disaster Recovery plan",
-    "buyer": "Cairngorms National Park Authority",
-    "description": "The Park Authority is seeking specialist support to review and strengthen the alignment between Business Continuity (BC) and IT Disaster Recovery (ITDR) arrangements.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-02T00:00:00Z",
-    "deadline": "2026-12-04T10:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72000000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72000000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV567903",
-    "fetched_at": "2026-11-20T15:14:24.432290Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-90-NOV567903",
-    "id": "rls-90-NOV567903",
-    "ocid": "ocds-r6ebe6-0000847310",
-    "title": "Provision of IT Disaster Recovery plan",
-    "buyer": "Cairngorms National Park Authority",
-    "description": "The Park Authority is seeking specialist support to review and strengthen the alignment between Business Continuity (BC) and IT Disaster Recovery (ITDR) arrangements.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-02T00:00:00Z",
-    "deadline": "2026-12-04T10:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72000000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72000000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV567903",
-    "fetched_at": "2026-11-23T00:08:18.009030Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-98-NOV567903",
-    "id": "rls-98-NOV567903",
-    "ocid": "ocds-r6ebe6-0000847310",
-    "title": "Provision of IT Disaster Recovery plan",
-    "buyer": "Cairngorms National Park Authority",
-    "description": "The Park Authority is seeking specialist support to review and strengthen the alignment between Business Continuity (BC) and IT Disaster Recovery (ITDR) arrangements.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-02T00:00:00Z",
-    "deadline": "2026-12-04T10:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72000000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72000000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV567903",
-    "fetched_at": "2026-11-24T04:15:10.520372Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-102-NOV567903",
-    "id": "rls-102-NOV567903",
-    "ocid": "ocds-r6ebe6-0000847310",
-    "title": "Provision of IT Disaster Recovery plan",
-    "buyer": "Cairngorms National Park Authority",
-    "description": "The Park Authority is seeking specialist support to review and strengthen the alignment between Business Continuity (BC) and IT Disaster Recovery (ITDR) arrangements.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-02T00:00:00Z",
-    "deadline": "2026-12-04T10:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72000000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72000000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV567903",
-    "fetched_at": "2026-11-25T02:58:56.801497Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-104-NOV567903",
-    "id": "rls-104-NOV567903",
-    "ocid": "ocds-r6ebe6-0000847310",
-    "title": "Provision of IT Disaster Recovery plan",
-    "buyer": "Cairngorms National Park Authority",
-    "description": "The Park Authority is seeking specialist support to review and strengthen the alignment between Business Continuity (BC) and IT Disaster Recovery (ITDR) arrangements.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-02T00:00:00Z",
-    "deadline": "2026-12-04T10:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72000000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72000000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV567903",
-    "fetched_at": "2026-11-26T02:07:01.898264Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-107-NOV567903",
-    "id": "rls-107-NOV567903",
-    "ocid": "ocds-r6ebe6-0000847310",
-    "title": "Provision of IT Disaster Recovery plan",
-    "buyer": "Cairngorms National Park Authority",
-    "description": "The Park Authority is seeking specialist support to review and strengthen the alignment between Business Continuity (BC) and IT Disaster Recovery (ITDR) arrangements.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-02T00:00:00Z",
-    "deadline": "2026-12-04T10:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72000000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72000000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV567903",
-    "fetched_at": "2026-11-27T02:06:11.900955Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-111-NOV567903",
-    "id": "rls-111-NOV567903",
-    "ocid": "ocds-r6ebe6-0000847310",
-    "title": "Provision of IT Disaster Recovery plan",
-    "buyer": "Cairngorms National Park Authority",
-    "description": "The Park Authority is seeking specialist support to review and strengthen the alignment between Business Continuity (BC) and IT Disaster Recovery (ITDR) arrangements.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-02T00:00:00Z",
-    "deadline": "2026-12-04T10:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72000000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72000000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV567903",
-    "fetched_at": "2026-11-30T01:13:23.176345Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-117-NOV567903",
-    "id": "rls-117-NOV567903",
-    "ocid": "ocds-r6ebe6-0000847310",
-    "title": "Provision of IT Disaster Recovery plan",
-    "buyer": "Cairngorms National Park Authority",
-    "description": "The Park Authority is seeking specialist support to review and strengthen the alignment between Business Continuity (BC) and IT Disaster Recovery (ITDR) arrangements.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-02T00:00:00Z",
-    "deadline": "2026-12-04T10:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72000000"
-    ],
-    "status": "active",
-    "relevance": 25,
-    "matched": [
-      "CPV 72000000"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV567903",
-    "fetched_at": "2026-11-30T18:53:37.716478Z"
+    "fetched_at": "2026-12-04T14:36:52.083628Z"
   },
   {
     "key": "eTenders Ireland / TED:832617-2026",
@@ -13119,7 +11564,7 @@
       "CPV 72224000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/832617-2026",
-    "fetched_at": "2026-12-03T20:07:56.996038Z"
+    "fetched_at": "2026-12-04T14:36:58.810040Z"
   },
   {
     "key": "Find a Tender:109031-2026",
@@ -13434,34 +11879,6 @@
     "fetched_at": "2026-11-30T18:53:18.777275Z"
   },
   {
-    "key": "Find a Tender:106021-2026",
-    "id": "106021-2026",
-    "ocid": "ocds-h6vhtk-06df9f",
-    "title": "The Provision of a Mental Health Crisis Text Support Service on behalf of NHS Cheshire and Merseyside Integrated Care Board",
-    "buyer": "NHS CHESHIRE AND MERSEYSIDE INTEGRATED CARE BOARD",
-    "description": "NHS Cheshire and Merseyside is seeking to engage with the market regarding the provision of an all-age, 24-hour, 7 days a week/ 365 days a year Mental Health Crisis Text Service across Cheshire and Merseyside. The service will provide immediate, accessible and inclusive text-based support for individuals experiencing a mental health crisis and will operate 24 hours a day, 365 days a year. The service is intended to be fully integrated with NHS 111 (Mental Health Option) and local crisis response pathways, ensuring seamless access to urgent mental health support and onward referral where required. The service has been developed in line with NHS England guidance on urgent and emergency mental health care and supports the objectives of the NHS Long Term Plan, the Urgent and Emergency Care Recovery Plan, and national suicide prevention priorities. It aims to improve access to crisis support for people who may experience barriers to traditional services, including those affected by stigma, communication difficulties, disability, sensory needs, or geographical isolation across the region's diverse urban and rural communities. The term of the contract is 2 years, with the option to extend for 2 further periods of up to one year each. The extension options are not guaranteed and will be subject to ongoing service requirements, satisfactory performance, available funding and approval by the Authority. The maximum total contract value, including both potential extensions, is £1,400,000 ex VAT. The ITT deadline date is set as 12pm 4th December 2026, the opportunity can be found within the following link https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110030967?anId=ANONYMOUS",
-    "source": "Find a Tender",
-    "country": "United Kingdom",
-    "published_at": "2026-11-09T09:51:24Z",
-    "deadline": "2026-12-04T12:00:00Z",
-    "value": 1400000.0,
-    "currency": "GBP",
-    "cpv": [
-      "79430000",
-      "85100000",
-      "85121270",
-      "85323000"
-    ],
-    "status": "active",
-    "relevance": 19,
-    "matched": [
-      "cloud",
-      "portal"
-    ],
-    "url": "https://www.find-tender.service.gov.uk/Notice/106021-2026",
-    "fetched_at": "2026-11-12T01:24:56.035240Z"
-  },
-  {
     "key": "eTenders Ireland / TED:834785-2026",
     "id": "834785-2026",
     "ocid": null,
@@ -13484,7 +11901,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/834785-2026",
-    "fetched_at": "2026-12-03T20:07:56.997808Z"
+    "fetched_at": "2026-12-04T14:36:58.811253Z"
   },
   {
     "key": "Public Contracts Scotland:rls-2-NOV569822",
