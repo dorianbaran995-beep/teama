@@ -475,7 +475,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/834692-2026",
-    "fetched_at": "2026-12-04T14:36:58.809914Z"
+    "fetched_at": "2026-12-05T01:39:48.245545Z"
   },
   {
     "key": "Public Contracts Scotland:rls-11-DEC569850",
@@ -566,6 +566,36 @@
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC569850",
     "fetched_at": "2026-12-04T14:36:57.461233Z"
+  },
+  {
+    "key": "Public Contracts Scotland:rls-22-DEC569850",
+    "id": "rls-22-DEC569850",
+    "ocid": "ocds-r6ebe6-0000849812",
+    "title": "Procurement, Installation and Integration of Digital Infrastructure for an Asset Integrity Test & Demonstration Facility",
+    "buyer": "Net Zero Technology Centre Limited",
+    "description": "The Net Zero Technology Centre (NZTC) invites tenders for the procurement, supply, installation, configuration, integration, testing, commissioning and handover of the Zone 3 digital infrastructure for the Asset Integrity Test & Demonstration Centre (AITC) at the Technology Testing Hub, Bridge of Don, Aberdeen. The successful Supplier will deliver a complete operational digital platform supporting industrial connectivity, data acquisition, edge processing, secure data storage, visualisation, data export and remote collaboration. The scope includes implementation engineering, supply of hardware, software, licences, cabling and associated equipment, installation and configuration, networking, cybersecurity, integration with defined Zone 1 and Zone 2 interfaces, testing, commissioning, documentation, familiarisation and handover. Zone 1 and Zone 2 process equipment, local controls and protective functions are excluded except for the expressly defined digital interfaces.",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-01T00:00:00Z",
+    "deadline": "2026-12-18T16:00:00Z",
+    "value": 50000.0,
+    "currency": "GBP",
+    "cpv": [
+      "32424000"
+    ],
+    "status": "active",
+    "relevance": 82,
+    "matched": [
+      "CPV 32424000",
+      "cybersecurity",
+      "digital platform",
+      "infrastructure",
+      "integration",
+      "network",
+      "software"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC569850",
+    "fetched_at": "2026-12-05T01:39:46.835394Z"
   },
   {
     "key": "Public Contracts Scotland:rls-32-NOV568928",
@@ -1289,7 +1319,7 @@
       "CPV 48190000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/829394-2026",
-    "fetched_at": "2026-12-04T14:37:15.279816Z"
+    "fetched_at": "2026-12-05T01:40:00.655569Z"
   },
   {
     "key": "Poland / TED:825027-2026",
@@ -1321,7 +1351,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/825027-2026",
-    "fetched_at": "2026-12-04T14:37:16.317696Z"
+    "fetched_at": "2026-12-05T01:40:01.498961Z"
   },
   {
     "key": "eTenders Ireland / TED:814242-2026",
@@ -1705,7 +1735,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/837825-2026",
-    "fetched_at": "2026-12-04T14:36:58.807601Z"
+    "fetched_at": "2026-12-05T01:39:48.243029Z"
   },
   {
     "key": "eTenders Ireland / TED:807168-2026",
@@ -1882,7 +1912,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/841922-2026",
-    "fetched_at": "2026-12-04T14:36:58.804339Z"
+    "fetched_at": "2026-12-05T01:39:48.240573Z"
   },
   {
     "key": "eTenders Ireland / TED:791282-2026",
@@ -4897,7 +4927,7 @@
       "support and maintenance"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/844489-2026",
-    "fetched_at": "2026-12-04T14:36:58.800284Z"
+    "fetched_at": "2026-12-05T01:39:48.235838Z"
   },
   {
     "key": "eTenders Ireland / TED:802020-2026",
@@ -8756,7 +8786,7 @@
       "CPV 72246000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/844163-2026",
-    "fetched_at": "2026-12-04T14:36:58.800749Z"
+    "fetched_at": "2026-12-05T01:39:48.236298Z"
   },
   {
     "key": "eTenders Ireland / TED:843357-2026",
@@ -8796,7 +8826,7 @@
       "CPV 72253100"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/843357-2026",
-    "fetched_at": "2026-12-04T14:36:58.801703Z"
+    "fetched_at": "2026-12-05T01:39:48.236908Z"
   },
   {
     "key": "eTenders Ireland / TED:789206-2026",
@@ -8858,31 +8888,6 @@
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/821497-2026",
     "fetched_at": "2026-12-02T15:32:36.269804Z"
-  },
-  {
-    "key": "Find a Tender:114959-2026",
-    "id": "114959-2026",
-    "ocid": "ocds-h6vhtk-07cad5",
-    "title": "Software - On Premise",
-    "buyer": "The City of Liverpool College",
-    "description": "Direct award via Vertical Application Solutions framework ref RM6259, Lot 2: Education, Community Health and Social Care Solutions. Services include ProSolution software and related subscriptions. This contract is for 3 years, with the option to extend for an additional 2 x 1 years",
-    "source": "Find a Tender",
-    "country": "United Kingdom",
-    "published_at": "2026-12-04T09:49:38Z",
-    "deadline": "2026-12-05T00:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48000000"
-    ],
-    "status": "active",
-    "relevance": 38,
-    "matched": [
-      "CPV 48000000",
-      "software"
-    ],
-    "url": "https://www.find-tender.service.gov.uk/Notice/114959-2026",
-    "fetched_at": "2026-12-04T14:36:16.179954Z"
   },
   {
     "key": "Public Contracts Scotland:rls-4-NOV569737",
@@ -9988,7 +9993,7 @@
       "CPV 72316000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/838195-2026",
-    "fetched_at": "2026-12-04T14:36:58.806825Z"
+    "fetched_at": "2026-12-05T01:39:48.242397Z"
   },
   {
     "key": "Find a Tender:096433-2026",
@@ -11389,7 +11394,7 @@
       "CPV 72300000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/828407-2026",
-    "fetched_at": "2026-12-04T14:36:58.811658Z"
+    "fetched_at": "2026-12-05T01:39:48.247259Z"
   },
   {
     "key": "eTenders Ireland / TED:838575-2026",
@@ -11442,7 +11447,7 @@
       "CPV 72220000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/838575-2026",
-    "fetched_at": "2026-12-04T14:36:58.807145Z"
+    "fetched_at": "2026-12-05T01:39:48.242727Z"
   },
   {
     "key": "eTenders Ireland / TED:814200-2026",
@@ -11505,7 +11510,7 @@
       "CPV 72000000"
     ],
     "url": "https://www.find-tender.service.gov.uk/Notice/114851-2026",
-    "fetched_at": "2026-12-04T14:36:16.180152Z"
+    "fetched_at": "2026-12-05T01:39:07.102621Z"
   },
   {
     "key": "Public Contracts Scotland:rls-2-DEC570140",
@@ -11531,7 +11536,7 @@
       "CPV 72000000"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570140",
-    "fetched_at": "2026-12-04T14:36:52.083628Z"
+    "fetched_at": "2026-12-05T01:39:42.729213Z"
   },
   {
     "key": "eTenders Ireland / TED:832617-2026",
@@ -11564,7 +11569,7 @@
       "CPV 72224000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/832617-2026",
-    "fetched_at": "2026-12-04T14:36:58.810040Z"
+    "fetched_at": "2026-12-05T01:39:48.245813Z"
   },
   {
     "key": "Find a Tender:109031-2026",
@@ -11901,7 +11906,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/834785-2026",
-    "fetched_at": "2026-12-04T14:36:58.811253Z"
+    "fetched_at": "2026-12-05T01:39:48.246942Z"
   },
   {
     "key": "Public Contracts Scotland:rls-2-NOV569822",
