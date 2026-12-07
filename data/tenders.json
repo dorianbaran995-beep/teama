@@ -475,7 +475,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/834692-2026",
-    "fetched_at": "2026-12-06T15:29:12.523950Z"
+    "fetched_at": "2026-12-07T01:05:07.287274Z"
   },
   {
     "key": "Public Contracts Scotland:rls-11-DEC569850",
@@ -595,7 +595,7 @@
       "software"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC569850",
-    "fetched_at": "2026-12-06T15:29:10.435455Z"
+    "fetched_at": "2026-12-07T01:05:06.133299Z"
   },
   {
     "key": "Public Contracts Scotland:rls-32-NOV568928",
@@ -1092,6 +1092,35 @@
     "fetched_at": "2026-12-01T08:54:06.808282Z"
   },
   {
+    "key": "eTenders Ireland / TED:847873-2026",
+    "id": "847873-2026",
+    "ocid": null,
+    "title": "Ireland – Business analysis consultancy services – RFAPD for the provision of Enterprise AI Adoption and Capability Development Services divided into 4 Lots to Technology Ireland ICT Skillne",
+    "buyer": "Technology Ireland ICT Skillnet",
+    "description": "Active Irish public procurement notice published through TED/eTenders.",
+    "source": "eTenders Ireland / TED",
+    "country": "Ireland",
+    "published_at": "2026-12-07T01:00:00Z",
+    "deadline": "2031-10-05T12:00:00Z",
+    "value": null,
+    "currency": "EUR",
+    "cpv": [
+      "72221000",
+      "72221000",
+      "72221000",
+      "72221000",
+      "72221000"
+    ],
+    "status": "active",
+    "relevance": 58,
+    "matched": [
+      "CPV 72221000",
+      "ict"
+    ],
+    "url": "https://ted.europa.eu/en/notice/-/detail/847873-2026",
+    "fetched_at": "2026-12-07T01:05:07.277947Z"
+  },
+  {
     "key": "eTenders Ireland / TED:781832-2026",
     "id": "781832-2026",
     "ocid": null,
@@ -1319,7 +1348,7 @@
       "CPV 48190000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/829394-2026",
-    "fetched_at": "2026-12-06T15:29:31.137436Z"
+    "fetched_at": "2026-12-07T01:05:19.492823Z"
   },
   {
     "key": "Poland / TED:825027-2026",
@@ -1735,7 +1764,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/837825-2026",
-    "fetched_at": "2026-12-06T15:29:12.521734Z"
+    "fetched_at": "2026-12-07T01:05:07.285085Z"
   },
   {
     "key": "eTenders Ireland / TED:807168-2026",
@@ -1912,7 +1941,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/841922-2026",
-    "fetched_at": "2026-12-06T15:29:12.518295Z"
+    "fetched_at": "2026-12-07T01:05:07.281702Z"
   },
   {
     "key": "eTenders Ireland / TED:791282-2026",
@@ -1956,6 +1985,45 @@
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/791282-2026",
     "fetched_at": "2026-11-20T01:08:39.755841Z"
+  },
+  {
+    "key": "eTenders Ireland / TED:849002-2026",
+    "id": "849002-2026",
+    "ocid": null,
+    "title": "Ireland – IT services: consulting, software development, Internet and support – Single-Party Framework Agreement for the provision, implementation and support of a Phased Source to Pay System (S2P) and associated services",
+    "buyer": "Pobal",
+    "description": "Active Irish public procurement notice published through TED/eTenders.",
+    "source": "eTenders Ireland / TED",
+    "country": "Ireland",
+    "published_at": "2026-12-07T01:00:00Z",
+    "deadline": "2027-01-12T12:00:00Z",
+    "value": null,
+    "currency": "EUR",
+    "cpv": [
+      "72000000",
+      "72200000",
+      "72212490",
+      "72500000",
+      "72600000",
+      "48490000",
+      "72000000",
+      "72200000",
+      "72212490",
+      "72500000",
+      "72600000",
+      "48490000"
+    ],
+    "status": "active",
+    "relevance": 58,
+    "matched": [
+      "CPV 72000000",
+      "CPV 72200000",
+      "CPV 72212490",
+      "CPV 72500000",
+      "software"
+    ],
+    "url": "https://ted.europa.eu/en/notice/-/detail/849002-2026",
+    "fetched_at": "2026-12-07T01:05:07.276973Z"
   },
   {
     "key": "eTenders Ireland / TED:791412-2026",
@@ -4927,7 +4995,7 @@
       "support and maintenance"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/844489-2026",
-    "fetched_at": "2026-12-06T15:29:12.515107Z"
+    "fetched_at": "2026-12-07T01:05:07.278571Z"
   },
   {
     "key": "eTenders Ireland / TED:802020-2026",
@@ -7779,6 +7847,89 @@
     "fetched_at": "2026-12-01T08:54:06.808900Z"
   },
   {
+    "key": "eTenders Ireland / TED:849683-2026",
+    "id": "849683-2026",
+    "ocid": null,
+    "title": "Ireland – Business development consultancy services – Mayo County Council - the provision of consultancy services for the delivery of Digital and AI for Business",
+    "buyer": "Mayo County Council_1127",
+    "description": "Active Irish public procurement notice published through TED/eTenders.",
+    "source": "eTenders Ireland / TED",
+    "country": "Ireland",
+    "published_at": "2026-12-07T01:00:00Z",
+    "deadline": "2027-01-05T16:00:00Z",
+    "value": null,
+    "currency": "EUR",
+    "cpv": [
+      "79411100",
+      "72222300",
+      "72220000",
+      "72224100",
+      "79410000",
+      "80532000",
+      "79411100",
+      "72222300",
+      "72220000",
+      "72224100",
+      "79410000",
+      "80532000"
+    ],
+    "status": "active",
+    "relevance": 45,
+    "matched": [
+      "CPV 72220000",
+      "CPV 72222300",
+      "CPV 72224100"
+    ],
+    "url": "https://ted.europa.eu/en/notice/-/detail/849683-2026",
+    "fetched_at": "2026-12-07T01:05:07.277635Z"
+  },
+  {
+    "key": "Poland / TED:847096-2026",
+    "id": "847096-2026",
+    "ocid": null,
+    "title": "Poland – Exhibition equipment – przetarg nieograniczony",
+    "buyer": "\"EC1 Łódź - Miasto Kultury\" w Łodzi",
+    "description": "Active Polish public procurement notice published through TED.",
+    "source": "Poland / TED",
+    "country": "Poland",
+    "published_at": "2026-12-07T01:00:00Z",
+    "deadline": "2027-01-15T11:10:00Z",
+    "value": null,
+    "currency": "PLN",
+    "cpv": [
+      "39154000",
+      "31500000",
+      "32320000",
+      "32353000",
+      "38652100",
+      "38653400",
+      "39133000",
+      "39150000",
+      "39171000",
+      "48900000",
+      "45212310",
+      "45311000",
+      "45450000",
+      "51100000",
+      "51120000",
+      "51313000",
+      "71320000",
+      "79932000",
+      "79930000",
+      "72212520",
+      "79822500",
+      "39154000"
+    ],
+    "status": "active",
+    "relevance": 38,
+    "matched": [
+      "CPV 48900000",
+      "CPV 72212520"
+    ],
+    "url": "https://ted.europa.eu/en/notice/-/detail/847096-2026",
+    "fetched_at": "2026-12-07T01:05:07.810501Z"
+  },
+  {
     "key": "Public Contracts Scotland:rls-1-NOV569081",
     "id": "rls-1-NOV569081",
     "ocid": "ocds-r6ebe6-0000848831",
@@ -8751,6 +8902,32 @@
     "fetched_at": "2026-11-30T18:53:18.782040Z"
   },
   {
+    "key": "eTenders Ireland / TED:850281-2026",
+    "id": "850281-2026",
+    "ocid": null,
+    "title": "Ireland – IT services: consulting, software development, Internet and support – Request for Tender for Single Party Framework for the Provision of a Broadband services framework for Dublin City Council",
+    "buyer": "Dublin City Council",
+    "description": "Active Irish public procurement notice published through TED/eTenders.",
+    "source": "eTenders Ireland / TED",
+    "country": "Ireland",
+    "published_at": "2026-12-07T01:00:00Z",
+    "deadline": "2027-01-07T12:00:00Z",
+    "value": null,
+    "currency": "EUR",
+    "cpv": [
+      "72000000",
+      "72000000"
+    ],
+    "status": "active",
+    "relevance": 43,
+    "matched": [
+      "CPV 72000000",
+      "software"
+    ],
+    "url": "https://ted.europa.eu/en/notice/-/detail/850281-2026",
+    "fetched_at": "2026-12-07T01:05:07.277539Z"
+  },
+  {
     "key": "eTenders Ireland / TED:844163-2026",
     "id": "844163-2026",
     "ocid": null,
@@ -8786,7 +8963,7 @@
       "CPV 72246000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/844163-2026",
-    "fetched_at": "2026-12-06T15:29:12.515515Z"
+    "fetched_at": "2026-12-07T01:05:07.278960Z"
   },
   {
     "key": "eTenders Ireland / TED:843357-2026",
@@ -8826,7 +9003,7 @@
       "CPV 72253100"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/843357-2026",
-    "fetched_at": "2026-12-06T15:29:12.515917Z"
+    "fetched_at": "2026-12-07T01:05:07.279392Z"
   },
   {
     "key": "eTenders Ireland / TED:789206-2026",
@@ -9993,7 +10170,7 @@
       "CPV 72316000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/838195-2026",
-    "fetched_at": "2026-12-06T15:29:12.520839Z"
+    "fetched_at": "2026-12-07T01:05:07.284186Z"
   },
   {
     "key": "Find a Tender:096433-2026",
@@ -11447,7 +11624,7 @@
       "CPV 72220000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/838575-2026",
-    "fetched_at": "2026-12-06T15:29:12.521134Z"
+    "fetched_at": "2026-12-07T01:05:07.284480Z"
   },
   {
     "key": "eTenders Ireland / TED:814200-2026",
@@ -11536,7 +11713,7 @@
       "CPV 72000000"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570140",
-    "fetched_at": "2026-12-06T15:29:06.178838Z"
+    "fetched_at": "2026-12-07T01:05:02.217836Z"
   },
   {
     "key": "eTenders Ireland / TED:832617-2026",
@@ -11569,7 +11746,7 @@
       "CPV 72224000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/832617-2026",
-    "fetched_at": "2026-12-06T15:29:12.524194Z"
+    "fetched_at": "2026-12-07T01:05:07.287508Z"
   },
   {
     "key": "Find a Tender:109031-2026",
@@ -11906,7 +12083,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/834785-2026",
-    "fetched_at": "2026-12-06T15:29:12.525020Z"
+    "fetched_at": "2026-12-07T01:05:07.288308Z"
   },
   {
     "key": "Public Contracts Scotland:rls-2-NOV569822",
