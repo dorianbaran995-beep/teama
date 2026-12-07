@@ -475,7 +475,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/834692-2026",
-    "fetched_at": "2026-12-07T01:05:07.287274Z"
+    "fetched_at": "2026-12-07T18:56:52.898480Z"
   },
   {
     "key": "Public Contracts Scotland:rls-11-DEC569850",
@@ -596,6 +596,36 @@
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC569850",
     "fetched_at": "2026-12-07T01:05:06.133299Z"
+  },
+  {
+    "key": "Public Contracts Scotland:rls-33-DEC569850",
+    "id": "rls-33-DEC569850",
+    "ocid": "ocds-r6ebe6-0000849812",
+    "title": "Procurement, Installation and Integration of Digital Infrastructure for an Asset Integrity Test & Demonstration Facility",
+    "buyer": "Net Zero Technology Centre Limited",
+    "description": "The Net Zero Technology Centre (NZTC) invites tenders for the procurement, supply, installation, configuration, integration, testing, commissioning and handover of the Zone 3 digital infrastructure for the Asset Integrity Test & Demonstration Centre (AITC) at the Technology Testing Hub, Bridge of Don, Aberdeen. The successful Supplier will deliver a complete operational digital platform supporting industrial connectivity, data acquisition, edge processing, secure data storage, visualisation, data export and remote collaboration. The scope includes implementation engineering, supply of hardware, software, licences, cabling and associated equipment, installation and configuration, networking, cybersecurity, integration with defined Zone 1 and Zone 2 interfaces, testing, commissioning, documentation, familiarisation and handover. Zone 1 and Zone 2 process equipment, local controls and protective functions are excluded except for the expressly defined digital interfaces.",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-01T00:00:00Z",
+    "deadline": "2026-12-18T16:00:00Z",
+    "value": 50000.0,
+    "currency": "GBP",
+    "cpv": [
+      "32424000"
+    ],
+    "status": "active",
+    "relevance": 82,
+    "matched": [
+      "CPV 32424000",
+      "cybersecurity",
+      "digital platform",
+      "infrastructure",
+      "integration",
+      "network",
+      "software"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC569850",
+    "fetched_at": "2026-12-07T18:56:51.242714Z"
   },
   {
     "key": "Public Contracts Scotland:rls-32-NOV568928",
@@ -1118,7 +1148,7 @@
       "ict"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/847873-2026",
-    "fetched_at": "2026-12-07T01:05:07.277947Z"
+    "fetched_at": "2026-12-07T18:56:52.883151Z"
   },
   {
     "key": "eTenders Ireland / TED:781832-2026",
@@ -1348,7 +1378,7 @@
       "CPV 48190000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/829394-2026",
-    "fetched_at": "2026-12-07T01:05:19.492823Z"
+    "fetched_at": "2026-12-07T18:57:12.791598Z"
   },
   {
     "key": "Poland / TED:825027-2026",
@@ -1764,7 +1794,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/837825-2026",
-    "fetched_at": "2026-12-07T01:05:07.285085Z"
+    "fetched_at": "2026-12-07T18:56:52.894911Z"
   },
   {
     "key": "eTenders Ireland / TED:807168-2026",
@@ -1941,7 +1971,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/841922-2026",
-    "fetched_at": "2026-12-07T01:05:07.281702Z"
+    "fetched_at": "2026-12-07T18:56:52.889915Z"
   },
   {
     "key": "eTenders Ireland / TED:791282-2026",
@@ -2023,964 +2053,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/849002-2026",
-    "fetched_at": "2026-12-07T01:05:07.276973Z"
-  },
-  {
-    "key": "eTenders Ireland / TED:791412-2026",
-    "id": "791412-2026",
-    "ocid": null,
-    "title": "Ireland – Software package and information systems – ICT-615 - Provision of Agile XRM Licences",
-    "buyer": "Health Information and Quality Authority (HIQA)",
-    "description": "Active Irish public procurement notice published through TED/eTenders.",
-    "source": "eTenders Ireland / TED",
-    "country": "Ireland",
-    "published_at": "2026-11-13T01:00:00Z",
-    "deadline": "2026-12-07T15:00:00Z",
-    "value": null,
-    "currency": "EUR",
-    "cpv": [
-      "48000000",
-      "48000000"
-    ],
-    "status": "active",
-    "relevance": 56,
-    "matched": [
-      "CPV 48000000",
-      "ict",
-      "software"
-    ],
-    "url": "https://ted.europa.eu/en/notice/-/detail/791412-2026",
-    "fetched_at": "2026-11-20T01:08:39.756045Z"
-  },
-  {
-    "key": "Find a Tender:105246-2026",
-    "id": "105246-2026",
-    "ocid": "ocds-h6vhtk-07b55c",
-    "title": "Supply and Support of Integrated Workplace Management System",
-    "buyer": "North Ayrshire Council",
-    "description": "North Ayrshire Council (NAC) is seeking to procure a cloud-hosted Integrated Workplace Management System (IWMS) to replace its existing Computer Aided Facilities Management (CAFM) solution. The new solution will provide a single, integrated platform to support the management of the Council's operational property portfolio, encompassing asset management, maintenance management, statutory compliance, financial monitoring, reporting and governance.",
-    "source": "Find a Tender",
-    "country": "United Kingdom",
-    "published_at": "2026-11-05T14:08:39Z",
-    "deadline": "2026-12-07T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72250000",
-      "72263000",
-      "72267100",
-      "72268000"
-    ],
-    "status": "active",
-    "relevance": 53,
-    "matched": [
-      "CPV 72250000",
-      "CPV 72263000",
-      "CPV 72267100",
-      "CPV 72268000",
-      "cloud"
-    ],
-    "url": "https://www.find-tender.service.gov.uk/Notice/105246-2026",
-    "fetched_at": "2026-11-08T13:06:00.057594Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-1-NOV568180",
-    "id": "rls-1-NOV568180",
-    "ocid": "ocds-r6ebe6-0000847479",
-    "title": "Supply and Support of Integrated Workplace Management System",
-    "buyer": "North Ayrshire Council",
-    "description": "North Ayrshire Council (NAC) is seeking to procure a cloud-hosted Integrated Workplace Management System (IWMS) to replace its existing Computer Aided Facilities Management (CAFM) solution. The new solution will provide a single, integrated platform to support the management of the Council's operational property portfolio, encompassing asset management, maintenance management, statutory compliance, financial monitoring, reporting and governance.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-05T00:00:00Z",
-    "deadline": "2026-12-07T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72250000",
-      "72263000",
-      "72267100",
-      "72268000"
-    ],
-    "status": "active",
-    "relevance": 53,
-    "matched": [
-      "CPV 72250000",
-      "CPV 72263000",
-      "CPV 72267100",
-      "CPV 72268000",
-      "cloud"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568180",
-    "fetched_at": "2026-11-05T14:26:37.309419Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-2-NOV568180",
-    "id": "rls-2-NOV568180",
-    "ocid": "ocds-r6ebe6-0000847479",
-    "title": "Supply and Support of Integrated Workplace Management System",
-    "buyer": "North Ayrshire Council",
-    "description": "North Ayrshire Council (NAC) is seeking to procure a cloud-hosted Integrated Workplace Management System (IWMS) to replace its existing Computer Aided Facilities Management (CAFM) solution. The new solution will provide a single, integrated platform to support the management of the Council's operational property portfolio, encompassing asset management, maintenance management, statutory compliance, financial monitoring, reporting and governance.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-05T00:00:00Z",
-    "deadline": "2026-12-07T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72250000",
-      "72263000",
-      "72267100",
-      "72268000"
-    ],
-    "status": "active",
-    "relevance": 53,
-    "matched": [
-      "CPV 72250000",
-      "CPV 72263000",
-      "CPV 72267100",
-      "CPV 72268000",
-      "cloud"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568180",
-    "fetched_at": "2026-11-06T00:00:31.046872Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-5-NOV568180",
-    "id": "rls-5-NOV568180",
-    "ocid": "ocds-r6ebe6-0000847479",
-    "title": "Supply and Support of Integrated Workplace Management System",
-    "buyer": "North Ayrshire Council",
-    "description": "North Ayrshire Council (NAC) is seeking to procure a cloud-hosted Integrated Workplace Management System (IWMS) to replace its existing Computer Aided Facilities Management (CAFM) solution. The new solution will provide a single, integrated platform to support the management of the Council's operational property portfolio, encompassing asset management, maintenance management, statutory compliance, financial monitoring, reporting and governance.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-05T00:00:00Z",
-    "deadline": "2026-12-07T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72250000",
-      "72263000",
-      "72267100",
-      "72268000"
-    ],
-    "status": "active",
-    "relevance": 53,
-    "matched": [
-      "CPV 72250000",
-      "CPV 72263000",
-      "CPV 72267100",
-      "CPV 72268000",
-      "cloud"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568180",
-    "fetched_at": "2026-11-08T22:44:06.553002Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-10-NOV568180",
-    "id": "rls-10-NOV568180",
-    "ocid": "ocds-r6ebe6-0000847479",
-    "title": "Supply and Support of Integrated Workplace Management System",
-    "buyer": "North Ayrshire Council",
-    "description": "North Ayrshire Council (NAC) is seeking to procure a cloud-hosted Integrated Workplace Management System (IWMS) to replace its existing Computer Aided Facilities Management (CAFM) solution. The new solution will provide a single, integrated platform to support the management of the Council's operational property portfolio, encompassing asset management, maintenance management, statutory compliance, financial monitoring, reporting and governance.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-05T00:00:00Z",
-    "deadline": "2026-12-07T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72250000",
-      "72263000",
-      "72267100",
-      "72268000"
-    ],
-    "status": "active",
-    "relevance": 53,
-    "matched": [
-      "CPV 72250000",
-      "CPV 72263000",
-      "CPV 72267100",
-      "CPV 72268000",
-      "cloud"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568180",
-    "fetched_at": "2026-11-09T15:50:09.943690Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-11-NOV568180",
-    "id": "rls-11-NOV568180",
-    "ocid": "ocds-r6ebe6-0000847479",
-    "title": "Supply and Support of Integrated Workplace Management System",
-    "buyer": "North Ayrshire Council",
-    "description": "North Ayrshire Council (NAC) is seeking to procure a cloud-hosted Integrated Workplace Management System (IWMS) to replace its existing Computer Aided Facilities Management (CAFM) solution. The new solution will provide a single, integrated platform to support the management of the Council's operational property portfolio, encompassing asset management, maintenance management, statutory compliance, financial monitoring, reporting and governance.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-05T00:00:00Z",
-    "deadline": "2026-12-07T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72250000",
-      "72263000",
-      "72267100",
-      "72268000"
-    ],
-    "status": "active",
-    "relevance": 53,
-    "matched": [
-      "CPV 72250000",
-      "CPV 72263000",
-      "CPV 72267100",
-      "CPV 72268000",
-      "cloud"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568180",
-    "fetched_at": "2026-11-10T01:57:02.827844Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-14-NOV568180",
-    "id": "rls-14-NOV568180",
-    "ocid": "ocds-r6ebe6-0000847479",
-    "title": "Supply and Support of Integrated Workplace Management System",
-    "buyer": "North Ayrshire Council",
-    "description": "North Ayrshire Council (NAC) is seeking to procure a cloud-hosted Integrated Workplace Management System (IWMS) to replace its existing Computer Aided Facilities Management (CAFM) solution. The new solution will provide a single, integrated platform to support the management of the Council's operational property portfolio, encompassing asset management, maintenance management, statutory compliance, financial monitoring, reporting and governance.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-05T00:00:00Z",
-    "deadline": "2026-12-07T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72250000",
-      "72263000",
-      "72267100",
-      "72268000"
-    ],
-    "status": "active",
-    "relevance": 53,
-    "matched": [
-      "CPV 72250000",
-      "CPV 72263000",
-      "CPV 72267100",
-      "CPV 72268000",
-      "cloud"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568180",
-    "fetched_at": "2026-11-10T14:40:42.492093Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-16-NOV568180",
-    "id": "rls-16-NOV568180",
-    "ocid": "ocds-r6ebe6-0000847479",
-    "title": "Supply and Support of Integrated Workplace Management System",
-    "buyer": "North Ayrshire Council",
-    "description": "North Ayrshire Council (NAC) is seeking to procure a cloud-hosted Integrated Workplace Management System (IWMS) to replace its existing Computer Aided Facilities Management (CAFM) solution. The new solution will provide a single, integrated platform to support the management of the Council's operational property portfolio, encompassing asset management, maintenance management, statutory compliance, financial monitoring, reporting and governance.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-05T00:00:00Z",
-    "deadline": "2026-12-07T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72250000",
-      "72263000",
-      "72267100",
-      "72268000"
-    ],
-    "status": "active",
-    "relevance": 53,
-    "matched": [
-      "CPV 72250000",
-      "CPV 72263000",
-      "CPV 72267100",
-      "CPV 72268000",
-      "cloud"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568180",
-    "fetched_at": "2026-11-10T23:58:01.398270Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-17-NOV568180",
-    "id": "rls-17-NOV568180",
-    "ocid": "ocds-r6ebe6-0000847479",
-    "title": "Supply and Support of Integrated Workplace Management System",
-    "buyer": "North Ayrshire Council",
-    "description": "North Ayrshire Council (NAC) is seeking to procure a cloud-hosted Integrated Workplace Management System (IWMS) to replace its existing Computer Aided Facilities Management (CAFM) solution. The new solution will provide a single, integrated platform to support the management of the Council's operational property portfolio, encompassing asset management, maintenance management, statutory compliance, financial monitoring, reporting and governance.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-05T00:00:00Z",
-    "deadline": "2026-12-07T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72250000",
-      "72263000",
-      "72267100",
-      "72268000"
-    ],
-    "status": "active",
-    "relevance": 53,
-    "matched": [
-      "CPV 72250000",
-      "CPV 72263000",
-      "CPV 72267100",
-      "CPV 72268000",
-      "cloud"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568180",
-    "fetched_at": "2026-11-11T13:56:20.101847Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-18-NOV568180",
-    "id": "rls-18-NOV568180",
-    "ocid": "ocds-r6ebe6-0000847479",
-    "title": "Supply and Support of Integrated Workplace Management System",
-    "buyer": "North Ayrshire Council",
-    "description": "North Ayrshire Council (NAC) is seeking to procure a cloud-hosted Integrated Workplace Management System (IWMS) to replace its existing Computer Aided Facilities Management (CAFM) solution. The new solution will provide a single, integrated platform to support the management of the Council's operational property portfolio, encompassing asset management, maintenance management, statutory compliance, financial monitoring, reporting and governance.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-05T00:00:00Z",
-    "deadline": "2026-12-07T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72250000",
-      "72263000",
-      "72267100",
-      "72268000"
-    ],
-    "status": "active",
-    "relevance": 53,
-    "matched": [
-      "CPV 72250000",
-      "CPV 72263000",
-      "CPV 72267100",
-      "CPV 72268000",
-      "cloud"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568180",
-    "fetched_at": "2026-11-12T01:25:15.590313Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-21-NOV568180",
-    "id": "rls-21-NOV568180",
-    "ocid": "ocds-r6ebe6-0000847479",
-    "title": "Supply and Support of Integrated Workplace Management System",
-    "buyer": "North Ayrshire Council",
-    "description": "North Ayrshire Council (NAC) is seeking to procure a cloud-hosted Integrated Workplace Management System (IWMS) to replace its existing Computer Aided Facilities Management (CAFM) solution. The new solution will provide a single, integrated platform to support the management of the Council's operational property portfolio, encompassing asset management, maintenance management, statutory compliance, financial monitoring, reporting and governance.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-05T00:00:00Z",
-    "deadline": "2026-12-07T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72250000",
-      "72263000",
-      "72267100",
-      "72268000"
-    ],
-    "status": "active",
-    "relevance": 53,
-    "matched": [
-      "CPV 72250000",
-      "CPV 72263000",
-      "CPV 72267100",
-      "CPV 72268000",
-      "cloud"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568180",
-    "fetched_at": "2026-11-12T14:57:17.450001Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-22-NOV568180",
-    "id": "rls-22-NOV568180",
-    "ocid": "ocds-r6ebe6-0000847479",
-    "title": "Supply and Support of Integrated Workplace Management System",
-    "buyer": "North Ayrshire Council",
-    "description": "North Ayrshire Council (NAC) is seeking to procure a cloud-hosted Integrated Workplace Management System (IWMS) to replace its existing Computer Aided Facilities Management (CAFM) solution. The new solution will provide a single, integrated platform to support the management of the Council's operational property portfolio, encompassing asset management, maintenance management, statutory compliance, financial monitoring, reporting and governance.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-05T00:00:00Z",
-    "deadline": "2026-12-07T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72250000",
-      "72263000",
-      "72267100",
-      "72268000"
-    ],
-    "status": "active",
-    "relevance": 53,
-    "matched": [
-      "CPV 72250000",
-      "CPV 72263000",
-      "CPV 72267100",
-      "CPV 72268000",
-      "cloud"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568180",
-    "fetched_at": "2026-11-13T00:02:26.051520Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-26-NOV568180",
-    "id": "rls-26-NOV568180",
-    "ocid": "ocds-r6ebe6-0000847479",
-    "title": "Supply and Support of Integrated Workplace Management System",
-    "buyer": "North Ayrshire Council",
-    "description": "North Ayrshire Council (NAC) is seeking to procure a cloud-hosted Integrated Workplace Management System (IWMS) to replace its existing Computer Aided Facilities Management (CAFM) solution. The new solution will provide a single, integrated platform to support the management of the Council's operational property portfolio, encompassing asset management, maintenance management, statutory compliance, financial monitoring, reporting and governance.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-05T00:00:00Z",
-    "deadline": "2026-12-07T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72250000",
-      "72263000",
-      "72267100",
-      "72268000"
-    ],
-    "status": "active",
-    "relevance": 53,
-    "matched": [
-      "CPV 72250000",
-      "CPV 72263000",
-      "CPV 72267100",
-      "CPV 72268000",
-      "cloud"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568180",
-    "fetched_at": "2026-11-13T14:23:03.124520Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-30-NOV568180",
-    "id": "rls-30-NOV568180",
-    "ocid": "ocds-r6ebe6-0000847479",
-    "title": "Supply and Support of Integrated Workplace Management System",
-    "buyer": "North Ayrshire Council",
-    "description": "North Ayrshire Council (NAC) is seeking to procure a cloud-hosted Integrated Workplace Management System (IWMS) to replace its existing Computer Aided Facilities Management (CAFM) solution. The new solution will provide a single, integrated platform to support the management of the Council's operational property portfolio, encompassing asset management, maintenance management, statutory compliance, financial monitoring, reporting and governance.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-05T00:00:00Z",
-    "deadline": "2026-12-07T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72250000",
-      "72263000",
-      "72267100",
-      "72268000"
-    ],
-    "status": "active",
-    "relevance": 53,
-    "matched": [
-      "CPV 72250000",
-      "CPV 72263000",
-      "CPV 72267100",
-      "CPV 72268000",
-      "cloud"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568180",
-    "fetched_at": "2026-11-15T23:21:46.004718Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-35-NOV568180",
-    "id": "rls-35-NOV568180",
-    "ocid": "ocds-r6ebe6-0000847479",
-    "title": "Supply and Support of Integrated Workplace Management System",
-    "buyer": "North Ayrshire Council",
-    "description": "North Ayrshire Council (NAC) is seeking to procure a cloud-hosted Integrated Workplace Management System (IWMS) to replace its existing Computer Aided Facilities Management (CAFM) solution. The new solution will provide a single, integrated platform to support the management of the Council's operational property portfolio, encompassing asset management, maintenance management, statutory compliance, financial monitoring, reporting and governance.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-05T00:00:00Z",
-    "deadline": "2026-12-07T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72250000",
-      "72263000",
-      "72267100",
-      "72268000"
-    ],
-    "status": "active",
-    "relevance": 53,
-    "matched": [
-      "CPV 72250000",
-      "CPV 72263000",
-      "CPV 72267100",
-      "CPV 72268000",
-      "cloud"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568180",
-    "fetched_at": "2026-11-16T15:27:08.962446Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-40-NOV568180",
-    "id": "rls-40-NOV568180",
-    "ocid": "ocds-r6ebe6-0000847479",
-    "title": "Supply and Support of Integrated Workplace Management System",
-    "buyer": "North Ayrshire Council",
-    "description": "North Ayrshire Council (NAC) is seeking to procure a cloud-hosted Integrated Workplace Management System (IWMS) to replace its existing Computer Aided Facilities Management (CAFM) solution. The new solution will provide a single, integrated platform to support the management of the Council's operational property portfolio, encompassing asset management, maintenance management, statutory compliance, financial monitoring, reporting and governance.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-05T00:00:00Z",
-    "deadline": "2026-12-07T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72250000",
-      "72263000",
-      "72267100",
-      "72268000"
-    ],
-    "status": "active",
-    "relevance": 53,
-    "matched": [
-      "CPV 72250000",
-      "CPV 72263000",
-      "CPV 72267100",
-      "CPV 72268000",
-      "cloud"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568180",
-    "fetched_at": "2026-11-17T02:24:22.246760Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-42-NOV568180",
-    "id": "rls-42-NOV568180",
-    "ocid": "ocds-r6ebe6-0000847479",
-    "title": "Supply and Support of Integrated Workplace Management System",
-    "buyer": "North Ayrshire Council",
-    "description": "North Ayrshire Council (NAC) is seeking to procure a cloud-hosted Integrated Workplace Management System (IWMS) to replace its existing Computer Aided Facilities Management (CAFM) solution. The new solution will provide a single, integrated platform to support the management of the Council's operational property portfolio, encompassing asset management, maintenance management, statutory compliance, financial monitoring, reporting and governance.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-05T00:00:00Z",
-    "deadline": "2026-12-07T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72250000",
-      "72263000",
-      "72267100",
-      "72268000"
-    ],
-    "status": "active",
-    "relevance": 53,
-    "matched": [
-      "CPV 72250000",
-      "CPV 72263000",
-      "CPV 72267100",
-      "CPV 72268000",
-      "cloud"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568180",
-    "fetched_at": "2026-11-17T15:48:17.057017Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-43-NOV568180",
-    "id": "rls-43-NOV568180",
-    "ocid": "ocds-r6ebe6-0000847479",
-    "title": "Supply and Support of Integrated Workplace Management System",
-    "buyer": "North Ayrshire Council",
-    "description": "North Ayrshire Council (NAC) is seeking to procure a cloud-hosted Integrated Workplace Management System (IWMS) to replace its existing Computer Aided Facilities Management (CAFM) solution. The new solution will provide a single, integrated platform to support the management of the Council's operational property portfolio, encompassing asset management, maintenance management, statutory compliance, financial monitoring, reporting and governance.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-05T00:00:00Z",
-    "deadline": "2026-12-07T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72250000",
-      "72263000",
-      "72267100",
-      "72268000"
-    ],
-    "status": "active",
-    "relevance": 53,
-    "matched": [
-      "CPV 72250000",
-      "CPV 72263000",
-      "CPV 72267100",
-      "CPV 72268000",
-      "cloud"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568180",
-    "fetched_at": "2026-11-18T01:33:31.855829Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-46-NOV568180",
-    "id": "rls-46-NOV568180",
-    "ocid": "ocds-r6ebe6-0000847479",
-    "title": "Supply and Support of Integrated Workplace Management System",
-    "buyer": "North Ayrshire Council",
-    "description": "North Ayrshire Council (NAC) is seeking to procure a cloud-hosted Integrated Workplace Management System (IWMS) to replace its existing Computer Aided Facilities Management (CAFM) solution. The new solution will provide a single, integrated platform to support the management of the Council's operational property portfolio, encompassing asset management, maintenance management, statutory compliance, financial monitoring, reporting and governance.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-05T00:00:00Z",
-    "deadline": "2026-12-07T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72250000",
-      "72263000",
-      "72267100",
-      "72268000"
-    ],
-    "status": "active",
-    "relevance": 53,
-    "matched": [
-      "CPV 72250000",
-      "CPV 72263000",
-      "CPV 72267100",
-      "CPV 72268000",
-      "cloud"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568180",
-    "fetched_at": "2026-11-18T15:29:11.762605Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-47-NOV568180",
-    "id": "rls-47-NOV568180",
-    "ocid": "ocds-r6ebe6-0000847479",
-    "title": "Supply and Support of Integrated Workplace Management System",
-    "buyer": "North Ayrshire Council",
-    "description": "North Ayrshire Council (NAC) is seeking to procure a cloud-hosted Integrated Workplace Management System (IWMS) to replace its existing Computer Aided Facilities Management (CAFM) solution. The new solution will provide a single, integrated platform to support the management of the Council's operational property portfolio, encompassing asset management, maintenance management, statutory compliance, financial monitoring, reporting and governance.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-05T00:00:00Z",
-    "deadline": "2026-12-07T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72250000",
-      "72263000",
-      "72267100",
-      "72268000"
-    ],
-    "status": "active",
-    "relevance": 53,
-    "matched": [
-      "CPV 72250000",
-      "CPV 72263000",
-      "CPV 72267100",
-      "CPV 72268000",
-      "cloud"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568180",
-    "fetched_at": "2026-11-19T01:02:10.055669Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-48-NOV568180",
-    "id": "rls-48-NOV568180",
-    "ocid": "ocds-r6ebe6-0000847479",
-    "title": "Supply and Support of Integrated Workplace Management System",
-    "buyer": "North Ayrshire Council",
-    "description": "North Ayrshire Council (NAC) is seeking to procure a cloud-hosted Integrated Workplace Management System (IWMS) to replace its existing Computer Aided Facilities Management (CAFM) solution. The new solution will provide a single, integrated platform to support the management of the Council's operational property portfolio, encompassing asset management, maintenance management, statutory compliance, financial monitoring, reporting and governance.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-05T00:00:00Z",
-    "deadline": "2026-12-07T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72250000",
-      "72263000",
-      "72267100",
-      "72268000"
-    ],
-    "status": "active",
-    "relevance": 53,
-    "matched": [
-      "CPV 72250000",
-      "CPV 72263000",
-      "CPV 72267100",
-      "CPV 72268000",
-      "cloud"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568180",
-    "fetched_at": "2026-11-19T15:35:22.138091Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-51-NOV568180",
-    "id": "rls-51-NOV568180",
-    "ocid": "ocds-r6ebe6-0000847479",
-    "title": "Supply and Support of Integrated Workplace Management System",
-    "buyer": "North Ayrshire Council",
-    "description": "North Ayrshire Council (NAC) is seeking to procure a cloud-hosted Integrated Workplace Management System (IWMS) to replace its existing Computer Aided Facilities Management (CAFM) solution. The new solution will provide a single, integrated platform to support the management of the Council's operational property portfolio, encompassing asset management, maintenance management, statutory compliance, financial monitoring, reporting and governance.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-05T00:00:00Z",
-    "deadline": "2026-12-07T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72250000",
-      "72263000",
-      "72267100",
-      "72268000"
-    ],
-    "status": "active",
-    "relevance": 53,
-    "matched": [
-      "CPV 72250000",
-      "CPV 72263000",
-      "CPV 72267100",
-      "CPV 72268000",
-      "cloud"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568180",
-    "fetched_at": "2026-11-20T01:08:29.244417Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-56-NOV568180",
-    "id": "rls-56-NOV568180",
-    "ocid": "ocds-r6ebe6-0000847479",
-    "title": "Supply and Support of Integrated Workplace Management System",
-    "buyer": "North Ayrshire Council",
-    "description": "North Ayrshire Council (NAC) is seeking to procure a cloud-hosted Integrated Workplace Management System (IWMS) to replace its existing Computer Aided Facilities Management (CAFM) solution. The new solution will provide a single, integrated platform to support the management of the Council's operational property portfolio, encompassing asset management, maintenance management, statutory compliance, financial monitoring, reporting and governance.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-05T00:00:00Z",
-    "deadline": "2026-12-07T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72250000",
-      "72263000",
-      "72267100",
-      "72268000"
-    ],
-    "status": "active",
-    "relevance": 53,
-    "matched": [
-      "CPV 72250000",
-      "CPV 72263000",
-      "CPV 72267100",
-      "CPV 72268000",
-      "cloud"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568180",
-    "fetched_at": "2026-11-20T15:14:12.957272Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-58-NOV568180",
-    "id": "rls-58-NOV568180",
-    "ocid": "ocds-r6ebe6-0000847479",
-    "title": "Supply and Support of Integrated Workplace Management System",
-    "buyer": "North Ayrshire Council",
-    "description": "North Ayrshire Council (NAC) is seeking to procure a cloud-hosted Integrated Workplace Management System (IWMS) to replace its existing Computer Aided Facilities Management (CAFM) solution. The new solution will provide a single, integrated platform to support the management of the Council's operational property portfolio, encompassing asset management, maintenance management, statutory compliance, financial monitoring, reporting and governance.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-05T00:00:00Z",
-    "deadline": "2026-12-07T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72250000",
-      "72263000",
-      "72267100",
-      "72268000"
-    ],
-    "status": "active",
-    "relevance": 53,
-    "matched": [
-      "CPV 72250000",
-      "CPV 72263000",
-      "CPV 72267100",
-      "CPV 72268000",
-      "cloud"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568180",
-    "fetched_at": "2026-11-23T00:08:03.916460Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-60-NOV568180",
-    "id": "rls-60-NOV568180",
-    "ocid": "ocds-r6ebe6-0000847479",
-    "title": "Supply and Support of Integrated Workplace Management System",
-    "buyer": "North Ayrshire Council",
-    "description": "North Ayrshire Council (NAC) is seeking to procure a cloud-hosted Integrated Workplace Management System (IWMS) to replace its existing Computer Aided Facilities Management (CAFM) solution. The new solution will provide a single, integrated platform to support the management of the Council's operational property portfolio, encompassing asset management, maintenance management, statutory compliance, financial monitoring, reporting and governance.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-05T00:00:00Z",
-    "deadline": "2026-12-07T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72250000",
-      "72263000",
-      "72267100",
-      "72268000"
-    ],
-    "status": "active",
-    "relevance": 53,
-    "matched": [
-      "CPV 72250000",
-      "CPV 72263000",
-      "CPV 72267100",
-      "CPV 72268000",
-      "cloud"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568180",
-    "fetched_at": "2026-11-24T04:14:56.583080Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-62-NOV568180",
-    "id": "rls-62-NOV568180",
-    "ocid": "ocds-r6ebe6-0000847479",
-    "title": "Supply and Support of Integrated Workplace Management System",
-    "buyer": "North Ayrshire Council",
-    "description": "North Ayrshire Council (NAC) is seeking to procure a cloud-hosted Integrated Workplace Management System (IWMS) to replace its existing Computer Aided Facilities Management (CAFM) solution. The new solution will provide a single, integrated platform to support the management of the Council's operational property portfolio, encompassing asset management, maintenance management, statutory compliance, financial monitoring, reporting and governance.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-05T00:00:00Z",
-    "deadline": "2026-12-07T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72250000",
-      "72263000",
-      "72267100",
-      "72268000"
-    ],
-    "status": "active",
-    "relevance": 53,
-    "matched": [
-      "CPV 72250000",
-      "CPV 72263000",
-      "CPV 72267100",
-      "CPV 72268000",
-      "cloud"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568180",
-    "fetched_at": "2026-11-25T02:58:43.545947Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-64-NOV568180",
-    "id": "rls-64-NOV568180",
-    "ocid": "ocds-r6ebe6-0000847479",
-    "title": "Supply and Support of Integrated Workplace Management System",
-    "buyer": "North Ayrshire Council",
-    "description": "North Ayrshire Council (NAC) is seeking to procure a cloud-hosted Integrated Workplace Management System (IWMS) to replace its existing Computer Aided Facilities Management (CAFM) solution. The new solution will provide a single, integrated platform to support the management of the Council's operational property portfolio, encompassing asset management, maintenance management, statutory compliance, financial monitoring, reporting and governance.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-05T00:00:00Z",
-    "deadline": "2026-12-07T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72250000",
-      "72263000",
-      "72267100",
-      "72268000"
-    ],
-    "status": "active",
-    "relevance": 53,
-    "matched": [
-      "CPV 72250000",
-      "CPV 72263000",
-      "CPV 72267100",
-      "CPV 72268000",
-      "cloud"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568180",
-    "fetched_at": "2026-11-26T02:06:50.965394Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-32-NOV568180",
-    "id": "rls-32-NOV568180",
-    "ocid": "ocds-r6ebe6-0000847479",
-    "title": "Supply and Support of Integrated Workplace Management System",
-    "buyer": "North Ayrshire Council",
-    "description": "North Ayrshire Council (NAC) is seeking to procure a cloud-hosted Integrated Workplace Management System (IWMS) to replace its existing Computer Aided Facilities Management (CAFM) solution. The new solution will provide a single, integrated platform to support the management of the Council's operational property portfolio, encompassing asset management, maintenance management, statutory compliance, financial monitoring, reporting and governance.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-05T00:00:00Z",
-    "deadline": "2026-12-07T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72250000",
-      "72263000",
-      "72267100",
-      "72268000"
-    ],
-    "status": "active",
-    "relevance": 53,
-    "matched": [
-      "CPV 72250000",
-      "CPV 72263000",
-      "CPV 72267100",
-      "CPV 72268000",
-      "cloud"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568180",
-    "fetched_at": "2026-11-26T16:41:52.203170Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-67-NOV568180",
-    "id": "rls-67-NOV568180",
-    "ocid": "ocds-r6ebe6-0000847479",
-    "title": "Supply and Support of Integrated Workplace Management System",
-    "buyer": "North Ayrshire Council",
-    "description": "North Ayrshire Council (NAC) is seeking to procure a cloud-hosted Integrated Workplace Management System (IWMS) to replace its existing Computer Aided Facilities Management (CAFM) solution. The new solution will provide a single, integrated platform to support the management of the Council's operational property portfolio, encompassing asset management, maintenance management, statutory compliance, financial monitoring, reporting and governance.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-05T00:00:00Z",
-    "deadline": "2026-12-07T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72250000",
-      "72263000",
-      "72267100",
-      "72268000"
-    ],
-    "status": "active",
-    "relevance": 53,
-    "matched": [
-      "CPV 72250000",
-      "CPV 72263000",
-      "CPV 72267100",
-      "CPV 72268000",
-      "cloud"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568180",
-    "fetched_at": "2026-11-27T02:05:59.086663Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-72-NOV568180",
-    "id": "rls-72-NOV568180",
-    "ocid": "ocds-r6ebe6-0000847479",
-    "title": "Supply and Support of Integrated Workplace Management System",
-    "buyer": "North Ayrshire Council",
-    "description": "North Ayrshire Council (NAC) is seeking to procure a cloud-hosted Integrated Workplace Management System (IWMS) to replace its existing Computer Aided Facilities Management (CAFM) solution. The new solution will provide a single, integrated platform to support the management of the Council's operational property portfolio, encompassing asset management, maintenance management, statutory compliance, financial monitoring, reporting and governance.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-05T00:00:00Z",
-    "deadline": "2026-12-07T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "72250000",
-      "72263000",
-      "72267100",
-      "72268000"
-    ],
-    "status": "active",
-    "relevance": 53,
-    "matched": [
-      "CPV 72250000",
-      "CPV 72263000",
-      "CPV 72267100",
-      "CPV 72268000",
-      "cloud"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568180",
-    "fetched_at": "2026-11-30T18:53:18.783450Z"
+    "fetched_at": "2026-12-07T18:56:52.881292Z"
   },
   {
     "key": "Public Contracts Scotland:rls-76-NOV568059",
@@ -4995,43 +4068,7 @@
       "support and maintenance"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/844489-2026",
-    "fetched_at": "2026-12-07T01:05:07.278571Z"
-  },
-  {
-    "key": "eTenders Ireland / TED:802020-2026",
-    "id": "802020-2026",
-    "ocid": null,
-    "title": "Ireland – Personal computers – ICT72E - For the provision of Windows Desktops to the Mater Misericordiae University Hospital",
-    "buyer": "Mater Misericordiae University Hospital Ltd",
-    "description": "Active Irish public procurement notice published through TED/eTenders.",
-    "source": "eTenders Ireland / TED",
-    "country": "Ireland",
-    "published_at": "2026-11-18T01:00:00Z",
-    "deadline": "2026-12-07T12:00:00Z",
-    "value": null,
-    "currency": "EUR",
-    "cpv": [
-      "30213000",
-      "30213200",
-      "30213300",
-      "30213100",
-      "30200000",
-      "30213000",
-      "30213200",
-      "30213300",
-      "30213100",
-      "30200000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 30213000",
-      "CPV 30213100",
-      "CPV 30213200",
-      "CPV 30213300"
-    ],
-    "url": "https://ted.europa.eu/en/notice/-/detail/802020-2026",
-    "fetched_at": "2026-11-24T17:23:33.899133Z"
+    "fetched_at": "2026-12-07T18:56:52.884185Z"
   },
   {
     "key": "eTenders Ireland / TED:796775-2026",
@@ -7881,7 +6918,7 @@
       "CPV 72224100"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/849683-2026",
-    "fetched_at": "2026-12-07T01:05:07.277635Z"
+    "fetched_at": "2026-12-07T18:56:52.882589Z"
   },
   {
     "key": "Poland / TED:847096-2026",
@@ -7927,7 +6964,7 @@
       "CPV 72212520"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/847096-2026",
-    "fetched_at": "2026-12-07T01:05:07.810501Z"
+    "fetched_at": "2026-12-07T18:56:54.559103Z"
   },
   {
     "key": "Public Contracts Scotland:rls-1-NOV569081",
@@ -8925,7 +7962,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/850281-2026",
-    "fetched_at": "2026-12-07T01:05:07.277539Z"
+    "fetched_at": "2026-12-07T18:56:52.882430Z"
   },
   {
     "key": "eTenders Ireland / TED:844163-2026",
@@ -8963,7 +8000,7 @@
       "CPV 72246000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/844163-2026",
-    "fetched_at": "2026-12-07T01:05:07.278960Z"
+    "fetched_at": "2026-12-07T18:56:52.884842Z"
   },
   {
     "key": "eTenders Ireland / TED:843357-2026",
@@ -9003,7 +8040,7 @@
       "CPV 72253100"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/843357-2026",
-    "fetched_at": "2026-12-07T01:05:07.279392Z"
+    "fetched_at": "2026-12-07T18:56:52.885897Z"
   },
   {
     "key": "eTenders Ireland / TED:789206-2026",
@@ -10170,7 +9207,7 @@
       "CPV 72316000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/838195-2026",
-    "fetched_at": "2026-12-07T01:05:07.284186Z"
+    "fetched_at": "2026-12-07T18:56:52.893698Z"
   },
   {
     "key": "Find a Tender:096433-2026",
@@ -11624,7 +10661,7 @@
       "CPV 72220000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/838575-2026",
-    "fetched_at": "2026-12-07T01:05:07.284480Z"
+    "fetched_at": "2026-12-07T18:56:52.894212Z"
   },
   {
     "key": "eTenders Ireland / TED:814200-2026",
@@ -11716,6 +10753,32 @@
     "fetched_at": "2026-12-07T01:05:02.217836Z"
   },
   {
+    "key": "Public Contracts Scotland:rls-8-DEC570140",
+    "id": "rls-8-DEC570140",
+    "ocid": "ocds-r6ebe6-0000849413",
+    "title": "National Screening Services",
+    "buyer": "The Common Services Agency (more commonly known as Public Services Delivery Scotland) (PSD Scotland)",
+    "description": "PSD Scotland intends to procure a National Screening Services contract for the provision of the digital capabilities required to support the continued delivery and transformation of NHS Scotlandâs national screening services. The service provider will maintain continuity of nationally critical screening services and establish a future-ready platform capable of supporting evolving screening policy, service and technology requirements.",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-03T00:00:00Z",
+    "deadline": "2027-01-05T17:00:00Z",
+    "value": 88300000.0,
+    "currency": "GBP",
+    "cpv": [
+      "48000000",
+      "72000000"
+    ],
+    "status": "active",
+    "relevance": 30,
+    "matched": [
+      "CPV 48000000",
+      "CPV 72000000"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570140",
+    "fetched_at": "2026-12-07T18:56:46.356828Z"
+  },
+  {
     "key": "eTenders Ireland / TED:832617-2026",
     "id": "832617-2026",
     "ocid": null,
@@ -11746,7 +10809,7 @@
       "CPV 72224000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/832617-2026",
-    "fetched_at": "2026-12-07T01:05:07.287508Z"
+    "fetched_at": "2026-12-07T18:56:52.898673Z"
   },
   {
     "key": "Find a Tender:109031-2026",
@@ -12083,7 +11146,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/834785-2026",
-    "fetched_at": "2026-12-07T01:05:07.288308Z"
+    "fetched_at": "2026-12-07T18:56:52.900638Z"
   },
   {
     "key": "Public Contracts Scotland:rls-2-NOV569822",
@@ -12108,6 +11171,31 @@
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV569822",
     "fetched_at": "2026-11-30T18:53:37.706992Z"
+  },
+  {
+    "key": "Public Contracts Scotland:rls-1-DEC570297",
+    "id": "rls-1-DEC570297",
+    "ocid": "ocds-r6ebe6-0000850379",
+    "title": "SNBTS Controlled Rate Freezers",
+    "buyer": "The Common Services Agency (more commonly known as Public Services Delivery Scotland) (PSD Scotland)",
+    "description": "SNBTS require replacement of three (3) Controlled Freezer to replace the existing Kryo 560-16 Freezers at SNBTS Jack Copland Centre. The Controlled Rate Freezers are for the cryopreservation of tissues, cells and advanced therapeutics in TCAT. This Tender covers the purchase and installation of three (3) freezers. This includes the software, training, and equipment and associated maintenance required for its operation. The controlled rate freezers must be capable of freezing multiple different types of clinical products, including, but not limited to heart valves, haematopoietic progenitor cells, reproductive tissue and cytotoxic T-lymphocytes. The controlled rate freezer is used at the completion of processing to allow material to be stored at cryogenic temperatures for later clinical use. This forms a critical part of the services offered by SNBTS and is integral to maintaining the clinical service. The bidders must confirm that their proposed equipment can meet or exceed the requirements detailed in this Tender, and any deviations or variances must be clearly highlighted. The initial one (1) Freezer is to be delivered by 31 March 2027 The second and third Freezers are to be delivered in September 2027 (one) and March 2028 (one) Installation and Qualification to be phased post delivery for the individual Freezers. The supplier shall act as the Principal Contractor and shall be responsible for the supply, installation and commissioning of the replacement freezer and associated equipment.",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-07T00:00:00Z",
+    "deadline": "2027-01-14T10:00:00Z",
+    "value": 50000.0,
+    "currency": "GBP",
+    "cpv": [
+      "39711100",
+      "39711120"
+    ],
+    "status": "active",
+    "relevance": 13,
+    "matched": [
+      "software"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570297",
+    "fetched_at": "2026-12-07T18:56:51.240436Z"
   },
   {
     "key": "Public Contracts Scotland:rls-7-NOV569612",
