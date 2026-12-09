@@ -612,6 +612,36 @@
     "fetched_at": "2026-12-09T04:04:07.058216Z"
   },
   {
+    "key": "Public Contracts Scotland:rls-48-DEC569850",
+    "id": "rls-48-DEC569850",
+    "ocid": "ocds-r6ebe6-0000849812",
+    "title": "Procurement, Installation and Integration of Digital Infrastructure for an Asset Integrity Test & Demonstration Facility",
+    "buyer": "Net Zero Technology Centre Limited",
+    "description": "The Net Zero Technology Centre (NZTC) invites tenders for the procurement, supply, installation, configuration, integration, testing, commissioning and handover of the Zone 3 digital infrastructure for the Asset Integrity Test & Demonstration Centre (AITC) at the Technology Testing Hub, Bridge of Don, Aberdeen. The successful Supplier will deliver a complete operational digital platform supporting industrial connectivity, data acquisition, edge processing, secure data storage, visualisation, data export and remote collaboration. The scope includes implementation engineering, supply of hardware, software, licences, cabling and associated equipment, installation and configuration, networking, cybersecurity, integration with defined Zone 1 and Zone 2 interfaces, testing, commissioning, documentation, familiarisation and handover. Zone 1 and Zone 2 process equipment, local controls and protective functions are excluded except for the expressly defined digital interfaces.",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-01T00:00:00Z",
+    "deadline": "2026-12-18T16:00:00Z",
+    "value": 50000.0,
+    "currency": "GBP",
+    "cpv": [
+      "32424000"
+    ],
+    "status": "active",
+    "relevance": 82,
+    "matched": [
+      "CPV 32424000",
+      "cybersecurity",
+      "digital platform",
+      "infrastructure",
+      "integration",
+      "network",
+      "software"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC569850",
+    "fetched_at": "2026-12-09T20:26:33.462287Z"
+  },
+  {
     "key": "Public Contracts Scotland:rls-32-NOV568928",
     "id": "rls-32-NOV568928",
     "ocid": "ocds-r6ebe6-0000848549",
@@ -1142,7 +1172,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/855343-2026",
-    "fetched_at": "2026-12-09T04:04:10.500225Z"
+    "fetched_at": "2026-12-09T20:26:37.556980Z"
   },
   {
     "key": "eTenders Ireland / TED:834692-2026",
@@ -1217,7 +1247,7 @@
       "ict"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/847873-2026",
-    "fetched_at": "2026-12-09T04:04:08.687001Z"
+    "fetched_at": "2026-12-09T20:26:35.466012Z"
   },
   {
     "key": "eTenders Ireland / TED:781832-2026",
@@ -1427,76 +1457,7 @@
       "support and maintenance"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/855722-2026",
-    "fetched_at": "2026-12-09T04:04:08.679828Z"
-  },
-  {
-    "key": "Poland / TED:851944-2026",
-    "id": "851944-2026",
-    "ocid": null,
-    "title": "Poland – Teaching equipment – Dostawa pomocy dydaktycznych, w ramach projektu „Zielona transformacja w toruńskich przedszkolach”.",
-    "buyer": "Gmina Miasta Toruń działająca przez Toruńskie Centrum Usług Wspólnych",
-    "description": "Active Polish public procurement notice published through TED.",
-    "source": "Poland / TED",
-    "country": "Poland",
-    "published_at": "2026-12-08T01:00:00Z",
-    "deadline": "2026-12-28T22:59:59Z",
-    "value": null,
-    "currency": "PLN",
-    "cpv": [
-      "39162100",
-      "37524000",
-      "30195910",
-      "14212400",
-      "37524200",
-      "37520000",
-      "48000000",
-      "48190000",
-      "38510000",
-      "44211500",
-      "37524100",
-      "39142000",
-      "39161000",
-      "39162100",
-      "39162100",
-      "39162100",
-      "48000000",
-      "37524000",
-      "48190000",
-      "30195910",
-      "14212400",
-      "38510000",
-      "44211500",
-      "37524100",
-      "39142000",
-      "37524200",
-      "48000000",
-      "37524000",
-      "48190000",
-      "44211500",
-      "37524100",
-      "37524200",
-      "38510000",
-      "48000000",
-      "37524000",
-      "48190000",
-      "44211500",
-      "37524100",
-      "37524200",
-      "38510000",
-      "14212400",
-      "39161000",
-      "30195910",
-      "37520000"
-    ],
-    "status": "active",
-    "relevance": 53,
-    "matched": [
-      "CPV 30195910",
-      "CPV 48000000",
-      "CPV 48190000"
-    ],
-    "url": "https://ted.europa.eu/en/notice/-/detail/851944-2026",
-    "fetched_at": "2026-12-09T04:04:16.578516Z"
+    "fetched_at": "2026-12-09T20:26:35.461166Z"
   },
   {
     "key": "eTenders Ireland / TED:814242-2026",
@@ -2057,7 +2018,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/841922-2026",
-    "fetched_at": "2026-12-09T04:04:08.694782Z"
+    "fetched_at": "2026-12-09T20:26:35.471367Z"
   },
   {
     "key": "eTenders Ireland / TED:851583-2026",
@@ -2112,7 +2073,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/851583-2026",
-    "fetched_at": "2026-12-09T04:04:08.682509Z"
+    "fetched_at": "2026-12-09T20:26:35.462955Z"
   },
   {
     "key": "eTenders Ireland / TED:791282-2026",
@@ -2194,7 +2155,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/849002-2026",
-    "fetched_at": "2026-12-09T04:04:08.685997Z"
+    "fetched_at": "2026-12-09T20:26:35.465290Z"
   },
   {
     "key": "Poland / TED:829394-2026",
@@ -2251,6 +2212,75 @@
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/829394-2026",
     "fetched_at": "2026-12-07T18:57:12.791598Z"
+  },
+  {
+    "key": "Poland / TED:851944-2026",
+    "id": "851944-2026",
+    "ocid": null,
+    "title": "Poland – Teaching equipment – Dostawa pomocy dydaktycznych, w ramach projektu „Zielona transformacja w toruńskich przedszkolach”.",
+    "buyer": "Gmina Miasta Toruń działająca przez Toruńskie Centrum Usług Wspólnych",
+    "description": "Active Polish public procurement notice published through TED.",
+    "source": "Poland / TED",
+    "country": "Poland",
+    "published_at": "2026-12-08T01:00:00Z",
+    "deadline": "2026-12-28T22:59:59Z",
+    "value": null,
+    "currency": "PLN",
+    "cpv": [
+      "39162100",
+      "37524000",
+      "30195910",
+      "14212400",
+      "37524200",
+      "37520000",
+      "48000000",
+      "48190000",
+      "38510000",
+      "44211500",
+      "37524100",
+      "39142000",
+      "39161000",
+      "39162100",
+      "39162100",
+      "39162100",
+      "48000000",
+      "37524000",
+      "48190000",
+      "30195910",
+      "14212400",
+      "38510000",
+      "44211500",
+      "37524100",
+      "39142000",
+      "37524200",
+      "48000000",
+      "37524000",
+      "48190000",
+      "44211500",
+      "37524100",
+      "37524200",
+      "38510000",
+      "48000000",
+      "37524000",
+      "48190000",
+      "44211500",
+      "37524100",
+      "37524200",
+      "38510000",
+      "14212400",
+      "39161000",
+      "30195910",
+      "37520000"
+    ],
+    "status": "active",
+    "relevance": 53,
+    "matched": [
+      "CPV 30195910",
+      "CPV 48000000",
+      "CPV 48190000"
+    ],
+    "url": "https://ted.europa.eu/en/notice/-/detail/851944-2026",
+    "fetched_at": "2026-12-09T04:04:16.578516Z"
   },
   {
     "key": "Find a Tender:108333-2026",
@@ -3049,7 +3079,7 @@
       "support and maintenance"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/844489-2026",
-    "fetched_at": "2026-12-09T04:04:08.689198Z"
+    "fetched_at": "2026-12-09T20:26:35.467519Z"
   },
   {
     "key": "eTenders Ireland / TED:852237-2026",
@@ -3113,1772 +3143,7 @@
       "infrastructure"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/852237-2026",
-    "fetched_at": "2026-12-09T04:04:08.682687Z"
-  },
-  {
-    "key": "Find a Tender:106307-2026",
-    "id": "106307-2026",
-    "ocid": "ocds-h6vhtk-07b7c3",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Find a Tender",
-    "country": "United Kingdom",
-    "published_at": "2026-11-09T14:54:52Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.find-tender.service.gov.uk/Notice/106307-2026",
-    "fetched_at": "2026-11-12T01:24:56.034085Z"
-  },
-  {
-    "key": "Find a Tender:106281-2026",
-    "id": "106281-2026",
-    "ocid": "ocds-h6vhtk-07b7b3",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Find a Tender",
-    "country": "United Kingdom",
-    "published_at": "2026-11-09T14:23:27Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.find-tender.service.gov.uk/Notice/106281-2026",
-    "fetched_at": "2026-11-12T01:24:56.034169Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-1-NOV568387",
-    "id": "rls-1-NOV568387",
-    "ocid": "ocds-r6ebe6-0000847959",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568387",
-    "fetched_at": "2026-11-09T15:50:09.942591Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-2-NOV568379",
-    "id": "rls-2-NOV568379",
-    "ocid": "ocds-r6ebe6-0000847937",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568379",
-    "fetched_at": "2026-11-09T15:50:09.942734Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-2-NOV568387",
-    "id": "rls-2-NOV568387",
-    "ocid": "ocds-r6ebe6-0000847959",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568387",
-    "fetched_at": "2026-11-10T01:57:02.826495Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-3-NOV568379",
-    "id": "rls-3-NOV568379",
-    "ocid": "ocds-r6ebe6-0000847937",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568379",
-    "fetched_at": "2026-11-10T01:57:02.826668Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-5-NOV568387",
-    "id": "rls-5-NOV568387",
-    "ocid": "ocds-r6ebe6-0000847959",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568387",
-    "fetched_at": "2026-11-10T14:40:42.490993Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-6-NOV568379",
-    "id": "rls-6-NOV568379",
-    "ocid": "ocds-r6ebe6-0000847937",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568379",
-    "fetched_at": "2026-11-10T14:40:42.491125Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-7-NOV568387",
-    "id": "rls-7-NOV568387",
-    "ocid": "ocds-r6ebe6-0000847959",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568387",
-    "fetched_at": "2026-11-10T23:58:01.397405Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-8-NOV568379",
-    "id": "rls-8-NOV568379",
-    "ocid": "ocds-r6ebe6-0000847937",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568379",
-    "fetched_at": "2026-11-10T23:58:01.397489Z"
-  },
-  {
-    "key": "eTenders Ireland / TED:783873-2026",
-    "id": "783873-2026",
-    "ocid": null,
-    "title": "Ireland – Training services – Provision of a Cyber Awareness Platform",
-    "buyer": "National Shared Services Office",
-    "description": "Active Irish public procurement notice published through TED/eTenders.",
-    "source": "eTenders Ireland / TED",
-    "country": "Ireland",
-    "published_at": "2026-11-11T01:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": "EUR",
-    "cpv": [
-      "80500000",
-      "80510000",
-      "80590000",
-      "48200000",
-      "48220000",
-      "72212931",
-      "80500000",
-      "80510000",
-      "80590000",
-      "48200000",
-      "48220000",
-      "72212931"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48200000",
-      "CPV 48220000",
-      "CPV 72212931"
-    ],
-    "url": "https://ted.europa.eu/en/notice/-/detail/783873-2026",
-    "fetched_at": "2026-11-18T15:29:21.646944Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-8-NOV568387",
-    "id": "rls-8-NOV568387",
-    "ocid": "ocds-r6ebe6-0000847959",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568387",
-    "fetched_at": "2026-11-11T13:56:20.100991Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-9-NOV568379",
-    "id": "rls-9-NOV568379",
-    "ocid": "ocds-r6ebe6-0000847937",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568379",
-    "fetched_at": "2026-11-11T13:56:20.101073Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-9-NOV568387",
-    "id": "rls-9-NOV568387",
-    "ocid": "ocds-r6ebe6-0000847959",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568387",
-    "fetched_at": "2026-11-12T01:25:15.589453Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-10-NOV568379",
-    "id": "rls-10-NOV568379",
-    "ocid": "ocds-r6ebe6-0000847937",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568379",
-    "fetched_at": "2026-11-12T01:25:15.589534Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-12-NOV568387",
-    "id": "rls-12-NOV568387",
-    "ocid": "ocds-r6ebe6-0000847959",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568387",
-    "fetched_at": "2026-11-12T14:57:17.449324Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-13-NOV568379",
-    "id": "rls-13-NOV568379",
-    "ocid": "ocds-r6ebe6-0000847937",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568379",
-    "fetched_at": "2026-11-12T14:57:17.449390Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-13-NOV568387",
-    "id": "rls-13-NOV568387",
-    "ocid": "ocds-r6ebe6-0000847959",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568387",
-    "fetched_at": "2026-11-13T00:02:26.050450Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-14-NOV568379",
-    "id": "rls-14-NOV568379",
-    "ocid": "ocds-r6ebe6-0000847937",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568379",
-    "fetched_at": "2026-11-13T00:02:26.050578Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-17-NOV568387",
-    "id": "rls-17-NOV568387",
-    "ocid": "ocds-r6ebe6-0000847959",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568387",
-    "fetched_at": "2026-11-13T14:23:03.123459Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-18-NOV568379",
-    "id": "rls-18-NOV568379",
-    "ocid": "ocds-r6ebe6-0000847937",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568379",
-    "fetched_at": "2026-11-13T14:23:03.123586Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-21-NOV568387",
-    "id": "rls-21-NOV568387",
-    "ocid": "ocds-r6ebe6-0000847959",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568387",
-    "fetched_at": "2026-11-15T23:21:46.004030Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-22-NOV568379",
-    "id": "rls-22-NOV568379",
-    "ocid": "ocds-r6ebe6-0000847937",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568379",
-    "fetched_at": "2026-11-15T23:21:46.004094Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-26-NOV568387",
-    "id": "rls-26-NOV568387",
-    "ocid": "ocds-r6ebe6-0000847959",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568387",
-    "fetched_at": "2026-11-16T15:27:08.961731Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-27-NOV568379",
-    "id": "rls-27-NOV568379",
-    "ocid": "ocds-r6ebe6-0000847937",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568379",
-    "fetched_at": "2026-11-16T15:27:08.961798Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-31-NOV568387",
-    "id": "rls-31-NOV568387",
-    "ocid": "ocds-r6ebe6-0000847959",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568387",
-    "fetched_at": "2026-11-17T02:24:22.245931Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-32-NOV568379",
-    "id": "rls-32-NOV568379",
-    "ocid": "ocds-r6ebe6-0000847937",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568379",
-    "fetched_at": "2026-11-17T02:24:22.246011Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-33-NOV568387",
-    "id": "rls-33-NOV568387",
-    "ocid": "ocds-r6ebe6-0000847959",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568387",
-    "fetched_at": "2026-11-17T15:48:17.055950Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-34-NOV568379",
-    "id": "rls-34-NOV568379",
-    "ocid": "ocds-r6ebe6-0000847937",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568379",
-    "fetched_at": "2026-11-17T15:48:17.056078Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-34-NOV568387",
-    "id": "rls-34-NOV568387",
-    "ocid": "ocds-r6ebe6-0000847959",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568387",
-    "fetched_at": "2026-11-18T01:33:31.854938Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-35-NOV568379",
-    "id": "rls-35-NOV568379",
-    "ocid": "ocds-r6ebe6-0000847937",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568379",
-    "fetched_at": "2026-11-18T01:33:31.855020Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-37-NOV568387",
-    "id": "rls-37-NOV568387",
-    "ocid": "ocds-r6ebe6-0000847959",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568387",
-    "fetched_at": "2026-11-18T15:29:11.761010Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-38-NOV568379",
-    "id": "rls-38-NOV568379",
-    "ocid": "ocds-r6ebe6-0000847937",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568379",
-    "fetched_at": "2026-11-18T15:29:11.761216Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-38-NOV568387",
-    "id": "rls-38-NOV568387",
-    "ocid": "ocds-r6ebe6-0000847959",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568387",
-    "fetched_at": "2026-11-19T01:02:10.054623Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-39-NOV568379",
-    "id": "rls-39-NOV568379",
-    "ocid": "ocds-r6ebe6-0000847937",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568379",
-    "fetched_at": "2026-11-19T01:02:10.054746Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-39-NOV568387",
-    "id": "rls-39-NOV568387",
-    "ocid": "ocds-r6ebe6-0000847959",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568387",
-    "fetched_at": "2026-11-19T15:35:22.137048Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-40-NOV568379",
-    "id": "rls-40-NOV568379",
-    "ocid": "ocds-r6ebe6-0000847937",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568379",
-    "fetched_at": "2026-11-19T15:35:22.137170Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-42-NOV568387",
-    "id": "rls-42-NOV568387",
-    "ocid": "ocds-r6ebe6-0000847959",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568387",
-    "fetched_at": "2026-11-20T01:08:29.243692Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-43-NOV568379",
-    "id": "rls-43-NOV568379",
-    "ocid": "ocds-r6ebe6-0000847937",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568379",
-    "fetched_at": "2026-11-20T01:08:29.243757Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-47-NOV568387",
-    "id": "rls-47-NOV568387",
-    "ocid": "ocds-r6ebe6-0000847959",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568387",
-    "fetched_at": "2026-11-20T15:14:12.956433Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-48-NOV568379",
-    "id": "rls-48-NOV568379",
-    "ocid": "ocds-r6ebe6-0000847937",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568379",
-    "fetched_at": "2026-11-20T15:14:12.956510Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-49-NOV568387",
-    "id": "rls-49-NOV568387",
-    "ocid": "ocds-r6ebe6-0000847959",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568387",
-    "fetched_at": "2026-11-23T00:08:03.915389Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-50-NOV568379",
-    "id": "rls-50-NOV568379",
-    "ocid": "ocds-r6ebe6-0000847937",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568379",
-    "fetched_at": "2026-11-23T00:08:03.915515Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-51-NOV568387",
-    "id": "rls-51-NOV568387",
-    "ocid": "ocds-r6ebe6-0000847959",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568387",
-    "fetched_at": "2026-11-24T04:14:56.582027Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-52-NOV568379",
-    "id": "rls-52-NOV568379",
-    "ocid": "ocds-r6ebe6-0000847937",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568379",
-    "fetched_at": "2026-11-24T04:14:56.582152Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-53-NOV568387",
-    "id": "rls-53-NOV568387",
-    "ocid": "ocds-r6ebe6-0000847959",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568387",
-    "fetched_at": "2026-11-25T02:58:43.545090Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-54-NOV568379",
-    "id": "rls-54-NOV568379",
-    "ocid": "ocds-r6ebe6-0000847937",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568379",
-    "fetched_at": "2026-11-25T02:58:43.545171Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-55-NOV568387",
-    "id": "rls-55-NOV568387",
-    "ocid": "ocds-r6ebe6-0000847959",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568387",
-    "fetched_at": "2026-11-26T02:06:50.964336Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-56-NOV568379",
-    "id": "rls-56-NOV568379",
-    "ocid": "ocds-r6ebe6-0000847937",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568379",
-    "fetched_at": "2026-11-26T02:06:50.964461Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-23-NOV568387",
-    "id": "rls-23-NOV568387",
-    "ocid": "ocds-r6ebe6-0000847959",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568387",
-    "fetched_at": "2026-11-26T16:41:52.202125Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-24-NOV568379",
-    "id": "rls-24-NOV568379",
-    "ocid": "ocds-r6ebe6-0000847937",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568379",
-    "fetched_at": "2026-11-26T16:41:52.202249Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-58-NOV568387",
-    "id": "rls-58-NOV568387",
-    "ocid": "ocds-r6ebe6-0000847959",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568387",
-    "fetched_at": "2026-11-27T02:05:59.085820Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-59-NOV568379",
-    "id": "rls-59-NOV568379",
-    "ocid": "ocds-r6ebe6-0000847937",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568379",
-    "fetched_at": "2026-11-27T02:05:59.085913Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-63-NOV568387",
-    "id": "rls-63-NOV568387",
-    "ocid": "ocds-r6ebe6-0000847959",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568387",
-    "fetched_at": "2026-11-30T18:53:18.782351Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-64-NOV568379",
-    "id": "rls-64-NOV568379",
-    "ocid": "ocds-r6ebe6-0000847937",
-    "title": "Computerised Maintenance Management System (CMMS) / Computer-Aided Facility Management System (CAFM)",
-    "buyer": "NHS Grampian",
-    "description": "The NHS Grampian Maintenance & Technical Services (MaTS) Department is responsible for the management and maintenance of a diverse estate throughout Aberdeen City, Aberdeenshire and Moray, ranging from small healthcare facilities to large acute hospital sites. The Authority requires a CMMS/CAFM Solution capable of supporting the effective administration and control of assets, maintenance activities, compliance activities, contractor activities, reporting requirements and associated operational, governance and assurance processes.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-11-09T00:00:00Z",
-    "deadline": "2026-12-09T12:00:00Z",
-    "value": null,
-    "currency": null,
-    "cpv": [
-      "48420000",
-      "48421000",
-      "72000000",
-      "72212420",
-      "72212421",
-      "72514000"
-    ],
-    "status": "active",
-    "relevance": 45,
-    "matched": [
-      "CPV 48420000",
-      "CPV 48421000",
-      "CPV 72000000",
-      "CPV 72212420"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV568379",
-    "fetched_at": "2026-11-30T18:53:18.782500Z"
+    "fetched_at": "2026-12-09T20:26:35.463069Z"
   },
   {
     "key": "Find a Tender:108199-2026",
@@ -5925,7 +4190,7 @@
       "CPV 72224100"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/849683-2026",
-    "fetched_at": "2026-12-09T04:04:08.687828Z"
+    "fetched_at": "2026-12-09T20:26:35.466588Z"
   },
   {
     "key": "Public Contracts Scotland:rls-3-DEC570338",
@@ -5952,6 +4217,32 @@
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570338",
     "fetched_at": "2026-12-09T04:04:07.055574Z"
+  },
+  {
+    "key": "Public Contracts Scotland:rls-14-DEC570338",
+    "id": "rls-14-DEC570338",
+    "ocid": "ocds-r6ebe6-0000850196",
+    "title": "Penetration Testing Cornerstone",
+    "buyer": "Cornerstone",
+    "description": "This invitation to tender seeks an independent provider to assess whether Cornerstone can prevent, contain and respond to realistic cyber compromise across its hybrid Microsoft, Azure, endpoint and software-as-a-service environment. Cornerstone invites suitably qualified independent providers to submit a fixed-price proposal for the scope set out in this Invitation to Tender. The commission includes assurance against the Cyber Essentials and Cyber Essentials Plus baseline, independent testing of priority attack paths, targeted retesting of Critical and High findings, and separate Board-level and technical reporting.",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-08T00:00:00Z",
+    "deadline": "2027-01-08T12:00:00Z",
+    "value": null,
+    "currency": null,
+    "cpv": [
+      "72500000"
+    ],
+    "status": "active",
+    "relevance": 44,
+    "matched": [
+      "CPV 72500000",
+      "azure",
+      "software"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570338",
+    "fetched_at": "2026-12-09T20:26:33.460147Z"
   },
   {
     "key": "Poland / TED:847096-2026",
@@ -5997,7 +4288,7 @@
       "CPV 72212520"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/847096-2026",
-    "fetched_at": "2026-12-09T04:04:20.100789Z"
+    "fetched_at": "2026-12-09T20:26:46.199180Z"
   },
   {
     "key": "Public Contracts Scotland:rls-1-NOV569081",
@@ -6995,7 +5286,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/850281-2026",
-    "fetched_at": "2026-12-09T04:04:08.688006Z"
+    "fetched_at": "2026-12-09T20:26:35.466721Z"
   },
   {
     "key": "eTenders Ireland / TED:844163-2026",
@@ -7033,7 +5324,7 @@
       "CPV 72246000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/844163-2026",
-    "fetched_at": "2026-12-09T04:04:08.688944Z"
+    "fetched_at": "2026-12-09T20:26:35.467325Z"
   },
   {
     "key": "eTenders Ireland / TED:843357-2026",
@@ -7073,7 +5364,7 @@
       "CPV 72253100"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/843357-2026",
-    "fetched_at": "2026-12-09T04:04:08.690636Z"
+    "fetched_at": "2026-12-09T20:26:35.468559Z"
   },
   {
     "key": "eTenders Ireland / TED:854035-2026",
@@ -7103,7 +5394,7 @@
       "CPV 32531000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/854035-2026",
-    "fetched_at": "2026-12-09T04:04:08.679588Z"
+    "fetched_at": "2026-12-09T20:26:35.461002Z"
   },
   {
     "key": "eTenders Ireland / TED:789206-2026",
@@ -7219,6 +5510,31 @@
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV569737",
     "fetched_at": "2026-11-30T18:53:37.708027Z"
+  },
+  {
+    "key": "Public Contracts Scotland:rls-5-DEC570546",
+    "id": "rls-5-DEC570546",
+    "ocid": "ocds-r6ebe6-0000850724",
+    "title": "IT Support Resilience and Contingency Support Service",
+    "buyer": "Cairngorms National Park Authority",
+    "description": "The Cairngorms National Park Authority requires access to flexible ICT support services to provide resilience and contingency cover when internal ICT resources are unavailable or insufficient to meet operational requirements. The successful contractor will act as an extension of the Authority's ICT team, providing specialist expertise to help maintain continuity of ICT operations and minimise operational risk. The service is intended to supplement and support the Authority's internal ICT team and is not intended to replace core in-house ICT functions.",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-09T00:00:00Z",
+    "deadline": "2027-01-22T10:00:00Z",
+    "value": null,
+    "currency": null,
+    "cpv": [
+      "72000000"
+    ],
+    "status": "active",
+    "relevance": 38,
+    "matched": [
+      "CPV 72000000",
+      "ict"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570546",
+    "fetched_at": "2026-12-09T20:26:33.459504Z"
   },
   {
     "key": "Public Contracts Scotland:rls-22-NOV569396",
@@ -9777,6 +8093,32 @@
     "fetched_at": "2026-12-09T04:04:01.295653Z"
   },
   {
+    "key": "Public Contracts Scotland:rls-18-DEC570140",
+    "id": "rls-18-DEC570140",
+    "ocid": "ocds-r6ebe6-0000849413",
+    "title": "National Screening Services",
+    "buyer": "The Common Services Agency (more commonly known as Public Services Delivery Scotland) (PSD Scotland)",
+    "description": "PSD Scotland intends to procure a National Screening Services contract for the provision of the digital capabilities required to support the continued delivery and transformation of NHS Scotlandâs national screening services. The service provider will maintain continuity of nationally critical screening services and establish a future-ready platform capable of supporting evolving screening policy, service and technology requirements.",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-03T00:00:00Z",
+    "deadline": "2027-01-05T17:00:00Z",
+    "value": 88300000.0,
+    "currency": "GBP",
+    "cpv": [
+      "48000000",
+      "72000000"
+    ],
+    "status": "active",
+    "relevance": 30,
+    "matched": [
+      "CPV 48000000",
+      "CPV 72000000"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570140",
+    "fetched_at": "2026-12-09T20:26:26.214703Z"
+  },
+  {
     "key": "eTenders Ireland / TED:832617-2026",
     "id": "832617-2026",
     "ocid": null,
@@ -10143,7 +8485,31 @@
       "CPV 72000000"
     ],
     "url": "https://www.find-tender.service.gov.uk/Notice/116251-2026",
-    "fetched_at": "2026-12-09T04:03:29.856381Z"
+    "fetched_at": "2026-12-09T20:25:59.246336Z"
+  },
+  {
+    "key": "Public Contracts Scotland:rls-9-DEC570505",
+    "id": "rls-9-DEC570505",
+    "ocid": "ocds-r6ebe6-0000849919",
+    "title": "Hospitality and Events Management System",
+    "buyer": "Historic Environment Scotland",
+    "description": "Hospitality and Events Management System",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-08T00:00:00Z",
+    "deadline": "2027-01-19T12:00:00Z",
+    "value": 100000.0,
+    "currency": "GBP",
+    "cpv": [
+      "72000000"
+    ],
+    "status": "active",
+    "relevance": 25,
+    "matched": [
+      "CPV 72000000"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570505",
+    "fetched_at": "2026-12-09T20:26:26.214050Z"
   },
   {
     "key": "eTenders Ireland / TED:834785-2026",
@@ -10243,6 +8609,81 @@
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570297",
     "fetched_at": "2026-12-09T04:04:07.055905Z"
+  },
+  {
+    "key": "Public Contracts Scotland:rls-16-DEC570297",
+    "id": "rls-16-DEC570297",
+    "ocid": "ocds-r6ebe6-0000850379",
+    "title": "SNBTS Controlled Rate Freezers",
+    "buyer": "The Common Services Agency (more commonly known as Public Services Delivery Scotland) (PSD Scotland)",
+    "description": "SNBTS require replacement of three (3) Controlled Freezer to replace the existing Kryo 560-16 Freezers at SNBTS Jack Copland Centre. The Controlled Rate Freezers are for the cryopreservation of tissues, cells and advanced therapeutics in TCAT. This Tender covers the purchase and installation of three (3) freezers. This includes the software, training, and equipment and associated maintenance required for its operation. The controlled rate freezers must be capable of freezing multiple different types of clinical products, including, but not limited to heart valves, haematopoietic progenitor cells, reproductive tissue and cytotoxic T-lymphocytes. The controlled rate freezer is used at the completion of processing to allow material to be stored at cryogenic temperatures for later clinical use. This forms a critical part of the services offered by SNBTS and is integral to maintaining the clinical service. The bidders must confirm that their proposed equipment can meet or exceed the requirements detailed in this Tender, and any deviations or variances must be clearly highlighted. The initial one (1) Freezer is to be delivered by 31 March 2027 The second and third Freezers are to be delivered in September 2027 (one) and March 2028 (one) Installation and Qualification to be phased post delivery for the individual Freezers. The supplier shall act as the Principal Contractor and shall be responsible for the supply, installation and commissioning of the replacement freezer and associated equipment.",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-07T00:00:00Z",
+    "deadline": "2027-01-14T10:00:00Z",
+    "value": 50000.0,
+    "currency": "GBP",
+    "cpv": [
+      "39711100",
+      "39711120"
+    ],
+    "status": "active",
+    "relevance": 13,
+    "matched": [
+      "software"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570297",
+    "fetched_at": "2026-12-09T20:26:33.460424Z"
+  },
+  {
+    "key": "Find a Tender:116721-2026",
+    "id": "116721-2026",
+    "ocid": "ocds-h6vhtk-07bb0f",
+    "title": "DFS - Emma Caldwell Public Inquiry - Support and Counselling Service",
+    "buyer": "Scottish Government",
+    "description": "The Scottish Ministers require a professional psychological first aid and counselling service on behalf of the Emma Caldwell Inquiry (“ECI” or the “Inquiry”). The Inquiry will take witness statements at an early stage and lead oral evidence at its hearings venue which will be broadcast via its website and YouTube channel. During the witness statement taking phase, at Public Hearings and at all other stages, the Inquiry requires psychological first aid and counselling services to be available in order to support those providing evidence. The appointed Service Provider must have the necessary experience, ability, capacity, and resilience to perform the services described in this specification.",
+    "source": "Find a Tender",
+    "country": "United Kingdom",
+    "published_at": "2026-12-09T15:35:05Z",
+    "deadline": "2027-01-18T14:00:00Z",
+    "value": 275000.0,
+    "currency": "GBP",
+    "cpv": [
+      "85312300",
+      "85312320"
+    ],
+    "status": "active",
+    "relevance": 13,
+    "matched": [
+      "website"
+    ],
+    "url": "https://www.find-tender.service.gov.uk/Notice/116721-2026",
+    "fetched_at": "2026-12-09T20:25:59.245746Z"
+  },
+  {
+    "key": "Public Contracts Scotland:rls-1-DEC570553",
+    "id": "rls-1-DEC570553",
+    "ocid": "ocds-r6ebe6-0000848366",
+    "title": "DFS - Emma Caldwell Public Inquiry - Support and Counselling Service",
+    "buyer": "Scottish Government",
+    "description": "The Scottish Ministers require a professional psychological first aid and counselling service on behalf of the Emma Caldwell Inquiry (âECIâ or the âInquiryâ). The Inquiry will take witness statements at an early stage and lead oral evidence at its hearings venue which will be broadcast via its website and YouTube channel. During the witness statement taking phase, at Public Hearings and at all other stages, the Inquiry requires psychological first aid and counselling services to be available in order to support those providing evidence. The appointed Service Provider must have the necessary experience, ability, capacity, and resilience to perform the services described in this specification.",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-09T00:00:00Z",
+    "deadline": "2027-01-18T14:00:00Z",
+    "value": 275000.0,
+    "currency": "GBP",
+    "cpv": [
+      "85312300",
+      "85312320"
+    ],
+    "status": "active",
+    "relevance": 13,
+    "matched": [
+      "website"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570553",
+    "fetched_at": "2026-12-09T20:26:26.213233Z"
   },
   {
     "key": "Public Contracts Scotland:rls-7-NOV569612",
