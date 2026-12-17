@@ -357,7 +357,7 @@
       "software"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC569850",
-    "fetched_at": "2026-12-16T16:58:01.744477Z"
+    "fetched_at": "2026-12-17T00:50:37.270120Z"
   },
   {
     "key": "eTenders Ireland / TED:864541-2026",
@@ -406,46 +406,7 @@
       "website"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/864541-2026",
-    "fetched_at": "2026-12-16T16:58:03.069046Z"
-  },
-  {
-    "key": "Poland / TED:855343-2026",
-    "id": "855343-2026",
-    "ocid": null,
-    "title": "Poland – Backup or recovery software package – Dostawa i wdrożenie systemu backupu klasy Enterprise",
-    "buyer": "Ośrodek Przetwarzania Informacji – Państwowy Instytut Badawczy",
-    "description": "Active Polish public procurement notice published through TED.",
-    "source": "Poland / TED",
-    "country": "Poland",
-    "published_at": "2026-12-09T01:00:00Z",
-    "deadline": "2026-12-30T23:00:00Z",
-    "value": null,
-    "currency": "PLN",
-    "cpv": [
-      "48710000",
-      "72263000",
-      "72265000",
-      "72268000",
-      "72267000",
-      "80533100",
-      "48710000",
-      "72263000",
-      "72265000",
-      "72268000",
-      "72267000",
-      "80533100"
-    ],
-    "status": "active",
-    "relevance": 58,
-    "matched": [
-      "CPV 48710000",
-      "CPV 72263000",
-      "CPV 72265000",
-      "CPV 72268000",
-      "software"
-    ],
-    "url": "https://ted.europa.eu/en/notice/-/detail/855343-2026",
-    "fetched_at": "2026-12-16T16:58:19.451074Z"
+    "fetched_at": "2026-12-17T00:50:38.008610Z"
   },
   {
     "key": "eTenders Ireland / TED:864981-2026",
@@ -478,7 +439,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/864981-2026",
-    "fetched_at": "2026-12-16T16:58:03.069106Z"
+    "fetched_at": "2026-12-17T00:50:38.008701Z"
   },
   {
     "key": "eTenders Ireland / TED:834692-2026",
@@ -558,7 +519,7 @@
       "infrastructure"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/870070-2026",
-    "fetched_at": "2026-12-16T16:58:03.067854Z"
+    "fetched_at": "2026-12-17T00:50:38.006928Z"
   },
   {
     "key": "eTenders Ireland / TED:865116-2026",
@@ -608,7 +569,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/865116-2026",
-    "fetched_at": "2026-12-16T16:58:03.069179Z"
+    "fetched_at": "2026-12-17T00:50:38.008829Z"
   },
   {
     "key": "eTenders Ireland / TED:824857-2026",
@@ -785,46 +746,6 @@
     "fetched_at": "2026-12-15T01:14:06.627384Z"
   },
   {
-    "key": "Poland / TED:858903-2026",
-    "id": "858903-2026",
-    "ocid": null,
-    "title": "Poland – Computer equipment and supplies – Dostawa materiałów komputerowych i serwis oprogramowania",
-    "buyer": "Górnośląskie Centrum Medyczne im. prof. Leszka Gieca Śląskiego Uniwersytetu Medycznego w Katowicach",
-    "description": "Active Polish public procurement notice published through TED.",
-    "source": "Poland / TED",
-    "country": "Poland",
-    "published_at": "2026-12-10T01:00:00Z",
-    "deadline": "2026-12-28T22:59:00Z",
-    "value": null,
-    "currency": "PLN",
-    "cpv": [
-      "30200000",
-      "30232000",
-      "30234100",
-      "30234500",
-      "32360000",
-      "30231300",
-      "50312000",
-      "30200000",
-      "30232000",
-      "30234100",
-      "30234500",
-      "32360000",
-      "30231300",
-      "50312000"
-    ],
-    "status": "active",
-    "relevance": 53,
-    "matched": [
-      "CPV 30200000",
-      "CPV 30232000",
-      "CPV 30234100",
-      "CPV 30234500"
-    ],
-    "url": "https://ted.europa.eu/en/notice/-/detail/858903-2026",
-    "fetched_at": "2026-12-16T16:58:19.444851Z"
-  },
-  {
     "key": "eTenders Ireland / TED:872807-2026",
     "id": "872807-2026",
     "ocid": null,
@@ -856,7 +777,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/872807-2026",
-    "fetched_at": "2026-12-16T16:58:03.065309Z"
+    "fetched_at": "2026-12-17T00:50:38.003150Z"
   },
   {
     "key": "eTenders Ireland / TED:841922-2026",
@@ -1013,6 +934,45 @@
     "fetched_at": "2026-12-15T01:14:06.629378Z"
   },
   {
+    "key": "Poland / TED:855343-2026",
+    "id": "855343-2026",
+    "ocid": null,
+    "title": "Poland – Backup or recovery software package – Dostawa i wdrożenie systemu backupu klasy Enterprise",
+    "buyer": "Ośrodek Przetwarzania Informacji – Państwowy Instytut Badawczy",
+    "description": "Active Polish public procurement notice published through TED.",
+    "source": "Poland / TED",
+    "country": "Poland",
+    "published_at": "2026-12-09T01:00:00Z",
+    "deadline": "2026-12-30T23:00:00Z",
+    "value": null,
+    "currency": "PLN",
+    "cpv": [
+      "48710000",
+      "72263000",
+      "72265000",
+      "72268000",
+      "72267000",
+      "80533100",
+      "48710000",
+      "72263000",
+      "72265000",
+      "72268000",
+      "72267000",
+      "80533100"
+    ],
+    "status": "active",
+    "relevance": 58,
+    "matched": [
+      "CPV 48710000",
+      "CPV 72263000",
+      "CPV 72265000",
+      "CPV 72268000",
+      "software"
+    ],
+    "url": "https://ted.europa.eu/en/notice/-/detail/855343-2026",
+    "fetched_at": "2026-12-16T16:58:19.451074Z"
+  },
+  {
     "key": "eTenders Ireland / TED:791282-2026",
     "id": "791282-2026",
     "ocid": null,
@@ -1124,6 +1084,46 @@
     "fetched_at": "2026-12-13T21:12:56.075582Z"
   },
   {
+    "key": "Poland / TED:858903-2026",
+    "id": "858903-2026",
+    "ocid": null,
+    "title": "Poland – Computer equipment and supplies – Dostawa materiałów komputerowych i serwis oprogramowania",
+    "buyer": "Górnośląskie Centrum Medyczne im. prof. Leszka Gieca Śląskiego Uniwersytetu Medycznego w Katowicach",
+    "description": "Active Polish public procurement notice published through TED.",
+    "source": "Poland / TED",
+    "country": "Poland",
+    "published_at": "2026-12-10T01:00:00Z",
+    "deadline": "2026-12-28T22:59:00Z",
+    "value": null,
+    "currency": "PLN",
+    "cpv": [
+      "30200000",
+      "30232000",
+      "30234100",
+      "30234500",
+      "32360000",
+      "30231300",
+      "50312000",
+      "30200000",
+      "30232000",
+      "30234100",
+      "30234500",
+      "32360000",
+      "30231300",
+      "50312000"
+    ],
+    "status": "active",
+    "relevance": 53,
+    "matched": [
+      "CPV 30200000",
+      "CPV 30232000",
+      "CPV 30234100",
+      "CPV 30234500"
+    ],
+    "url": "https://ted.europa.eu/en/notice/-/detail/858903-2026",
+    "fetched_at": "2026-12-16T16:58:19.444851Z"
+  },
+  {
     "key": "Poland / TED:851944-2026",
     "id": "851944-2026",
     "ocid": null,
@@ -1219,7 +1219,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/869301-2026",
-    "fetched_at": "2026-12-16T16:58:03.066631Z"
+    "fetched_at": "2026-12-17T00:50:38.005010Z"
   },
   {
     "key": "Find a Tender:108333-2026",
@@ -2143,7 +2143,7 @@
       "network"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/870341-2026",
-    "fetched_at": "2026-12-16T16:58:03.067120Z"
+    "fetched_at": "2026-12-17T00:50:38.005817Z"
   },
   {
     "key": "Poland / TED:865913-2026",
@@ -2292,7 +2292,7 @@
       "database"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/865913-2026",
-    "fetched_at": "2026-12-16T16:58:12.483932Z"
+    "fetched_at": "2026-12-17T00:50:53.269661Z"
   },
   {
     "key": "eTenders Ireland / TED:844489-2026",
@@ -2365,7 +2365,7 @@
       "support and maintenance"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/858277-2026",
-    "fetched_at": "2026-12-16T16:58:03.074223Z"
+    "fetched_at": "2026-12-17T00:50:38.016439Z"
   },
   {
     "key": "Find a Tender:116914-2026",
@@ -2533,7 +2533,7 @@
       "software"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570593",
-    "fetched_at": "2026-12-16T16:57:53.464283Z"
+    "fetched_at": "2026-12-17T00:50:27.391430Z"
   },
   {
     "key": "Poland / TED:860709-2026",
@@ -2569,7 +2569,7 @@
       "CPV 48300000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/860709-2026",
-    "fetched_at": "2026-12-16T16:58:18.542595Z"
+    "fetched_at": "2026-12-17T00:51:00.323768Z"
   },
   {
     "key": "eTenders Ireland / TED:815636-2026",
@@ -2753,7 +2753,7 @@
       "CPV 30231320"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/867506-2026",
-    "fetched_at": "2026-12-16T16:58:03.068736Z"
+    "fetched_at": "2026-12-17T00:50:38.008107Z"
   },
   {
     "key": "eTenders Ireland / TED:849683-2026",
@@ -2833,7 +2833,7 @@
       "CPV 72268000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/870584-2026",
-    "fetched_at": "2026-12-16T16:58:03.067395Z"
+    "fetched_at": "2026-12-17T00:50:38.006215Z"
   },
   {
     "key": "eTenders Ireland / TED:870530-2026",
@@ -2873,7 +2873,7 @@
       "CPV 72415000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/870530-2026",
-    "fetched_at": "2026-12-16T16:58:03.067555Z"
+    "fetched_at": "2026-12-17T00:50:38.006460Z"
   },
   {
     "key": "eTenders Ireland / TED:871190-2026",
@@ -2923,7 +2923,7 @@
       "CPV 72314000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/871190-2026",
-    "fetched_at": "2026-12-16T16:58:03.066106Z"
+    "fetched_at": "2026-12-17T00:50:38.004315Z"
   },
   {
     "key": "Public Contracts Scotland:rls-3-DEC570338",
@@ -3105,7 +3105,7 @@
       "software"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570338",
-    "fetched_at": "2026-12-16T16:58:01.742465Z"
+    "fetched_at": "2026-12-17T00:50:37.267532Z"
   },
   {
     "key": "Public Contracts Scotland:rls-1-NOV569081",
@@ -4139,7 +4139,33 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/862611-2026",
-    "fetched_at": "2026-12-16T16:58:03.073811Z"
+    "fetched_at": "2026-12-17T00:50:38.016053Z"
+  },
+  {
+    "key": "eTenders Ireland / TED:879105-2026",
+    "id": "879105-2026",
+    "ocid": null,
+    "title": "Ireland – IT services: consulting, software development, Internet and support – Request for Tender for Single Party Framework for the Provision of a Broadband services framework for Dublin City Council",
+    "buyer": "Dublin City Council",
+    "description": "Active Irish public procurement notice published through TED/eTenders.",
+    "source": "eTenders Ireland / TED",
+    "country": "Ireland",
+    "published_at": "2026-12-17T01:00:00Z",
+    "deadline": "2027-01-19T12:00:00Z",
+    "value": null,
+    "currency": "EUR",
+    "cpv": [
+      "72000000",
+      "72000000"
+    ],
+    "status": "active",
+    "relevance": 43,
+    "matched": [
+      "CPV 72000000",
+      "software"
+    ],
+    "url": "https://ted.europa.eu/en/notice/-/detail/879105-2026",
+    "fetched_at": "2026-12-17T00:50:37.998641Z"
   },
   {
     "key": "Find a Tender:118573-2026",
@@ -4168,7 +4194,7 @@
       "booking system"
     ],
     "url": "https://www.find-tender.service.gov.uk/Notice/118573-2026",
-    "fetched_at": "2026-12-16T16:57:21.940006Z"
+    "fetched_at": "2026-12-17T00:49:53.232937Z"
   },
   {
     "key": "Public Contracts Scotland:rls-5-DEC570890",
@@ -4226,7 +4252,7 @@
       "booking system"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570890",
-    "fetched_at": "2026-12-16T16:57:53.463359Z"
+    "fetched_at": "2026-12-17T00:50:27.390137Z"
   },
   {
     "key": "eTenders Ireland / TED:854035-2026",
@@ -4341,7 +4367,7 @@
       "CPV 72310000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/874711-2026",
-    "fetched_at": "2026-12-16T16:58:03.064761Z"
+    "fetched_at": "2026-12-17T00:50:38.002400Z"
   },
   {
     "key": "eTenders Ireland / TED:821497-2026",
@@ -4405,7 +4431,41 @@
       "CPV 72322000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/869239-2026",
-    "fetched_at": "2026-12-16T16:58:03.068030Z"
+    "fetched_at": "2026-12-17T00:50:38.007462Z"
+  },
+  {
+    "key": "eTenders Ireland / TED:876441-2026",
+    "id": "876441-2026",
+    "ocid": null,
+    "title": "Ireland – Meter reading service – 26-008 - Water Metering Services Contract",
+    "buyer": "Uisce Éireann",
+    "description": "Active Irish public procurement notice published through TED/eTenders.",
+    "source": "eTenders Ireland / TED",
+    "country": "Ireland",
+    "published_at": "2026-12-17T01:00:00Z",
+    "deadline": "2027-01-26T12:00:00Z",
+    "value": null,
+    "currency": "EUR",
+    "cpv": [
+      "65500000",
+      "38421100",
+      "64210000",
+      "72250000",
+      "72300000",
+      "65500000",
+      "38421100",
+      "64210000",
+      "72250000",
+      "72300000"
+    ],
+    "status": "active",
+    "relevance": 40,
+    "matched": [
+      "CPV 72250000",
+      "CPV 72300000"
+    ],
+    "url": "https://ted.europa.eu/en/notice/-/detail/876441-2026",
+    "fetched_at": "2026-12-17T00:50:38.000776Z"
   },
   {
     "key": "Poland / TED:847096-2026",
@@ -4601,7 +4661,7 @@
       "ict"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570546",
-    "fetched_at": "2026-12-16T16:58:01.741864Z"
+    "fetched_at": "2026-12-17T00:50:37.266766Z"
   },
   {
     "key": "eTenders Ireland / TED:852237-2026",
@@ -6684,7 +6744,7 @@
       "website support"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570698",
-    "fetched_at": "2026-12-16T16:57:53.463967Z"
+    "fetched_at": "2026-12-17T00:50:27.391005Z"
   },
   {
     "key": "eTenders Ireland / TED:828407-2026",
@@ -7035,7 +7095,34 @@
       "CPV 72000000"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570140",
-    "fetched_at": "2026-12-16T16:57:53.465663Z"
+    "fetched_at": "2026-12-17T00:50:27.393342Z"
+  },
+  {
+    "key": "eTenders Ireland / TED:878262-2026",
+    "id": "878262-2026",
+    "ocid": null,
+    "title": "Ireland – Data management services – Invitation to Tender for Outsourced Data Protection Officer Services",
+    "buyer": "Bord Bia (Irish Food Board)",
+    "description": "Active Irish public procurement notice published through TED/eTenders.",
+    "source": "eTenders Ireland / TED",
+    "country": "Ireland",
+    "published_at": "2026-12-17T01:00:00Z",
+    "deadline": "2027-01-15T12:00:00Z",
+    "value": null,
+    "currency": "EUR",
+    "cpv": [
+      "72322000",
+      "79410000",
+      "72322000",
+      "79410000"
+    ],
+    "status": "active",
+    "relevance": 30,
+    "matched": [
+      "CPV 72322000"
+    ],
+    "url": "https://ted.europa.eu/en/notice/-/detail/878262-2026",
+    "fetched_at": "2026-12-17T00:50:38.001364Z"
   },
   {
     "key": "Find a Tender:109031-2026",
@@ -7515,7 +7602,7 @@
       "CPV 72000000"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570505",
-    "fetched_at": "2026-12-16T16:57:53.465085Z"
+    "fetched_at": "2026-12-17T00:50:27.392553Z"
   },
   {
     "key": "Find a Tender:119412-2026",
@@ -7539,7 +7626,7 @@
       "CPV 48218000"
     ],
     "url": "https://www.find-tender.service.gov.uk/Notice/119412-2026",
-    "fetched_at": "2026-12-16T16:57:21.938381Z"
+    "fetched_at": "2026-12-17T00:49:53.230872Z"
   },
   {
     "key": "Public Contracts Scotland:rls-1-DEC571067",
@@ -7563,7 +7650,7 @@
       "CPV 48218000"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC571067",
-    "fetched_at": "2026-12-16T16:57:53.462651Z"
+    "fetched_at": "2026-12-17T00:50:27.389183Z"
   },
   {
     "key": "Public Contracts Scotland:rls-2-NOV569822",
@@ -7787,7 +7874,7 @@
       "software"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570297",
-    "fetched_at": "2026-12-16T16:58:01.742706Z"
+    "fetched_at": "2026-12-17T00:50:37.267853Z"
   },
   {
     "key": "Find a Tender:116721-2026",
@@ -7962,7 +8049,7 @@
       "website"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570553",
-    "fetched_at": "2026-12-16T16:57:53.464389Z"
+    "fetched_at": "2026-12-17T00:50:27.391596Z"
   },
   {
     "key": "Public Contracts Scotland:rls-2-DEC570819",
@@ -8034,7 +8121,7 @@
       "cloud"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570819",
-    "fetched_at": "2026-12-16T16:58:01.740478Z"
+    "fetched_at": "2026-12-17T00:50:37.264962Z"
   },
   {
     "key": "Public Contracts Scotland:rls-7-NOV569612",
