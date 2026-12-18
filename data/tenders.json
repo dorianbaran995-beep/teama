@@ -1,455 +1,5 @@
 [
   {
-    "key": "Public Contracts Scotland:rls-11-DEC569850",
-    "id": "rls-11-DEC569850",
-    "ocid": "ocds-r6ebe6-0000849812",
-    "title": "Procurement, Installation and Integration of Digital Infrastructure for an Asset Integrity Test & Demonstration Facility",
-    "buyer": "Net Zero Technology Centre Limited",
-    "description": "The Net Zero Technology Centre (NZTC) invites tenders for the procurement, supply, installation, configuration, integration, testing, commissioning and handover of the Zone 3 digital infrastructure for the Asset Integrity Test & Demonstration Centre (AITC) at the Technology Testing Hub, Bridge of Don, Aberdeen. The successful Supplier will deliver a complete operational digital platform supporting industrial connectivity, data acquisition, edge processing, secure data storage, visualisation, data export and remote collaboration. The scope includes implementation engineering, supply of hardware, software, licences, cabling and associated equipment, installation and configuration, networking, cybersecurity, integration with defined Zone 1 and Zone 2 interfaces, testing, commissioning, documentation, familiarisation and handover. Zone 1 and Zone 2 process equipment, local controls and protective functions are excluded except for the expressly defined digital interfaces.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-12-01T00:00:00Z",
-    "deadline": "2026-12-18T16:00:00Z",
-    "value": 50000.0,
-    "currency": "GBP",
-    "cpv": [
-      "32424000"
-    ],
-    "status": "active",
-    "relevance": 82,
-    "matched": [
-      "CPV 32424000",
-      "cybersecurity",
-      "digital platform",
-      "infrastructure",
-      "integration",
-      "network",
-      "software"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC569850",
-    "fetched_at": "2026-12-02T15:32:35.194609Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-18-DEC569850",
-    "id": "rls-18-DEC569850",
-    "ocid": "ocds-r6ebe6-0000849812",
-    "title": "Procurement, Installation and Integration of Digital Infrastructure for an Asset Integrity Test & Demonstration Facility",
-    "buyer": "Net Zero Technology Centre Limited",
-    "description": "The Net Zero Technology Centre (NZTC) invites tenders for the procurement, supply, installation, configuration, integration, testing, commissioning and handover of the Zone 3 digital infrastructure for the Asset Integrity Test & Demonstration Centre (AITC) at the Technology Testing Hub, Bridge of Don, Aberdeen. The successful Supplier will deliver a complete operational digital platform supporting industrial connectivity, data acquisition, edge processing, secure data storage, visualisation, data export and remote collaboration. The scope includes implementation engineering, supply of hardware, software, licences, cabling and associated equipment, installation and configuration, networking, cybersecurity, integration with defined Zone 1 and Zone 2 interfaces, testing, commissioning, documentation, familiarisation and handover. Zone 1 and Zone 2 process equipment, local controls and protective functions are excluded except for the expressly defined digital interfaces.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-12-01T00:00:00Z",
-    "deadline": "2026-12-18T16:00:00Z",
-    "value": 50000.0,
-    "currency": "GBP",
-    "cpv": [
-      "32424000"
-    ],
-    "status": "active",
-    "relevance": 82,
-    "matched": [
-      "CPV 32424000",
-      "cybersecurity",
-      "digital platform",
-      "infrastructure",
-      "integration",
-      "network",
-      "software"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC569850",
-    "fetched_at": "2026-12-03T20:07:55.284304Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-20-DEC569850",
-    "id": "rls-20-DEC569850",
-    "ocid": "ocds-r6ebe6-0000849812",
-    "title": "Procurement, Installation and Integration of Digital Infrastructure for an Asset Integrity Test & Demonstration Facility",
-    "buyer": "Net Zero Technology Centre Limited",
-    "description": "The Net Zero Technology Centre (NZTC) invites tenders for the procurement, supply, installation, configuration, integration, testing, commissioning and handover of the Zone 3 digital infrastructure for the Asset Integrity Test & Demonstration Centre (AITC) at the Technology Testing Hub, Bridge of Don, Aberdeen. The successful Supplier will deliver a complete operational digital platform supporting industrial connectivity, data acquisition, edge processing, secure data storage, visualisation, data export and remote collaboration. The scope includes implementation engineering, supply of hardware, software, licences, cabling and associated equipment, installation and configuration, networking, cybersecurity, integration with defined Zone 1 and Zone 2 interfaces, testing, commissioning, documentation, familiarisation and handover. Zone 1 and Zone 2 process equipment, local controls and protective functions are excluded except for the expressly defined digital interfaces.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-12-01T00:00:00Z",
-    "deadline": "2026-12-18T16:00:00Z",
-    "value": 50000.0,
-    "currency": "GBP",
-    "cpv": [
-      "32424000"
-    ],
-    "status": "active",
-    "relevance": 82,
-    "matched": [
-      "CPV 32424000",
-      "cybersecurity",
-      "digital platform",
-      "infrastructure",
-      "integration",
-      "network",
-      "software"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC569850",
-    "fetched_at": "2026-12-04T14:36:57.461233Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-22-DEC569850",
-    "id": "rls-22-DEC569850",
-    "ocid": "ocds-r6ebe6-0000849812",
-    "title": "Procurement, Installation and Integration of Digital Infrastructure for an Asset Integrity Test & Demonstration Facility",
-    "buyer": "Net Zero Technology Centre Limited",
-    "description": "The Net Zero Technology Centre (NZTC) invites tenders for the procurement, supply, installation, configuration, integration, testing, commissioning and handover of the Zone 3 digital infrastructure for the Asset Integrity Test & Demonstration Centre (AITC) at the Technology Testing Hub, Bridge of Don, Aberdeen. The successful Supplier will deliver a complete operational digital platform supporting industrial connectivity, data acquisition, edge processing, secure data storage, visualisation, data export and remote collaboration. The scope includes implementation engineering, supply of hardware, software, licences, cabling and associated equipment, installation and configuration, networking, cybersecurity, integration with defined Zone 1 and Zone 2 interfaces, testing, commissioning, documentation, familiarisation and handover. Zone 1 and Zone 2 process equipment, local controls and protective functions are excluded except for the expressly defined digital interfaces.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-12-01T00:00:00Z",
-    "deadline": "2026-12-18T16:00:00Z",
-    "value": 50000.0,
-    "currency": "GBP",
-    "cpv": [
-      "32424000"
-    ],
-    "status": "active",
-    "relevance": 82,
-    "matched": [
-      "CPV 32424000",
-      "cybersecurity",
-      "digital platform",
-      "infrastructure",
-      "integration",
-      "network",
-      "software"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC569850",
-    "fetched_at": "2026-12-07T01:05:06.133299Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-33-DEC569850",
-    "id": "rls-33-DEC569850",
-    "ocid": "ocds-r6ebe6-0000849812",
-    "title": "Procurement, Installation and Integration of Digital Infrastructure for an Asset Integrity Test & Demonstration Facility",
-    "buyer": "Net Zero Technology Centre Limited",
-    "description": "The Net Zero Technology Centre (NZTC) invites tenders for the procurement, supply, installation, configuration, integration, testing, commissioning and handover of the Zone 3 digital infrastructure for the Asset Integrity Test & Demonstration Centre (AITC) at the Technology Testing Hub, Bridge of Don, Aberdeen. The successful Supplier will deliver a complete operational digital platform supporting industrial connectivity, data acquisition, edge processing, secure data storage, visualisation, data export and remote collaboration. The scope includes implementation engineering, supply of hardware, software, licences, cabling and associated equipment, installation and configuration, networking, cybersecurity, integration with defined Zone 1 and Zone 2 interfaces, testing, commissioning, documentation, familiarisation and handover. Zone 1 and Zone 2 process equipment, local controls and protective functions are excluded except for the expressly defined digital interfaces.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-12-01T00:00:00Z",
-    "deadline": "2026-12-18T16:00:00Z",
-    "value": 50000.0,
-    "currency": "GBP",
-    "cpv": [
-      "32424000"
-    ],
-    "status": "active",
-    "relevance": 82,
-    "matched": [
-      "CPV 32424000",
-      "cybersecurity",
-      "digital platform",
-      "infrastructure",
-      "integration",
-      "network",
-      "software"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC569850",
-    "fetched_at": "2026-12-08T06:25:01.952005Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-37-DEC569850",
-    "id": "rls-37-DEC569850",
-    "ocid": "ocds-r6ebe6-0000849812",
-    "title": "Procurement, Installation and Integration of Digital Infrastructure for an Asset Integrity Test & Demonstration Facility",
-    "buyer": "Net Zero Technology Centre Limited",
-    "description": "The Net Zero Technology Centre (NZTC) invites tenders for the procurement, supply, installation, configuration, integration, testing, commissioning and handover of the Zone 3 digital infrastructure for the Asset Integrity Test & Demonstration Centre (AITC) at the Technology Testing Hub, Bridge of Don, Aberdeen. The successful Supplier will deliver a complete operational digital platform supporting industrial connectivity, data acquisition, edge processing, secure data storage, visualisation, data export and remote collaboration. The scope includes implementation engineering, supply of hardware, software, licences, cabling and associated equipment, installation and configuration, networking, cybersecurity, integration with defined Zone 1 and Zone 2 interfaces, testing, commissioning, documentation, familiarisation and handover. Zone 1 and Zone 2 process equipment, local controls and protective functions are excluded except for the expressly defined digital interfaces.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-12-01T00:00:00Z",
-    "deadline": "2026-12-18T16:00:00Z",
-    "value": 50000.0,
-    "currency": "GBP",
-    "cpv": [
-      "32424000"
-    ],
-    "status": "active",
-    "relevance": 82,
-    "matched": [
-      "CPV 32424000",
-      "cybersecurity",
-      "digital platform",
-      "infrastructure",
-      "integration",
-      "network",
-      "software"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC569850",
-    "fetched_at": "2026-12-09T04:04:07.058216Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-48-DEC569850",
-    "id": "rls-48-DEC569850",
-    "ocid": "ocds-r6ebe6-0000849812",
-    "title": "Procurement, Installation and Integration of Digital Infrastructure for an Asset Integrity Test & Demonstration Facility",
-    "buyer": "Net Zero Technology Centre Limited",
-    "description": "The Net Zero Technology Centre (NZTC) invites tenders for the procurement, supply, installation, configuration, integration, testing, commissioning and handover of the Zone 3 digital infrastructure for the Asset Integrity Test & Demonstration Centre (AITC) at the Technology Testing Hub, Bridge of Don, Aberdeen. The successful Supplier will deliver a complete operational digital platform supporting industrial connectivity, data acquisition, edge processing, secure data storage, visualisation, data export and remote collaboration. The scope includes implementation engineering, supply of hardware, software, licences, cabling and associated equipment, installation and configuration, networking, cybersecurity, integration with defined Zone 1 and Zone 2 interfaces, testing, commissioning, documentation, familiarisation and handover. Zone 1 and Zone 2 process equipment, local controls and protective functions are excluded except for the expressly defined digital interfaces.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-12-01T00:00:00Z",
-    "deadline": "2026-12-18T16:00:00Z",
-    "value": 50000.0,
-    "currency": "GBP",
-    "cpv": [
-      "32424000"
-    ],
-    "status": "active",
-    "relevance": 82,
-    "matched": [
-      "CPV 32424000",
-      "cybersecurity",
-      "digital platform",
-      "infrastructure",
-      "integration",
-      "network",
-      "software"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC569850",
-    "fetched_at": "2026-12-09T20:26:33.462287Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-52-DEC569850",
-    "id": "rls-52-DEC569850",
-    "ocid": "ocds-r6ebe6-0000849812",
-    "title": "Procurement, Installation and Integration of Digital Infrastructure for an Asset Integrity Test & Demonstration Facility",
-    "buyer": "Net Zero Technology Centre Limited",
-    "description": "The Net Zero Technology Centre (NZTC) invites tenders for the procurement, supply, installation, configuration, integration, testing, commissioning and handover of the Zone 3 digital infrastructure for the Asset Integrity Test & Demonstration Centre (AITC) at the Technology Testing Hub, Bridge of Don, Aberdeen. The successful Supplier will deliver a complete operational digital platform supporting industrial connectivity, data acquisition, edge processing, secure data storage, visualisation, data export and remote collaboration. The scope includes implementation engineering, supply of hardware, software, licences, cabling and associated equipment, installation and configuration, networking, cybersecurity, integration with defined Zone 1 and Zone 2 interfaces, testing, commissioning, documentation, familiarisation and handover. Zone 1 and Zone 2 process equipment, local controls and protective functions are excluded except for the expressly defined digital interfaces.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-12-01T00:00:00Z",
-    "deadline": "2026-12-18T16:00:00Z",
-    "value": 50000.0,
-    "currency": "GBP",
-    "cpv": [
-      "32424000"
-    ],
-    "status": "active",
-    "relevance": 82,
-    "matched": [
-      "CPV 32424000",
-      "cybersecurity",
-      "digital platform",
-      "infrastructure",
-      "integration",
-      "network",
-      "software"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC569850",
-    "fetched_at": "2026-12-10T22:17:28.823747Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-57-DEC569850",
-    "id": "rls-57-DEC569850",
-    "ocid": "ocds-r6ebe6-0000849812",
-    "title": "Procurement, Installation and Integration of Digital Infrastructure for an Asset Integrity Test & Demonstration Facility",
-    "buyer": "Net Zero Technology Centre Limited",
-    "description": "The Net Zero Technology Centre (NZTC) invites tenders for the procurement, supply, installation, configuration, integration, testing, commissioning and handover of the Zone 3 digital infrastructure for the Asset Integrity Test & Demonstration Centre (AITC) at the Technology Testing Hub, Bridge of Don, Aberdeen. The successful Supplier will deliver a complete operational digital platform supporting industrial connectivity, data acquisition, edge processing, secure data storage, visualisation, data export and remote collaboration. The scope includes implementation engineering, supply of hardware, software, licences, cabling and associated equipment, installation and configuration, networking, cybersecurity, integration with defined Zone 1 and Zone 2 interfaces, testing, commissioning, documentation, familiarisation and handover. Zone 1 and Zone 2 process equipment, local controls and protective functions are excluded except for the expressly defined digital interfaces.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-12-01T00:00:00Z",
-    "deadline": "2026-12-18T16:00:00Z",
-    "value": 50000.0,
-    "currency": "GBP",
-    "cpv": [
-      "32424000"
-    ],
-    "status": "active",
-    "relevance": 82,
-    "matched": [
-      "CPV 32424000",
-      "cybersecurity",
-      "digital platform",
-      "infrastructure",
-      "integration",
-      "network",
-      "software"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC569850",
-    "fetched_at": "2026-12-13T21:12:54.370848Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-68-DEC569850",
-    "id": "rls-68-DEC569850",
-    "ocid": "ocds-r6ebe6-0000849812",
-    "title": "Procurement, Installation and Integration of Digital Infrastructure for an Asset Integrity Test & Demonstration Facility",
-    "buyer": "Net Zero Technology Centre Limited",
-    "description": "The Net Zero Technology Centre (NZTC) invites tenders for the procurement, supply, installation, configuration, integration, testing, commissioning and handover of the Zone 3 digital infrastructure for the Asset Integrity Test & Demonstration Centre (AITC) at the Technology Testing Hub, Bridge of Don, Aberdeen. The successful Supplier will deliver a complete operational digital platform supporting industrial connectivity, data acquisition, edge processing, secure data storage, visualisation, data export and remote collaboration. The scope includes implementation engineering, supply of hardware, software, licences, cabling and associated equipment, installation and configuration, networking, cybersecurity, integration with defined Zone 1 and Zone 2 interfaces, testing, commissioning, documentation, familiarisation and handover. Zone 1 and Zone 2 process equipment, local controls and protective functions are excluded except for the expressly defined digital interfaces.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-12-01T00:00:00Z",
-    "deadline": "2026-12-18T16:00:00Z",
-    "value": 50000.0,
-    "currency": "GBP",
-    "cpv": [
-      "32424000"
-    ],
-    "status": "active",
-    "relevance": 82,
-    "matched": [
-      "CPV 32424000",
-      "cybersecurity",
-      "digital platform",
-      "infrastructure",
-      "integration",
-      "network",
-      "software"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC569850",
-    "fetched_at": "2026-12-15T01:14:05.824191Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-74-DEC569850",
-    "id": "rls-74-DEC569850",
-    "ocid": "ocds-r6ebe6-0000849812",
-    "title": "Procurement, Installation and Integration of Digital Infrastructure for an Asset Integrity Test & Demonstration Facility",
-    "buyer": "Net Zero Technology Centre Limited",
-    "description": "The Net Zero Technology Centre (NZTC) invites tenders for the procurement, supply, installation, configuration, integration, testing, commissioning and handover of the Zone 3 digital infrastructure for the Asset Integrity Test & Demonstration Centre (AITC) at the Technology Testing Hub, Bridge of Don, Aberdeen. The successful Supplier will deliver a complete operational digital platform supporting industrial connectivity, data acquisition, edge processing, secure data storage, visualisation, data export and remote collaboration. The scope includes implementation engineering, supply of hardware, software, licences, cabling and associated equipment, installation and configuration, networking, cybersecurity, integration with defined Zone 1 and Zone 2 interfaces, testing, commissioning, documentation, familiarisation and handover. Zone 1 and Zone 2 process equipment, local controls and protective functions are excluded except for the expressly defined digital interfaces.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-12-01T00:00:00Z",
-    "deadline": "2026-12-18T16:00:00Z",
-    "value": 50000.0,
-    "currency": "GBP",
-    "cpv": [
-      "32424000"
-    ],
-    "status": "active",
-    "relevance": 82,
-    "matched": [
-      "CPV 32424000",
-      "cybersecurity",
-      "digital platform",
-      "infrastructure",
-      "integration",
-      "network",
-      "software"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC569850",
-    "fetched_at": "2026-12-16T02:08:28.736606Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-83-DEC569850",
-    "id": "rls-83-DEC569850",
-    "ocid": "ocds-r6ebe6-0000849812",
-    "title": "Procurement, Installation and Integration of Digital Infrastructure for an Asset Integrity Test & Demonstration Facility",
-    "buyer": "Net Zero Technology Centre Limited",
-    "description": "The Net Zero Technology Centre (NZTC) invites tenders for the procurement, supply, installation, configuration, integration, testing, commissioning and handover of the Zone 3 digital infrastructure for the Asset Integrity Test & Demonstration Centre (AITC) at the Technology Testing Hub, Bridge of Don, Aberdeen. The successful Supplier will deliver a complete operational digital platform supporting industrial connectivity, data acquisition, edge processing, secure data storage, visualisation, data export and remote collaboration. The scope includes implementation engineering, supply of hardware, software, licences, cabling and associated equipment, installation and configuration, networking, cybersecurity, integration with defined Zone 1 and Zone 2 interfaces, testing, commissioning, documentation, familiarisation and handover. Zone 1 and Zone 2 process equipment, local controls and protective functions are excluded except for the expressly defined digital interfaces.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-12-01T00:00:00Z",
-    "deadline": "2026-12-18T16:00:00Z",
-    "value": 50000.0,
-    "currency": "GBP",
-    "cpv": [
-      "32424000"
-    ],
-    "status": "active",
-    "relevance": 82,
-    "matched": [
-      "CPV 32424000",
-      "cybersecurity",
-      "digital platform",
-      "infrastructure",
-      "integration",
-      "network",
-      "software"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC569850",
-    "fetched_at": "2026-12-17T00:50:37.270120Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-86-DEC569850",
-    "id": "rls-86-DEC569850",
-    "ocid": "ocds-r6ebe6-0000849812",
-    "title": "Procurement, Installation and Integration of Digital Infrastructure for an Asset Integrity Test & Demonstration Facility",
-    "buyer": "Net Zero Technology Centre Limited",
-    "description": "The Net Zero Technology Centre (NZTC) invites tenders for the procurement, supply, installation, configuration, integration, testing, commissioning and handover of the Zone 3 digital infrastructure for the Asset Integrity Test & Demonstration Centre (AITC) at the Technology Testing Hub, Bridge of Don, Aberdeen. The successful Supplier will deliver a complete operational digital platform supporting industrial connectivity, data acquisition, edge processing, secure data storage, visualisation, data export and remote collaboration. The scope includes implementation engineering, supply of hardware, software, licences, cabling and associated equipment, installation and configuration, networking, cybersecurity, integration with defined Zone 1 and Zone 2 interfaces, testing, commissioning, documentation, familiarisation and handover. Zone 1 and Zone 2 process equipment, local controls and protective functions are excluded except for the expressly defined digital interfaces.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-12-01T00:00:00Z",
-    "deadline": "2026-12-18T16:00:00Z",
-    "value": 50000.0,
-    "currency": "GBP",
-    "cpv": [
-      "32424000"
-    ],
-    "status": "active",
-    "relevance": 82,
-    "matched": [
-      "CPV 32424000",
-      "cybersecurity",
-      "digital platform",
-      "infrastructure",
-      "integration",
-      "network",
-      "software"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC569850",
-    "fetched_at": "2026-12-17T12:45:01.571738Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-95-DEC569850",
-    "id": "rls-95-DEC569850",
-    "ocid": "ocds-r6ebe6-0000849812",
-    "title": "Procurement, Installation and Integration of Digital Infrastructure for an Asset Integrity Test & Demonstration Facility",
-    "buyer": "Net Zero Technology Centre Limited",
-    "description": "The Net Zero Technology Centre (NZTC) invites tenders for the procurement, supply, installation, configuration, integration, testing, commissioning and handover of the Zone 3 digital infrastructure for the Asset Integrity Test & Demonstration Centre (AITC) at the Technology Testing Hub, Bridge of Don, Aberdeen. The successful Supplier will deliver a complete operational digital platform supporting industrial connectivity, data acquisition, edge processing, secure data storage, visualisation, data export and remote collaboration. The scope includes implementation engineering, supply of hardware, software, licences, cabling and associated equipment, installation and configuration, networking, cybersecurity, integration with defined Zone 1 and Zone 2 interfaces, testing, commissioning, documentation, familiarisation and handover. Zone 1 and Zone 2 process equipment, local controls and protective functions are excluded except for the expressly defined digital interfaces.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-12-01T00:00:00Z",
-    "deadline": "2026-12-18T16:00:00Z",
-    "value": 50000.0,
-    "currency": "GBP",
-    "cpv": [
-      "32424000"
-    ],
-    "status": "active",
-    "relevance": 82,
-    "matched": [
-      "CPV 32424000",
-      "cybersecurity",
-      "digital platform",
-      "infrastructure",
-      "integration",
-      "network",
-      "software"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC569850",
-    "fetched_at": "2026-12-17T22:43:20.224100Z"
-  },
-  {
-    "key": "Public Contracts Scotland:rls-102-DEC569850",
-    "id": "rls-102-DEC569850",
-    "ocid": "ocds-r6ebe6-0000849812",
-    "title": "Procurement, Installation and Integration of Digital Infrastructure for an Asset Integrity Test & Demonstration Facility",
-    "buyer": "Net Zero Technology Centre Limited",
-    "description": "The Net Zero Technology Centre (NZTC) invites tenders for the procurement, supply, installation, configuration, integration, testing, commissioning and handover of the Zone 3 digital infrastructure for the Asset Integrity Test & Demonstration Centre (AITC) at the Technology Testing Hub, Bridge of Don, Aberdeen. The successful Supplier will deliver a complete operational digital platform supporting industrial connectivity, data acquisition, edge processing, secure data storage, visualisation, data export and remote collaboration. The scope includes implementation engineering, supply of hardware, software, licences, cabling and associated equipment, installation and configuration, networking, cybersecurity, integration with defined Zone 1 and Zone 2 interfaces, testing, commissioning, documentation, familiarisation and handover. Zone 1 and Zone 2 process equipment, local controls and protective functions are excluded except for the expressly defined digital interfaces.",
-    "source": "Public Contracts Scotland",
-    "country": "Scotland",
-    "published_at": "2026-12-01T00:00:00Z",
-    "deadline": "2026-12-18T16:00:00Z",
-    "value": 50000.0,
-    "currency": "GBP",
-    "cpv": [
-      "32424000"
-    ],
-    "status": "active",
-    "relevance": 82,
-    "matched": [
-      "CPV 32424000",
-      "cybersecurity",
-      "digital platform",
-      "infrastructure",
-      "integration",
-      "network",
-      "software"
-    ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC569850",
-    "fetched_at": "2026-12-18T12:23:25.774745Z"
-  },
-  {
     "key": "eTenders Ireland / TED:864541-2026",
     "id": "864541-2026",
     "ocid": null,
@@ -496,7 +46,7 @@
       "website"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/864541-2026",
-    "fetched_at": "2026-12-18T12:23:27.526697Z"
+    "fetched_at": "2026-12-18T22:41:14.110748Z"
   },
   {
     "key": "eTenders Ireland / TED:864981-2026",
@@ -529,7 +79,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/864981-2026",
-    "fetched_at": "2026-12-18T12:23:27.526783Z"
+    "fetched_at": "2026-12-18T22:41:14.109862Z"
   },
   {
     "key": "eTenders Ireland / TED:834692-2026",
@@ -609,7 +159,75 @@
       "infrastructure"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/870070-2026",
-    "fetched_at": "2026-12-18T12:23:27.525120Z"
+    "fetched_at": "2026-12-18T22:41:14.108901Z"
+  },
+  {
+    "key": "Find a Tender:120420-2026",
+    "id": "120420-2026",
+    "ocid": "ocds-h6vhtk-07d6d4",
+    "title": "Microsoft Fabric Implementation and Data Platform Transition Support",
+    "buyer": "CalMac Ferries Limited",
+    "description": "Calmac has invested in the creation and implementation of a Data Strategy that sets out a planned and co-ordinated response that will enable CFL to transform its approach to data in a sustainable manner, delivering operational benefits, improving performance and creating strategic opportunities, thereby helping the organisation meet its business goals. As part of the Data strategy Technology workstream, CalMac is seeking to appoint a Microsoft Fabric Partner to support the design, implementation and ongoing development of Microsoft Fabric as a replacement for the existing Azure Data Factory (ADF) and Azure SQL Data Warehouse data platform. The implementation of Microsoft Fabric will be delivered as part of the CalMac Data Strategy & Implementation project, running in parallel with the ongoing operational support of the existing data platform. The Microsoft Fabric Partner will require to work collaboratively with CalMac’s internal teams to ensure that Microsoft Fabric is implemented in a way that is sustainable, well understood, and not primarily dependent on ongoing supplier support. Services in scope: ​​​Discovery and assessment ​Microsoft Fabric architecture design ​Fabric implementation ​ADF migration and redevelopment ​eBooking Data Warehouse redevelopment ​Enterprise data modelling ​Semantic model architecture ​Enterprise data governance and metadata architecture ​Master Data Management implementation ​Data quality management ​CI/CD implementation ​Testing and validation ​Knowledge transfer ​Hypercare and transition support​ PCS-T Project code: 33394 PQQ code: 7026",
+    "source": "Find a Tender",
+    "country": "United Kingdom",
+    "published_at": "2026-12-18T14:39:25Z",
+    "deadline": "2027-01-29T12:00:00Z",
+    "value": 1798000.0,
+    "currency": "GBP",
+    "cpv": [
+      "72212482",
+      "72222300",
+      "72224100",
+      "72227000",
+      "72263000",
+      "72322000"
+    ],
+    "status": "active",
+    "relevance": 57,
+    "matched": [
+      "CPV 72212482",
+      "CPV 72222300",
+      "CPV 72224100",
+      "CPV 72227000",
+      "azure",
+      "data platform"
+    ],
+    "url": "https://www.find-tender.service.gov.uk/Notice/120420-2026",
+    "fetched_at": "2026-12-18T22:40:32.191331Z"
+  },
+  {
+    "key": "Public Contracts Scotland:rls-5-DEC571257",
+    "id": "rls-5-DEC571257",
+    "ocid": "ocds-r6ebe6-0000851197",
+    "title": "Microsoft Fabric Implementation and Data Platform Transition Support",
+    "buyer": "CalMac Ferries Limited",
+    "description": "Calmac has invested in the creation and implementation of a Data Strategy that sets out a planned and co-ordinated response that will enable CFL to transform its approach to data in a sustainable manner, delivering operational benefits, improving performance and creating strategic opportunities, thereby helping the organisation meet its business goals. As part of the Data strategy Technology workstream, CalMac is seeking to appoint a Microsoft Fabric Partner to support the design, implementation and ongoing development of Microsoft Fabric as a replacement for the existing Azure Data Factory (ADF) and Azure SQL Data Warehouse data platform. The implementation of Microsoft Fabric will be delivered as part of the CalMac Data Strategy & Implementation project, running in parallel with the ongoing operational support of the existing data platform. The Microsoft Fabric Partner will require to work collaboratively with CalMacâs internal teams to ensure that Microsoft Fabric is implemented in a way that is sustainable, well understood, and not primarily dependent on ongoing supplier support. Services in scope: âââDiscovery and assessment âMicrosoft Fabric architecture design âFabric implementation âADF migration and redevelopment âeBooking Data Warehouse redevelopment âEnterprise data modelling âSemantic model architecture âEnterprise data governance and metadata architecture âMaster Data Management implementation âData quality management âCI/CD implementation âTesting and validation âKnowledge transfer âHypercare and transition supportâ PCS-T Project code: 33394 PQQ code: 7026",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-18T00:00:00Z",
+    "deadline": "2027-01-29T12:00:00Z",
+    "value": 1798000.0,
+    "currency": "GBP",
+    "cpv": [
+      "72212482",
+      "72222300",
+      "72224100",
+      "72227000",
+      "72263000",
+      "72322000"
+    ],
+    "status": "active",
+    "relevance": 57,
+    "matched": [
+      "CPV 72212482",
+      "CPV 72222300",
+      "CPV 72224100",
+      "CPV 72227000",
+      "azure",
+      "data platform"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC571257",
+    "fetched_at": "2026-12-18T22:41:03.535795Z"
   },
   {
     "key": "Find a Tender:119870-2026",
@@ -641,7 +259,7 @@
       "software"
     ],
     "url": "https://www.find-tender.service.gov.uk/Notice/119870-2026",
-    "fetched_at": "2026-12-18T12:22:29.546090Z"
+    "fetched_at": "2026-12-18T22:40:32.192772Z"
   },
   {
     "key": "Public Contracts Scotland:rls-5-DEC571155",
@@ -708,6 +326,38 @@
     "fetched_at": "2026-12-18T12:23:13.994789Z"
   },
   {
+    "key": "Public Contracts Scotland:rls-12-DEC571155",
+    "id": "rls-12-DEC571155",
+    "ocid": "ocds-r6ebe6-0000851341",
+    "title": "2135 - RTPI Cloud Hosted System (Multi-lot)",
+    "buyer": "Aberdeenshire Council",
+    "description": "Aberdeenshire Council currently operates a Real-Time Passenger Information (RTPI) service comprising digital display hardware, timetable management software, and real-time data services delivered through a combination of suppliers. To support improved flexibility, accountability and value for money, the Council intends to procure replacement services through a multi-lot procurement structure.",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-17T00:00:00Z",
+    "deadline": "2027-01-29T14:00:00Z",
+    "value": null,
+    "currency": null,
+    "cpv": [
+      "30199790",
+      "48000000",
+      "48813200",
+      "72000000"
+    ],
+    "status": "active",
+    "relevance": 66,
+    "matched": [
+      "CPV 30199790",
+      "CPV 48000000",
+      "CPV 48813200",
+      "CPV 72000000",
+      "cloud",
+      "software"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC571155",
+    "fetched_at": "2026-12-18T22:41:03.536518Z"
+  },
+  {
     "key": "eTenders Ireland / TED:865116-2026",
     "id": "865116-2026",
     "ocid": null,
@@ -755,7 +405,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/865116-2026",
-    "fetched_at": "2026-12-18T12:23:27.526926Z"
+    "fetched_at": "2026-12-18T22:41:14.109983Z"
   },
   {
     "key": "eTenders Ireland / TED:881414-2026",
@@ -795,7 +445,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/881414-2026",
-    "fetched_at": "2026-12-18T12:23:27.513719Z"
+    "fetched_at": "2026-12-18T22:41:14.098168Z"
   },
   {
     "key": "eTenders Ireland / TED:824857-2026",
@@ -1003,7 +653,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/872807-2026",
-    "fetched_at": "2026-12-18T12:23:27.521305Z"
+    "fetched_at": "2026-12-18T22:41:14.106036Z"
   },
   {
     "key": "eTenders Ireland / TED:851583-2026",
@@ -1217,7 +867,7 @@
       "ict"
     ],
     "url": "https://www.find-tender.service.gov.uk/Notice/120224-2026",
-    "fetched_at": "2026-12-18T12:22:29.545343Z"
+    "fetched_at": "2026-12-18T22:40:32.192108Z"
   },
   {
     "key": "Public Contracts Scotland:rls-2-DEC571222",
@@ -1256,6 +906,120 @@
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC571222",
     "fetched_at": "2026-12-18T12:23:13.994195Z"
+  },
+  {
+    "key": "Find a Tender:120483-2026",
+    "id": "120483-2026",
+    "ocid": "ocds-h6vhtk-077d06",
+    "title": "Managed ICT Service Partner",
+    "buyer": "The City of Edinburgh Council",
+    "description": "A Managed ICT Service Partner for approximately 120 users within Lothian Pension Fund",
+    "source": "Find a Tender",
+    "country": "United Kingdom",
+    "published_at": "2026-12-18T15:16:28Z",
+    "deadline": "2027-01-27T15:00:00Z",
+    "value": null,
+    "currency": null,
+    "cpv": [
+      "48000000",
+      "64200000",
+      "72267000",
+      "72300000",
+      "72500000",
+      "72510000",
+      "72514000",
+      "72591000",
+      "72611000",
+      "72700000",
+      "72710000"
+    ],
+    "status": "active",
+    "relevance": 58,
+    "matched": [
+      "CPV 48000000",
+      "CPV 72267000",
+      "CPV 72300000",
+      "CPV 72500000",
+      "ict"
+    ],
+    "url": "https://www.find-tender.service.gov.uk/Notice/120483-2026",
+    "fetched_at": "2026-12-18T22:40:32.190785Z"
+  },
+  {
+    "key": "Public Contracts Scotland:rls-1-DEC571273",
+    "id": "rls-1-DEC571273",
+    "ocid": "ocds-r6ebe6-0000851648",
+    "title": "Managed ICT Service Partner",
+    "buyer": "The City of Edinburgh Council",
+    "description": "A Managed ICT Service Partner for approximately 120 users within Lothian Pension Fund",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-18T00:00:00Z",
+    "deadline": "2027-01-27T15:00:00Z",
+    "value": null,
+    "currency": null,
+    "cpv": [
+      "48000000",
+      "64200000",
+      "72267000",
+      "72300000",
+      "72500000",
+      "72510000",
+      "72514000",
+      "72591000",
+      "72611000",
+      "72700000",
+      "72710000"
+    ],
+    "status": "active",
+    "relevance": 58,
+    "matched": [
+      "CPV 48000000",
+      "CPV 72267000",
+      "CPV 72300000",
+      "CPV 72500000",
+      "ict"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC571273",
+    "fetched_at": "2026-12-18T22:41:03.535121Z"
+  },
+  {
+    "key": "Public Contracts Scotland:rls-7-DEC571222",
+    "id": "rls-7-DEC571222",
+    "ocid": "ocds-r6ebe6-0000843321",
+    "title": "Managed ICT Service Partner",
+    "buyer": "The City of Edinburgh Council",
+    "description": "A Managed ICT Service Partner for approximately 120 users within Lothian Pension Fund",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-18T00:00:00Z",
+    "deadline": "2027-01-27T15:00:00Z",
+    "value": null,
+    "currency": null,
+    "cpv": [
+      "48000000",
+      "64200000",
+      "72267000",
+      "72300000",
+      "72500000",
+      "72510000",
+      "72514000",
+      "72591000",
+      "72611000",
+      "72700000",
+      "72710000"
+    ],
+    "status": "active",
+    "relevance": 58,
+    "matched": [
+      "CPV 48000000",
+      "CPV 72267000",
+      "CPV 72300000",
+      "CPV 72500000",
+      "ict"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC571222",
+    "fetched_at": "2026-12-18T22:41:03.535937Z"
   },
   {
     "key": "eTenders Ireland / TED:847873-2026",
@@ -1422,7 +1186,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/869301-2026",
-    "fetched_at": "2026-12-18T12:23:27.523244Z"
+    "fetched_at": "2026-12-18T22:41:14.108151Z"
   },
   {
     "key": "eTenders Ireland / TED:870341-2026",
@@ -1581,7 +1345,7 @@
       "network"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/870341-2026",
-    "fetched_at": "2026-12-18T12:23:27.524009Z"
+    "fetched_at": "2026-12-18T22:41:14.107886Z"
   },
   {
     "key": "Poland / TED:865913-2026",
@@ -1730,7 +1494,7 @@
       "database"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/865913-2026",
-    "fetched_at": "2026-12-18T12:23:45.673072Z"
+    "fetched_at": "2026-12-18T22:41:30.367144Z"
   },
   {
     "key": "eTenders Ireland / TED:844489-2026",
@@ -2058,6 +1822,34 @@
     "fetched_at": "2026-12-18T12:23:13.997407Z"
   },
   {
+    "key": "Public Contracts Scotland:rls-37-DEC570593",
+    "id": "rls-37-DEC570593",
+    "ocid": "ocds-r6ebe6-0000850590",
+    "title": "Provision of Hosted Human Resources (HR) Management Software",
+    "buyer": "ng homes",
+    "description": "ng homes invites suitably qualified and experienced suppliers to tender for the provision of a fully hosted Human Resources (HR) Management Software System, including implementation, data migration, integration, training, maintenance and ongoing support. The system must provide comprehensive HR management functionality, with the flexibility to accommodate additional modules and evolving operational requirements. The contract will be for an initial three-year period, with options for up to seven additional annual extensions, providing a maximum duration of ten years. The anticipated go-live date is August 2027.",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-10T00:00:00Z",
+    "deadline": "2027-01-15T12:00:00Z",
+    "value": null,
+    "currency": null,
+    "cpv": [
+      "48450000",
+      "72268000"
+    ],
+    "status": "active",
+    "relevance": 49,
+    "matched": [
+      "CPV 48450000",
+      "CPV 72268000",
+      "integration",
+      "software"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570593",
+    "fetched_at": "2026-12-18T22:41:03.539011Z"
+  },
+  {
     "key": "Poland / TED:860709-2026",
     "id": "860709-2026",
     "ocid": null,
@@ -2275,7 +2067,7 @@
       "CPV 30231320"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/867506-2026",
-    "fetched_at": "2026-12-18T12:23:27.526243Z"
+    "fetched_at": "2026-12-18T22:41:14.110314Z"
   },
   {
     "key": "eTenders Ireland / TED:849683-2026",
@@ -2355,7 +2147,7 @@
       "CPV 72268000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/870584-2026",
-    "fetched_at": "2026-12-18T12:23:27.524391Z"
+    "fetched_at": "2026-12-18T22:41:14.108837Z"
   },
   {
     "key": "eTenders Ireland / TED:870530-2026",
@@ -2395,7 +2187,7 @@
       "CPV 72415000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/870530-2026",
-    "fetched_at": "2026-12-18T12:23:27.524655Z"
+    "fetched_at": "2026-12-18T22:41:14.108730Z"
   },
   {
     "key": "eTenders Ireland / TED:871190-2026",
@@ -2445,7 +2237,7 @@
       "CPV 72314000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/871190-2026",
-    "fetched_at": "2026-12-18T12:23:27.522529Z"
+    "fetched_at": "2026-12-18T22:41:14.106543Z"
   },
   {
     "key": "Public Contracts Scotland:rls-3-DEC570338",
@@ -2708,6 +2500,32 @@
     "fetched_at": "2026-12-18T12:23:25.771807Z"
   },
   {
+    "key": "Public Contracts Scotland:rls-71-DEC570338",
+    "id": "rls-71-DEC570338",
+    "ocid": "ocds-r6ebe6-0000850196",
+    "title": "Penetration Testing Cornerstone",
+    "buyer": "Cornerstone",
+    "description": "This invitation to tender seeks an independent provider to assess whether Cornerstone can prevent, contain and respond to realistic cyber compromise across its hybrid Microsoft, Azure, endpoint and software-as-a-service environment. Cornerstone invites suitably qualified independent providers to submit a fixed-price proposal for the scope set out in this Invitation to Tender. The commission includes assurance against the Cyber Essentials and Cyber Essentials Plus baseline, independent testing of priority attack paths, targeted retesting of Critical and High findings, and separate Board-level and technical reporting.",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-08T00:00:00Z",
+    "deadline": "2027-01-08T12:00:00Z",
+    "value": null,
+    "currency": null,
+    "cpv": [
+      "72500000"
+    ],
+    "status": "active",
+    "relevance": 44,
+    "matched": [
+      "CPV 72500000",
+      "azure",
+      "software"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570338",
+    "fetched_at": "2026-12-18T22:41:13.440143Z"
+  },
+  {
     "key": "eTenders Ireland / TED:850281-2026",
     "id": "850281-2026",
     "ocid": null,
@@ -2793,7 +2611,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/879105-2026",
-    "fetched_at": "2026-12-18T12:23:27.516913Z"
+    "fetched_at": "2026-12-18T22:41:14.100803Z"
   },
   {
     "key": "Find a Tender:118573-2026",
@@ -2970,6 +2788,35 @@
     "fetched_at": "2026-12-18T12:23:13.995974Z"
   },
   {
+    "key": "Public Contracts Scotland:rls-24-DEC570890",
+    "id": "rls-24-DEC570890",
+    "ocid": "ocds-r6ebe6-0000851148",
+    "title": "Leisure Management & Booking System",
+    "buyer": "Clackmannanshire Council",
+    "description": "Design, configuration, training, implementation and ongoing provision/support of a leisure management and booking system for Sport, Leisure & Wellbeing Services and the Wellbeing Village.",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-15T00:00:00Z",
+    "deadline": "2027-01-14T12:00:00Z",
+    "value": null,
+    "currency": null,
+    "cpv": [
+      "48000000",
+      "72263000",
+      "72268000"
+    ],
+    "status": "active",
+    "relevance": 41,
+    "matched": [
+      "CPV 48000000",
+      "CPV 72263000",
+      "CPV 72268000",
+      "booking system"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570890",
+    "fetched_at": "2026-12-18T22:41:03.537623Z"
+  },
+  {
     "key": "eTenders Ireland / TED:854035-2026",
     "id": "854035-2026",
     "ocid": null,
@@ -3082,7 +2929,7 @@
       "CPV 72310000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/874711-2026",
-    "fetched_at": "2026-12-18T12:23:27.520579Z"
+    "fetched_at": "2026-12-18T22:41:14.105246Z"
   },
   {
     "key": "eTenders Ireland / TED:821497-2026",
@@ -3146,7 +2993,7 @@
       "CPV 72322000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/869239-2026",
-    "fetched_at": "2026-12-18T12:23:27.525653Z"
+    "fetched_at": "2026-12-18T22:41:14.109223Z"
   },
   {
     "key": "eTenders Ireland / TED:876441-2026",
@@ -3180,7 +3027,7 @@
       "CPV 72300000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/876441-2026",
-    "fetched_at": "2026-12-18T12:23:27.518597Z"
+    "fetched_at": "2026-12-18T22:41:14.103312Z"
   },
   {
     "key": "Poland / TED:847096-2026",
@@ -3452,6 +3299,31 @@
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570546",
     "fetched_at": "2026-12-18T12:23:25.770817Z"
+  },
+  {
+    "key": "Public Contracts Scotland:rls-62-DEC570546",
+    "id": "rls-62-DEC570546",
+    "ocid": "ocds-r6ebe6-0000850724",
+    "title": "IT Support Resilience and Contingency Support Service",
+    "buyer": "Cairngorms National Park Authority",
+    "description": "The Cairngorms National Park Authority requires access to flexible ICT support services to provide resilience and contingency cover when internal ICT resources are unavailable or insufficient to meet operational requirements. The successful contractor will act as an extension of the Authority's ICT team, providing specialist expertise to help maintain continuity of ICT operations and minimise operational risk. The service is intended to supplement and support the Authority's internal ICT team and is not intended to replace core in-house ICT functions.",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-09T00:00:00Z",
+    "deadline": "2027-01-22T10:00:00Z",
+    "value": null,
+    "currency": null,
+    "cpv": [
+      "72000000"
+    ],
+    "status": "active",
+    "relevance": 38,
+    "matched": [
+      "CPV 72000000",
+      "ict"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570546",
+    "fetched_at": "2026-12-18T22:41:13.439299Z"
   },
   {
     "key": "eTenders Ireland / TED:852237-2026",
@@ -4875,6 +4747,58 @@
     "fetched_at": "2026-12-18T12:23:25.766307Z"
   },
   {
+    "key": "Public Contracts Scotland:rls-33-DEC570698",
+    "id": "rls-33-DEC570698",
+    "ocid": "ocds-r6ebe6-0000850881",
+    "title": "PURCH2964 Provision of Payment Solution Provider",
+    "buyer": "University of Glasgow",
+    "description": "PURCH2964 Provision of Payment Solution Provider Tender documents available from Public Contracts Scotland. Tender returns should be submitted via Public Contracts Scotland, no paper copies will be accepted. Should paper tenders be submitted, they will be rejected. Further to this any questions or communications regarding individual tender exercises must be sent via the Public Contracts Scotland Portal. Tender queries received through any other channel will not be answered. Should users of Public Contracts Scotland have any problems with the web site they should contact website Support Desk, contact details can be found by following the âContact Usâ option on the left hand menu at http://www.publiccontractsscotland.gov.uk/default.aspx",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-11T00:00:00Z",
+    "deadline": "2027-01-22T12:00:00Z",
+    "value": null,
+    "currency": null,
+    "cpv": [
+      "66110000"
+    ],
+    "status": "active",
+    "relevance": 32,
+    "matched": [
+      "portal",
+      "website",
+      "website support"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570698",
+    "fetched_at": "2026-12-18T22:41:03.538547Z"
+  },
+  {
+    "key": "Public Contracts Scotland:rls-12-DEC571173",
+    "id": "rls-12-DEC571173",
+    "ocid": "ocds-r6ebe6-0000851483",
+    "title": "PURCH3084 Contract Agreement for the Purchase of Diaphragm Vacuum Pumps with Integrated Controller",
+    "buyer": "University of Glasgow",
+    "description": "PURCH3084 Contract Agreement for the Purchase of Diaphragm Vacuum Pumps with Integrated Controller. Tender documents available from Public Contracts Scotland. Tender returns should be submitted via Public Contracts Scotland, no paper copies will be accepted. Should paper tenders be submitted, they will be rejected. Further to this any questions or communications regarding individual tender exercises must be sent via the Public Contracts Scotland Portal. Tender queries received through any other channel will not be answered. Should users of Public Contracts Scotland have any problems with the web site they should contact website Support Desk, contact details can be found by following the âContact Usâ option on the left hand menu at http://www.publiccontractsscotland.gov.uk/default.aspx",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-17T00:00:00Z",
+    "deadline": "2027-01-22T12:00:00Z",
+    "value": null,
+    "currency": null,
+    "cpv": [
+      "42122450"
+    ],
+    "status": "active",
+    "relevance": 32,
+    "matched": [
+      "portal",
+      "website",
+      "website support"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC571173",
+    "fetched_at": "2026-12-18T22:41:13.434845Z"
+  },
+  {
     "key": "Find a Tender:119954-2026",
     "id": "119954-2026",
     "ocid": "ocds-h6vhtk-07d5d1",
@@ -4898,7 +4822,7 @@
       "website support"
     ],
     "url": "https://www.find-tender.service.gov.uk/Notice/119954-2026",
-    "fetched_at": "2026-12-18T12:22:29.545670Z"
+    "fetched_at": "2026-12-18T22:40:32.192402Z"
   },
   {
     "key": "Public Contracts Scotland:rls-2-DEC571189",
@@ -4951,6 +4875,84 @@
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC571189",
     "fetched_at": "2026-12-18T12:23:13.994490Z"
+  },
+  {
+    "key": "Find a Tender:120484-2026",
+    "id": "120484-2026",
+    "ocid": "ocds-h6vhtk-07d6fb",
+    "title": "PURCH3117 Provision of Photoresist Plasma Ashing Tool",
+    "buyer": "University of Glasgow",
+    "description": "PURCH3117 Provision of Photoresist Plasma Ashing Tool Tender documents available from Public Contracts Scotland. Tender returns should be submitted via Public Contracts Scotland, no paper copies will be accepted. Should paper tenders be submitted, they will be rejected. Further to this any questions or communications regarding individual tender exercises must be sent via the Public Contracts Scotland Portal. Tender queries received through any other channel will not be answered. Should users of Public Contracts Scotland have any problems with the web site they should contact website Support Desk, contact details can be found by following the ‘Contact Us’ option on the left hand menu at http://www.publiccontractsscotland.gov.uk/default.aspx",
+    "source": "Find a Tender",
+    "country": "United Kingdom",
+    "published_at": "2026-12-18T15:16:51Z",
+    "deadline": "2027-01-28T12:00:00Z",
+    "value": null,
+    "currency": null,
+    "cpv": [
+      "38000000"
+    ],
+    "status": "active",
+    "relevance": 32,
+    "matched": [
+      "portal",
+      "website",
+      "website support"
+    ],
+    "url": "https://www.find-tender.service.gov.uk/Notice/120484-2026",
+    "fetched_at": "2026-12-18T22:40:32.190679Z"
+  },
+  {
+    "key": "Public Contracts Scotland:rls-2-DEC571272",
+    "id": "rls-2-DEC571272",
+    "ocid": "ocds-r6ebe6-0000851644",
+    "title": "PURCH3117 Provision of Photoresist Plasma Ashing Tool",
+    "buyer": "University of Glasgow",
+    "description": "PURCH3117 Provision of Photoresist Plasma Ashing Tool Tender documents available from Public Contracts Scotland. Tender returns should be submitted via Public Contracts Scotland, no paper copies will be accepted. Should paper tenders be submitted, they will be rejected. Further to this any questions or communications regarding individual tender exercises must be sent via the Public Contracts Scotland Portal. Tender queries received through any other channel will not be answered. Should users of Public Contracts Scotland have any problems with the web site they should contact website Support Desk, contact details can be found by following the âContact Usâ option on the left hand menu at http://www.publiccontractsscotland.gov.uk/default.aspx",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-18T00:00:00Z",
+    "deadline": "2027-01-28T12:00:00Z",
+    "value": null,
+    "currency": null,
+    "cpv": [
+      "38000000"
+    ],
+    "status": "active",
+    "relevance": 32,
+    "matched": [
+      "portal",
+      "website",
+      "website support"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC571272",
+    "fetched_at": "2026-12-18T22:41:03.535297Z"
+  },
+  {
+    "key": "Public Contracts Scotland:rls-9-DEC571189",
+    "id": "rls-9-DEC571189",
+    "ocid": "ocds-r6ebe6-0000851526",
+    "title": "PURCH3075 Provision of Contract Agreement for the purchase of a High-Precision Triple Water Stable Isotope Analyser",
+    "buyer": "University of Glasgow",
+    "description": "PURCH3075 Provision of Contract Agreement for the purchase of a High-Precision Triple Water Stable Isotope Analyser Tender documents available from Public Contracts Scotland. Tender returns should be submitted via Public Contracts Scotland, no paper copies will be accepted. Should paper tenders be submitted, they will be rejected. Further to this any questions or communications regarding individual tender exercises must be sent via the Public Contracts Scotland Portal. Tender queries received through any other channel will not be answered. Should users of Public Contracts Scotland have any problems with the web site they should contact website Support Desk, contact details can be found by following the âContact Usâ option on the left hand menu at http://www.publiccontractsscotland.gov.uk/default.aspx",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-17T00:00:00Z",
+    "deadline": "2027-01-28T12:00:00Z",
+    "value": null,
+    "currency": null,
+    "cpv": [
+      "38000000"
+    ],
+    "status": "active",
+    "relevance": 32,
+    "matched": [
+      "portal",
+      "website",
+      "website support"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC571189",
+    "fetched_at": "2026-12-18T22:41:03.536219Z"
   },
   {
     "key": "eTenders Ireland / TED:814200-2026",
@@ -5302,6 +5304,32 @@
     "fetched_at": "2026-12-18T12:23:13.999476Z"
   },
   {
+    "key": "Public Contracts Scotland:rls-55-DEC570140",
+    "id": "rls-55-DEC570140",
+    "ocid": "ocds-r6ebe6-0000849413",
+    "title": "National Screening Services",
+    "buyer": "The Common Services Agency (more commonly known as Public Services Delivery Scotland) (PSD Scotland)",
+    "description": "PSD Scotland intends to procure a National Screening Services contract for the provision of the digital capabilities required to support the continued delivery and transformation of NHS Scotlandâs national screening services. The service provider will maintain continuity of nationally critical screening services and establish a future-ready platform capable of supporting evolving screening policy, service and technology requirements.",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-03T00:00:00Z",
+    "deadline": "2027-01-05T17:00:00Z",
+    "value": 88300000.0,
+    "currency": "GBP",
+    "cpv": [
+      "48000000",
+      "72000000"
+    ],
+    "status": "active",
+    "relevance": 30,
+    "matched": [
+      "CPV 48000000",
+      "CPV 72000000"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570140",
+    "fetched_at": "2026-12-18T22:41:03.541063Z"
+  },
+  {
     "key": "eTenders Ireland / TED:878262-2026",
     "id": "878262-2026",
     "ocid": null,
@@ -5326,7 +5354,7 @@
       "CPV 72322000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/878262-2026",
-    "fetched_at": "2026-12-18T12:23:27.519179Z"
+    "fetched_at": "2026-12-18T22:41:14.103976Z"
   },
   {
     "key": "Public Contracts Scotland:rls-3-DEC571233",
@@ -5353,6 +5381,32 @@
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC571233",
     "fetched_at": "2026-12-18T12:23:25.765817Z"
+  },
+  {
+    "key": "Public Contracts Scotland:rls-6-DEC571233",
+    "id": "rls-6-DEC571233",
+    "ocid": "ocds-r6ebe6-0000851599",
+    "title": "A9 Pitlochry to Killiecrankie - Timelapese / Webcam",
+    "buyer": "Wills Bros Civil Engineering Ltd",
+    "description": "Timelapse and Webcam Package for A9 Pitlochry to Killiecrankie.",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-18T00:00:00Z",
+    "deadline": "2027-01-04T12:00:00Z",
+    "value": null,
+    "currency": null,
+    "cpv": [
+      "30237240",
+      "45221111",
+      "45233224"
+    ],
+    "status": "active",
+    "relevance": 25,
+    "matched": [
+      "CPV 30237240"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC571233",
+    "fetched_at": "2026-12-18T22:41:13.434402Z"
   },
   {
     "key": "Find a Tender:116251-2026",
@@ -5595,6 +5649,30 @@
     "fetched_at": "2026-12-18T12:23:13.998610Z"
   },
   {
+    "key": "Public Contracts Scotland:rls-46-DEC570505",
+    "id": "rls-46-DEC570505",
+    "ocid": "ocds-r6ebe6-0000849919",
+    "title": "Hospitality and Events Management System",
+    "buyer": "Historic Environment Scotland",
+    "description": "Hospitality and Events Management System",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-08T00:00:00Z",
+    "deadline": "2027-01-19T12:00:00Z",
+    "value": 100000.0,
+    "currency": "GBP",
+    "cpv": [
+      "72000000"
+    ],
+    "status": "active",
+    "relevance": 25,
+    "matched": [
+      "CPV 72000000"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570505",
+    "fetched_at": "2026-12-18T22:41:03.540210Z"
+  },
+  {
     "key": "Find a Tender:119412-2026",
     "id": "119412-2026",
     "ocid": "ocds-h6vhtk-07d495",
@@ -5616,7 +5694,7 @@
       "CPV 48218000"
     ],
     "url": "https://www.find-tender.service.gov.uk/Notice/119412-2026",
-    "fetched_at": "2026-12-18T12:22:29.546387Z"
+    "fetched_at": "2026-12-18T22:40:32.193059Z"
   },
   {
     "key": "Public Contracts Scotland:rls-1-DEC571067",
@@ -5715,28 +5793,28 @@
     "fetched_at": "2026-12-18T12:23:13.994912Z"
   },
   {
-    "key": "Public Contracts Scotland:rls-2-NOV569822",
-    "id": "rls-2-NOV569822",
-    "ocid": "ocds-r6ebe6-0000849760",
-    "title": "Procurement & Fabrication Services for an Industrial Test & Demonstration Facility",
-    "buyer": "Net Zero Technology Centre Limited",
-    "description": "The Net Zero Technology Centre (NZTC) invites tenders for the procurement, fabrication and installation of the Zone 1 recirculating flow-loop and associated pipework systems for the Asset Integrity Test & Demonstration Centre (AITC) at the Technology Testing Hub, Bridge of Don, Aberdeen. The procurement comprises Package 1 â Procurement and Fabrication and Package 2 â Installation. Tenderers may bid for either package individually or both packages. NZTC reserves the right to award the packages separately. The scope includes, as applicable to the package awarded, engineering verification, procurement of equipment and materials, fabrication and workshop assembly, factory testing, certification, delivery and unloading, site installation, mechanical, electrical and instrumentation connections, installation-completion testing, documentation and handover. Zone 2, the wider Zone 3 digital platform and operational commissioning are excluded except for expressly allocated Zone 1 interfaces.",
+    "key": "Public Contracts Scotland:rls-14-DEC571067",
+    "id": "rls-14-DEC571067",
+    "ocid": "ocds-r6ebe6-0000851406",
+    "title": "IOSH and NEBOSH E-learning Licenses & Associated Services",
+    "buyer": "Fife College",
+    "description": "E-Learning Licenses.",
     "source": "Public Contracts Scotland",
     "country": "Scotland",
-    "published_at": "2026-11-30T00:00:00Z",
-    "deadline": "2026-12-18T16:00:00Z",
-    "value": 200000.0,
-    "currency": "GBP",
+    "published_at": "2026-12-16T00:00:00Z",
+    "deadline": "2027-02-08T12:00:00Z",
+    "value": null,
+    "currency": null,
     "cpv": [
-      "44163000"
+      "48218000"
     ],
     "status": "active",
-    "relevance": 13,
+    "relevance": 25,
     "matched": [
-      "digital platform"
+      "CPV 48218000"
     ],
-    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=NOV569822",
-    "fetched_at": "2026-11-30T18:53:37.706992Z"
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC571067",
+    "fetched_at": "2026-12-18T22:41:03.536623Z"
   },
   {
     "key": "Public Contracts Scotland:rls-1-DEC570297",
@@ -6014,6 +6092,31 @@
     "fetched_at": "2026-12-18T12:23:25.772186Z"
   },
   {
+    "key": "Public Contracts Scotland:rls-73-DEC570297",
+    "id": "rls-73-DEC570297",
+    "ocid": "ocds-r6ebe6-0000850379",
+    "title": "SNBTS Controlled Rate Freezers",
+    "buyer": "The Common Services Agency (more commonly known as Public Services Delivery Scotland) (PSD Scotland)",
+    "description": "SNBTS require replacement of three (3) Controlled Freezer to replace the existing Kryo 560-16 Freezers at SNBTS Jack Copland Centre. The Controlled Rate Freezers are for the cryopreservation of tissues, cells and advanced therapeutics in TCAT. This Tender covers the purchase and installation of three (3) freezers. This includes the software, training, and equipment and associated maintenance required for its operation. The controlled rate freezers must be capable of freezing multiple different types of clinical products, including, but not limited to heart valves, haematopoietic progenitor cells, reproductive tissue and cytotoxic T-lymphocytes. The controlled rate freezer is used at the completion of processing to allow material to be stored at cryogenic temperatures for later clinical use. This forms a critical part of the services offered by SNBTS and is integral to maintaining the clinical service. The bidders must confirm that their proposed equipment can meet or exceed the requirements detailed in this Tender, and any deviations or variances must be clearly highlighted. The initial one (1) Freezer is to be delivered by 31 March 2027 The second and third Freezers are to be delivered in September 2027 (one) and March 2028 (one) Installation and Qualification to be phased post delivery for the individual Freezers. The supplier shall act as the Principal Contractor and shall be responsible for the supply, installation and commissioning of the replacement freezer and associated equipment.",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-07T00:00:00Z",
+    "deadline": "2027-01-14T10:00:00Z",
+    "value": 50000.0,
+    "currency": "GBP",
+    "cpv": [
+      "39711100",
+      "39711120"
+    ],
+    "status": "active",
+    "relevance": 13,
+    "matched": [
+      "software"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570297",
+    "fetched_at": "2026-12-18T22:41:13.440477Z"
+  },
+  {
     "key": "Find a Tender:116721-2026",
     "id": "116721-2026",
     "ocid": "ocds-h6vhtk-07bb0f",
@@ -6264,6 +6367,31 @@
     "fetched_at": "2026-12-18T12:23:13.997566Z"
   },
   {
+    "key": "Public Contracts Scotland:rls-38-DEC570553",
+    "id": "rls-38-DEC570553",
+    "ocid": "ocds-r6ebe6-0000848366",
+    "title": "DFS - Emma Caldwell Public Inquiry - Support and Counselling Service",
+    "buyer": "Scottish Government",
+    "description": "The Scottish Ministers require a professional psychological first aid and counselling service on behalf of the Emma Caldwell Inquiry (âECIâ or the âInquiryâ). The Inquiry will take witness statements at an early stage and lead oral evidence at its hearings venue which will be broadcast via its website and YouTube channel. During the witness statement taking phase, at Public Hearings and at all other stages, the Inquiry requires psychological first aid and counselling services to be available in order to support those providing evidence. The appointed Service Provider must have the necessary experience, ability, capacity, and resilience to perform the services described in this specification.",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-09T00:00:00Z",
+    "deadline": "2027-01-18T14:00:00Z",
+    "value": 275000.0,
+    "currency": "GBP",
+    "cpv": [
+      "85312300",
+      "85312320"
+    ],
+    "status": "active",
+    "relevance": 13,
+    "matched": [
+      "website"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570553",
+    "fetched_at": "2026-12-18T22:41:03.539169Z"
+  },
+  {
     "key": "Find a Tender:119877-2026",
     "id": "119877-2026",
     "ocid": "ocds-h6vhtk-07d5a3",
@@ -6285,7 +6413,7 @@
       "software"
     ],
     "url": "https://www.find-tender.service.gov.uk/Notice/119877-2026",
-    "fetched_at": "2026-12-18T12:22:29.545858Z"
+    "fetched_at": "2026-12-18T22:40:32.192573Z"
   },
   {
     "key": "Public Contracts Scotland:rls-4-DEC571168",
@@ -6334,6 +6462,30 @@
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC571168",
     "fetched_at": "2026-12-18T12:23:13.994669Z"
+  },
+  {
+    "key": "Public Contracts Scotland:rls-11-DEC571168",
+    "id": "rls-11-DEC571168",
+    "ocid": "ocds-r6ebe6-0000851336",
+    "title": "Supply and Delivery of Laser Scanners and Maintenance",
+    "buyer": "Scottish Police Authority",
+    "description": "Supply and Delivery of Laser Scanners including maintenance and software/software support",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-17T00:00:00Z",
+    "deadline": "2027-02-01T12:00:00Z",
+    "value": null,
+    "currency": null,
+    "cpv": [
+      "38296000"
+    ],
+    "status": "active",
+    "relevance": 13,
+    "matched": [
+      "software"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC571168",
+    "fetched_at": "2026-12-18T22:41:03.536400Z"
   },
   {
     "key": "Public Contracts Scotland:rls-2-DEC570819",
@@ -6478,6 +6630,30 @@
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570819",
     "fetched_at": "2026-12-18T12:23:25.768831Z"
+  },
+  {
+    "key": "Public Contracts Scotland:rls-39-DEC570819",
+    "id": "rls-39-DEC570819",
+    "ocid": "ocds-r6ebe6-0000850568",
+    "title": "Evaluation Consultant",
+    "buyer": "Kilmartin Museum Company Ltd",
+    "description": "Securing the long-term future of Kilmartin Museum is a two-year project supported by The National Lottery Heritage Fund. It aims to strengthen the Museumâs leadership and day-to-day operations so it can continue to care for its collections and share the heritage of Kilmartin Glen with the public. Kilmartin Museum Company Ltd seeks an independent consultant to design and deliver a proportionate evaluation. The evaluation should assess: 1. How support for the Chief Executive post and core running costs has contributed to the Museumâs leadership, governance, planning, partnership development, income generation and operational stability. 2. The contribution of utility support to operational stability, collections care and continued public access. 3. What the review of the collections management system and the move from Adlib to a cloud-based system have improved for collections documentation, staff and access to records. 4. How the heating, ventilation and air conditioning assessment has helped identify ways to run the building more efficiently and maintain suitable conditions for the collection.",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-14T00:00:00Z",
+    "deadline": "2027-02-15T09:00:00Z",
+    "value": 3500.0,
+    "currency": "GBP",
+    "cpv": [
+      "79419000"
+    ],
+    "status": "active",
+    "relevance": 13,
+    "matched": [
+      "cloud"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570819",
+    "fetched_at": "2026-12-18T22:41:13.437360Z"
   },
   {
     "key": "Public Contracts Scotland:rls-7-NOV569612",
