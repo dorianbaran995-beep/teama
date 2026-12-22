@@ -161,7 +161,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/887214-2026",
-    "fetched_at": "2026-12-22T01:16:09.841181Z"
+    "fetched_at": "2026-12-22T13:48:05.153479Z"
   },
   {
     "key": "eTenders Ireland / TED:870070-2026",
@@ -198,8 +198,8 @@
     "fetched_at": "2026-12-22T01:16:09.849212Z"
   },
   {
-    "key": "Public Contracts Scotland:rls-7-DEC571257",
-    "id": "rls-7-DEC571257",
+    "key": "Public Contracts Scotland:rls-11-DEC571257",
+    "id": "rls-11-DEC571257",
     "ocid": "ocds-r6ebe6-0000851197",
     "title": "Microsoft Fabric Implementation and Data Platform Transition Support",
     "buyer": "CalMac Ferries Limited",
@@ -229,7 +229,7 @@
       "data platform"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC571257",
-    "fetched_at": "2026-12-22T01:15:55.430490Z"
+    "fetched_at": "2026-12-22T13:47:49.149437Z"
   },
   {
     "key": "eTenders Ireland / TED:885796-2026",
@@ -259,7 +259,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/885796-2026",
-    "fetched_at": "2026-12-22T01:16:09.838155Z"
+    "fetched_at": "2026-12-22T13:48:05.148372Z"
   },
   {
     "key": "Find a Tender:119870-2026",
@@ -422,54 +422,36 @@
     "fetched_at": "2026-12-22T01:15:55.430951Z"
   },
   {
-    "key": "eTenders Ireland / TED:865116-2026",
-    "id": "865116-2026",
-    "ocid": null,
-    "title": "Ireland – Document management software package – Contract Management Software",
-    "buyer": "Irish Blood Transfusion Service",
-    "description": "Active Irish public procurement notice published through TED/eTenders.",
-    "source": "eTenders Ireland / TED",
-    "country": "Ireland",
-    "published_at": "2026-12-14T01:00:00Z",
-    "deadline": "2026-12-22T13:30:00Z",
+    "key": "Public Contracts Scotland:rls-18-DEC571155",
+    "id": "rls-18-DEC571155",
+    "ocid": "ocds-r6ebe6-0000851341",
+    "title": "2135 - RTPI Cloud Hosted System (Multi-lot)",
+    "buyer": "Aberdeenshire Council",
+    "description": "Aberdeenshire Council currently operates a Real-Time Passenger Information (RTPI) service comprising digital display hardware, timetable management software, and real-time data services delivered through a combination of suppliers. To support improved flexibility, accountability and value for money, the Council intends to procure replacement services through a multi-lot procurement structure.",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-17T00:00:00Z",
+    "deadline": "2027-01-29T14:00:00Z",
     "value": null,
-    "currency": "EUR",
+    "currency": null,
     "cpv": [
-      "48311000",
-      "48170000",
-      "48310000",
-      "48333000",
-      "48782000",
-      "48180000",
-      "48731000",
-      "48732000",
-      "48900000",
-      "48422000",
-      "48517000",
-      "48311000",
-      "48170000",
-      "48310000",
-      "48333000",
-      "48782000",
-      "48180000",
-      "48731000",
-      "48732000",
-      "48900000",
-      "48422000",
-      "48517000"
+      "30199790",
+      "48000000",
+      "48813200",
+      "72000000"
     ],
     "status": "active",
-    "relevance": 64,
+    "relevance": 66,
     "matched": [
-      "CPV 48170000",
-      "CPV 48310000",
-      "CPV 48311000",
-      "CPV 48333000",
-      "document management",
+      "CPV 30199790",
+      "CPV 48000000",
+      "CPV 48813200",
+      "CPV 72000000",
+      "cloud",
       "software"
     ],
-    "url": "https://ted.europa.eu/en/notice/-/detail/865116-2026",
-    "fetched_at": "2026-12-20T22:13:50.591186Z"
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC571155",
+    "fetched_at": "2026-12-22T13:47:49.150117Z"
   },
   {
     "key": "eTenders Ireland / TED:881414-2026",
@@ -509,7 +491,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/881414-2026",
-    "fetched_at": "2026-12-22T01:16:09.842885Z"
+    "fetched_at": "2026-12-22T13:48:05.156118Z"
   },
   {
     "key": "eTenders Ireland / TED:824857-2026",
@@ -717,7 +699,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/872807-2026",
-    "fetched_at": "2026-12-22T01:16:09.847597Z"
+    "fetched_at": "2026-12-22T13:48:05.163427Z"
   },
   {
     "key": "eTenders Ireland / TED:851583-2026",
@@ -843,7 +825,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/886203-2026",
-    "fetched_at": "2026-12-22T01:16:12.519182Z"
+    "fetched_at": "2026-12-22T13:48:11.710908Z"
   },
   {
     "key": "eTenders Ireland / TED:791282-2026",
@@ -962,7 +944,54 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/886624-2026",
-    "fetched_at": "2026-12-22T01:16:09.840706Z"
+    "fetched_at": "2026-12-22T13:48:05.152741Z"
+  },
+  {
+    "key": "eTenders Ireland / TED:893567-2026",
+    "id": "893567-2026",
+    "ocid": null,
+    "title": "Ireland – Information technology services – Specialist Technical Professional Services to provide transition (if required), support, maintenance, optimisation, security, governance, consultancy and associated Microsoft services (ref 0454)",
+    "buyer": "Pobal",
+    "description": "Active Irish public procurement notice published through TED/eTenders.",
+    "source": "eTenders Ireland / TED",
+    "country": "Ireland",
+    "published_at": "2026-12-22T01:00:00Z",
+    "deadline": "2027-01-14T12:00:00Z",
+    "value": null,
+    "currency": "EUR",
+    "cpv": [
+      "72222300",
+      "72000000",
+      "72261000",
+      "72260000",
+      "72500000",
+      "72540000",
+      "72250000",
+      "72267000",
+      "72267100",
+      "72267200",
+      "72222300",
+      "72000000",
+      "72261000",
+      "72260000",
+      "72500000",
+      "72540000",
+      "72250000",
+      "72267000",
+      "72267100",
+      "72267200"
+    ],
+    "status": "active",
+    "relevance": 58,
+    "matched": [
+      "CPV 72000000",
+      "CPV 72222300",
+      "CPV 72260000",
+      "CPV 72261000",
+      "information technology"
+    ],
+    "url": "https://ted.europa.eu/en/notice/-/detail/893567-2026",
+    "fetched_at": "2026-12-22T13:48:05.145151Z"
   },
   {
     "key": "eTenders Ireland / TED:885854-2026",
@@ -1005,7 +1034,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/885854-2026",
-    "fetched_at": "2026-12-22T01:16:09.838340Z"
+    "fetched_at": "2026-12-22T13:48:05.148662Z"
   },
   {
     "key": "Find a Tender:120224-2026",
@@ -1274,6 +1303,82 @@
     "fetched_at": "2026-12-22T01:15:55.430571Z"
   },
   {
+    "key": "Public Contracts Scotland:rls-7-DEC571273",
+    "id": "rls-7-DEC571273",
+    "ocid": "ocds-r6ebe6-0000851648",
+    "title": "Managed ICT Service Partner",
+    "buyer": "The City of Edinburgh Council",
+    "description": "A Managed ICT Service Partner for approximately 120 users within Lothian Pension Fund",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-18T00:00:00Z",
+    "deadline": "2027-01-27T15:00:00Z",
+    "value": null,
+    "currency": null,
+    "cpv": [
+      "48000000",
+      "64200000",
+      "72267000",
+      "72300000",
+      "72500000",
+      "72510000",
+      "72514000",
+      "72591000",
+      "72611000",
+      "72700000",
+      "72710000"
+    ],
+    "status": "active",
+    "relevance": 58,
+    "matched": [
+      "CPV 48000000",
+      "CPV 72267000",
+      "CPV 72300000",
+      "CPV 72500000",
+      "ict"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC571273",
+    "fetched_at": "2026-12-22T13:47:49.148836Z"
+  },
+  {
+    "key": "Public Contracts Scotland:rls-13-DEC571222",
+    "id": "rls-13-DEC571222",
+    "ocid": "ocds-r6ebe6-0000843321",
+    "title": "Managed ICT Service Partner",
+    "buyer": "The City of Edinburgh Council",
+    "description": "A Managed ICT Service Partner for approximately 120 users within Lothian Pension Fund",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-18T00:00:00Z",
+    "deadline": "2027-01-27T15:00:00Z",
+    "value": null,
+    "currency": null,
+    "cpv": [
+      "48000000",
+      "64200000",
+      "72267000",
+      "72300000",
+      "72500000",
+      "72510000",
+      "72514000",
+      "72591000",
+      "72611000",
+      "72700000",
+      "72710000"
+    ],
+    "status": "active",
+    "relevance": 58,
+    "matched": [
+      "CPV 48000000",
+      "CPV 72267000",
+      "CPV 72300000",
+      "CPV 72500000",
+      "ict"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC571222",
+    "fetched_at": "2026-12-22T13:47:49.149565Z"
+  },
+  {
     "key": "eTenders Ireland / TED:847873-2026",
     "id": "847873-2026",
     "ocid": null,
@@ -1327,7 +1432,41 @@
       "website support"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC571333",
-    "fetched_at": "2026-12-22T01:16:09.233546Z"
+    "fetched_at": "2026-12-22T13:48:03.320538Z"
+  },
+  {
+    "key": "Public Contracts Scotland:rls-7-DEC571257",
+    "id": "rls-7-DEC571257",
+    "ocid": "ocds-r6ebe6-0000851197",
+    "title": "Microsoft Fabric Implementation and Data Platform Transition Support",
+    "buyer": "CalMac Ferries Limited",
+    "description": "Calmac has invested in the creation and implementation of a Data Strategy that sets out a planned and co-ordinated response that will enable CFL to transform its approach to data in a sustainable manner, delivering operational benefits, improving performance and creating strategic opportunities, thereby helping the organisation meet its business goals. As part of the Data strategy Technology workstream, CalMac is seeking to appoint a Microsoft Fabric Partner to support the design, implementation and ongoing development of Microsoft Fabric as a replacement for the existing Azure Data Factory (ADF) and Azure SQL Data Warehouse data platform. The implementation of Microsoft Fabric will be delivered as part of the CalMac Data Strategy & Implementation project, running in parallel with the ongoing operational support of the existing data platform. The Microsoft Fabric Partner will require to work collaboratively with CalMacâs internal teams to ensure that Microsoft Fabric is implemented in a way that is sustainable, well understood, and not primarily dependent on ongoing supplier support. Services in scope: âââDiscovery and assessment âMicrosoft Fabric architecture design âFabric implementation âADF migration and redevelopment âeBooking Data Warehouse redevelopment âEnterprise data modelling âSemantic model architecture âEnterprise data governance and metadata architecture âMaster Data Management implementation âData quality management âCI/CD implementation âTesting and validation âKnowledge transfer âHypercare and transition supportâ PCS-T Project code: 33394 PQQ code: 7026",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-18T00:00:00Z",
+    "deadline": "2027-01-29T12:00:00Z",
+    "value": 1798000.0,
+    "currency": "GBP",
+    "cpv": [
+      "72212482",
+      "72222300",
+      "72224100",
+      "72227000",
+      "72263000",
+      "72322000"
+    ],
+    "status": "active",
+    "relevance": 57,
+    "matched": [
+      "CPV 72212482",
+      "CPV 72222300",
+      "CPV 72224100",
+      "CPV 72227000",
+      "azure",
+      "data platform"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC571257",
+    "fetched_at": "2026-12-22T01:15:55.430490Z"
   },
   {
     "key": "Find a Tender:120420-2026",
@@ -1534,6 +1673,35 @@
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/869301-2026",
     "fetched_at": "2026-12-22T01:16:09.849166Z"
+  },
+  {
+    "key": "eTenders Ireland / TED:892469-2026",
+    "id": "892469-2026",
+    "ocid": null,
+    "title": "Ireland – Software-related services – MetaCompliance Licences",
+    "buyer": "Department of Agriculture Food and the Marine",
+    "description": "Active Irish public procurement notice published through TED/eTenders.",
+    "source": "eTenders Ireland / TED",
+    "country": "Ireland",
+    "published_at": "2026-12-22T01:00:00Z",
+    "deadline": "2027-01-12T16:00:00Z",
+    "value": null,
+    "currency": "EUR",
+    "cpv": [
+      "72260000",
+      "72268000",
+      "72260000",
+      "72268000"
+    ],
+    "status": "active",
+    "relevance": 53,
+    "matched": [
+      "CPV 72260000",
+      "CPV 72268000",
+      "software"
+    ],
+    "url": "https://ted.europa.eu/en/notice/-/detail/892469-2026",
+    "fetched_at": "2026-12-22T13:48:05.146183Z"
   },
   {
     "key": "eTenders Ireland / TED:870341-2026",
@@ -2225,6 +2393,34 @@
     "fetched_at": "2026-12-22T01:15:55.432516Z"
   },
   {
+    "key": "Public Contracts Scotland:rls-43-DEC570593",
+    "id": "rls-43-DEC570593",
+    "ocid": "ocds-r6ebe6-0000850590",
+    "title": "Provision of Hosted Human Resources (HR) Management Software",
+    "buyer": "ng homes",
+    "description": "ng homes invites suitably qualified and experienced suppliers to tender for the provision of a fully hosted Human Resources (HR) Management Software System, including implementation, data migration, integration, training, maintenance and ongoing support. The system must provide comprehensive HR management functionality, with the flexibility to accommodate additional modules and evolving operational requirements. The contract will be for an initial three-year period, with options for up to seven additional annual extensions, providing a maximum duration of ten years. The anticipated go-live date is August 2027.",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-10T00:00:00Z",
+    "deadline": "2027-01-15T12:00:00Z",
+    "value": null,
+    "currency": null,
+    "cpv": [
+      "48450000",
+      "72268000"
+    ],
+    "status": "active",
+    "relevance": 49,
+    "matched": [
+      "CPV 48450000",
+      "CPV 72268000",
+      "integration",
+      "software"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570593",
+    "fetched_at": "2026-12-22T13:47:49.152397Z"
+  },
+  {
     "key": "eTenders Ireland / TED:815636-2026",
     "id": "815636-2026",
     "ocid": null,
@@ -2407,6 +2603,37 @@
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/867506-2026",
     "fetched_at": "2026-12-21T14:46:59.158094Z"
+  },
+  {
+    "key": "Poland / TED:890862-2026",
+    "id": "890862-2026",
+    "ocid": null,
+    "title": "Poland – System and support services – Serwis oprogramowania",
+    "buyer": "Górnośląskie Centrum Medyczne im. prof. Leszka Gieca Śląskiego Uniwersytetu Medycznego w Katowicach",
+    "description": "Active Polish public procurement notice published through TED.",
+    "source": "Poland / TED",
+    "country": "Poland",
+    "published_at": "2026-12-22T01:00:00Z",
+    "deadline": "2027-01-04T22:59:00Z",
+    "value": null,
+    "currency": "PLN",
+    "cpv": [
+      "72250000",
+      "48000000",
+      "48800000",
+      "72250000",
+      "48800000",
+      "48000000"
+    ],
+    "status": "active",
+    "relevance": 45,
+    "matched": [
+      "CPV 48000000",
+      "CPV 48800000",
+      "CPV 72250000"
+    ],
+    "url": "https://ted.europa.eu/en/notice/-/detail/890862-2026",
+    "fetched_at": "2026-12-22T13:48:11.696112Z"
   },
   {
     "key": "eTenders Ireland / TED:849683-2026",
@@ -2888,7 +3115,7 @@
       "software"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570338",
-    "fetched_at": "2026-12-22T01:16:09.237861Z"
+    "fetched_at": "2026-12-22T13:48:03.326697Z"
   },
   {
     "key": "eTenders Ireland / TED:850281-2026",
@@ -2976,7 +3203,7 @@
       "software"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/879105-2026",
-    "fetched_at": "2026-12-22T01:16:09.843680Z"
+    "fetched_at": "2026-12-22T13:48:05.157354Z"
   },
   {
     "key": "Find a Tender:118573-2026",
@@ -3211,6 +3438,35 @@
     "fetched_at": "2026-12-22T01:15:55.431656Z"
   },
   {
+    "key": "Public Contracts Scotland:rls-30-DEC570890",
+    "id": "rls-30-DEC570890",
+    "ocid": "ocds-r6ebe6-0000851148",
+    "title": "Leisure Management & Booking System",
+    "buyer": "Clackmannanshire Council",
+    "description": "Design, configuration, training, implementation and ongoing provision/support of a leisure management and booking system for Sport, Leisure & Wellbeing Services and the Wellbeing Village.",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-15T00:00:00Z",
+    "deadline": "2027-01-14T12:00:00Z",
+    "value": null,
+    "currency": null,
+    "cpv": [
+      "48000000",
+      "72263000",
+      "72268000"
+    ],
+    "status": "active",
+    "relevance": 41,
+    "matched": [
+      "CPV 48000000",
+      "CPV 72263000",
+      "CPV 72268000",
+      "booking system"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570890",
+    "fetched_at": "2026-12-22T13:47:49.151132Z"
+  },
+  {
     "key": "eTenders Ireland / TED:854035-2026",
     "id": "854035-2026",
     "ocid": null,
@@ -3331,7 +3587,7 @@
       "CPV 72263000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/885305-2026",
-    "fetched_at": "2026-12-22T01:16:14.820609Z"
+    "fetched_at": "2026-12-22T13:48:18.251842Z"
   },
   {
     "key": "eTenders Ireland / TED:874711-2026",
@@ -3359,7 +3615,7 @@
       "CPV 72310000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/874711-2026",
-    "fetched_at": "2026-12-22T01:16:09.847189Z"
+    "fetched_at": "2026-12-22T13:48:05.162791Z"
   },
   {
     "key": "eTenders Ireland / TED:821497-2026",
@@ -3457,7 +3713,7 @@
       "CPV 72300000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/876441-2026",
-    "fetched_at": "2026-12-22T01:16:09.845379Z"
+    "fetched_at": "2026-12-22T13:48:05.159994Z"
   },
   {
     "key": "Poland / TED:847096-2026",
@@ -3778,7 +4034,7 @@
       "ict"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570546",
-    "fetched_at": "2026-12-22T01:16:09.237283Z"
+    "fetched_at": "2026-12-22T13:48:03.325870Z"
   },
   {
     "key": "Find a Tender:105838-2026",
@@ -3853,6 +4109,94 @@
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/838195-2026",
     "fetched_at": "2026-12-08T06:25:02.806322Z"
+  },
+  {
+    "key": "eTenders Ireland / TED:891228-2026",
+    "id": "891228-2026",
+    "ocid": null,
+    "title": "Ireland – Data analysis services – THE PROVISION OF GIS AND EARTH OBSERVATION PROFESSIONAL SUPPORT AND ASSOCIATED SERVICES NATIONWIDE 2027–2032",
+    "buyer": "Coillte CGA",
+    "description": "Active Irish public procurement notice published through TED/eTenders.",
+    "source": "eTenders Ireland / TED",
+    "country": "Ireland",
+    "published_at": "2026-12-22T01:00:00Z",
+    "deadline": "2027-01-18T14:00:00Z",
+    "value": null,
+    "currency": "EUR",
+    "cpv": [
+      "72316000",
+      "38221000",
+      "71354100",
+      "72316000",
+      "72316000",
+      "38221000",
+      "71354100",
+      "38221000",
+      "71354100"
+    ],
+    "status": "active",
+    "relevance": 35,
+    "matched": [
+      "CPV 72316000"
+    ],
+    "url": "https://ted.europa.eu/en/notice/-/detail/891228-2026",
+    "fetched_at": "2026-12-22T13:48:05.144783Z"
+  },
+  {
+    "key": "Find a Tender:121410-2026",
+    "id": "121410-2026",
+    "ocid": "ocds-h6vhtk-07d8fa",
+    "title": "RCH703 - Human Resource Management & Payroll Solution",
+    "buyer": "River Clyde Homes",
+    "description": "River Clyde Homes requires to procure the services of an experienced and competent company to provide a Human Resources & Payroll Solution. RCH currently have 320 staff members who would need access to the HR system, and a Finance Team of circa 8 staff who require to use the Payroll System. A detailed specification for the solution that is required is provided at Appendix D & E, with a technical specification provided at Appendix F. These should be read and fully understood before submitting a tender response. The solution must be in place and operational by 1st March 2027.",
+    "source": "Find a Tender",
+    "country": "United Kingdom",
+    "published_at": "2026-12-22T13:28:48Z",
+    "deadline": "2027-01-22T12:00:00Z",
+    "value": null,
+    "currency": null,
+    "cpv": [
+      "48000000",
+      "48100000",
+      "48900000"
+    ],
+    "status": "active",
+    "relevance": 35,
+    "matched": [
+      "CPV 48000000",
+      "CPV 48100000",
+      "CPV 48900000"
+    ],
+    "url": "https://www.find-tender.service.gov.uk/Notice/121410-2026",
+    "fetched_at": "2026-12-22T13:47:09.656406Z"
+  },
+  {
+    "key": "Public Contracts Scotland:rls-1-DEC571432",
+    "id": "rls-1-DEC571432",
+    "ocid": "ocds-r6ebe6-0000851831",
+    "title": "RCH703 - Human Resource Management & Payroll Solution",
+    "buyer": "River Clyde Homes",
+    "description": "River Clyde Homes requires to procure the services of an experienced and competent company to provide a Human Resources & Payroll Solution. RCH currently have 320 staff members who would need access to the HR system, and a Finance Team of circa 8 staff who require to use the Payroll System. A detailed specification for the solution that is required is provided at Appendix D & E, with a technical specification provided at Appendix F. These should be read and fully understood before submitting a tender response. The solution must be in place and operational by 1st March 2027.",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-22T00:00:00Z",
+    "deadline": "2027-01-22T12:00:00Z",
+    "value": null,
+    "currency": null,
+    "cpv": [
+      "48000000",
+      "48100000",
+      "48900000"
+    ],
+    "status": "active",
+    "relevance": 35,
+    "matched": [
+      "CPV 48000000",
+      "CPV 48100000",
+      "CPV 48900000"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC571432",
+    "fetched_at": "2026-12-22T13:47:49.148115Z"
   },
   {
     "key": "Find a Tender:096433-2026",
@@ -4996,7 +5340,33 @@
       "website support"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC571173",
-    "fetched_at": "2026-12-22T01:16:09.234241Z"
+    "fetched_at": "2026-12-22T13:48:03.321585Z"
+  },
+  {
+    "key": "Public Contracts Scotland:rls-39-DEC570698",
+    "id": "rls-39-DEC570698",
+    "ocid": "ocds-r6ebe6-0000850881",
+    "title": "PURCH2964 Provision of Payment Solution Provider",
+    "buyer": "University of Glasgow",
+    "description": "PURCH2964 Provision of Payment Solution Provider Tender documents available from Public Contracts Scotland. Tender returns should be submitted via Public Contracts Scotland, no paper copies will be accepted. Should paper tenders be submitted, they will be rejected. Further to this any questions or communications regarding individual tender exercises must be sent via the Public Contracts Scotland Portal. Tender queries received through any other channel will not be answered. Should users of Public Contracts Scotland have any problems with the web site they should contact website Support Desk, contact details can be found by following the âContact Usâ option on the left hand menu at http://www.publiccontractsscotland.gov.uk/default.aspx",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-11T00:00:00Z",
+    "deadline": "2027-01-22T12:00:00Z",
+    "value": null,
+    "currency": null,
+    "cpv": [
+      "66110000"
+    ],
+    "status": "active",
+    "relevance": 32,
+    "matched": [
+      "portal",
+      "website",
+      "website support"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570698",
+    "fetched_at": "2026-12-22T13:47:49.151974Z"
   },
   {
     "key": "Find a Tender:119954-2026",
@@ -5207,6 +5577,58 @@
     "fetched_at": "2026-12-22T01:15:55.430750Z"
   },
   {
+    "key": "Public Contracts Scotland:rls-8-DEC571272",
+    "id": "rls-8-DEC571272",
+    "ocid": "ocds-r6ebe6-0000851644",
+    "title": "PURCH3117 Provision of Photoresist Plasma Ashing Tool",
+    "buyer": "University of Glasgow",
+    "description": "PURCH3117 Provision of Photoresist Plasma Ashing Tool Tender documents available from Public Contracts Scotland. Tender returns should be submitted via Public Contracts Scotland, no paper copies will be accepted. Should paper tenders be submitted, they will be rejected. Further to this any questions or communications regarding individual tender exercises must be sent via the Public Contracts Scotland Portal. Tender queries received through any other channel will not be answered. Should users of Public Contracts Scotland have any problems with the web site they should contact website Support Desk, contact details can be found by following the âContact Usâ option on the left hand menu at http://www.publiccontractsscotland.gov.uk/default.aspx",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-18T00:00:00Z",
+    "deadline": "2027-01-28T12:00:00Z",
+    "value": null,
+    "currency": null,
+    "cpv": [
+      "38000000"
+    ],
+    "status": "active",
+    "relevance": 32,
+    "matched": [
+      "portal",
+      "website",
+      "website support"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC571272",
+    "fetched_at": "2026-12-22T13:47:49.148983Z"
+  },
+  {
+    "key": "Public Contracts Scotland:rls-15-DEC571189",
+    "id": "rls-15-DEC571189",
+    "ocid": "ocds-r6ebe6-0000851526",
+    "title": "PURCH3075 Provision of Contract Agreement for the purchase of a High-Precision Triple Water Stable Isotope Analyser",
+    "buyer": "University of Glasgow",
+    "description": "PURCH3075 Provision of Contract Agreement for the purchase of a High-Precision Triple Water Stable Isotope Analyser Tender documents available from Public Contracts Scotland. Tender returns should be submitted via Public Contracts Scotland, no paper copies will be accepted. Should paper tenders be submitted, they will be rejected. Further to this any questions or communications regarding individual tender exercises must be sent via the Public Contracts Scotland Portal. Tender queries received through any other channel will not be answered. Should users of Public Contracts Scotland have any problems with the web site they should contact website Support Desk, contact details can be found by following the âContact Usâ option on the left hand menu at http://www.publiccontractsscotland.gov.uk/default.aspx",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-17T00:00:00Z",
+    "deadline": "2027-01-28T12:00:00Z",
+    "value": null,
+    "currency": null,
+    "cpv": [
+      "38000000"
+    ],
+    "status": "active",
+    "relevance": 32,
+    "matched": [
+      "portal",
+      "website",
+      "website support"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC571189",
+    "fetched_at": "2026-12-22T13:47:49.149816Z"
+  },
+  {
     "key": "Find a Tender:120970-2026",
     "id": "120970-2026",
     "ocid": "ocds-h6vhtk-07d7fc",
@@ -5231,7 +5653,7 @@
       "website support"
     ],
     "url": "https://www.find-tender.service.gov.uk/Notice/120970-2026",
-    "fetched_at": "2026-12-22T01:15:22.133741Z"
+    "fetched_at": "2026-12-22T13:47:09.657247Z"
   },
   {
     "key": "Public Contracts Scotland:rls-1-DEC571367",
@@ -5259,6 +5681,33 @@
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC571367",
     "fetched_at": "2026-12-22T01:15:55.429786Z"
+  },
+  {
+    "key": "Public Contracts Scotland:rls-5-DEC571367",
+    "id": "rls-5-DEC571367",
+    "ocid": "ocds-r6ebe6-0000851721",
+    "title": "PURCH2965 Provision of Digital Certification Provider",
+    "buyer": "University of Glasgow",
+    "description": "PURCH2965 Provision of Digital Certification Provider Tender documents available from Public Contracts Scotland. Tender returns should be submitted via Public Contracts Scotland, no paper copies will be accepted. Should paper tenders be submitted, they will be rejected. Further to this any questions or communications regarding individual tender exercises must be sent via the Public Contracts Scotland Portal. Tender queries received through any other channel will not be answered. Should users of Public Contracts Scotland have any problems with the web site they should contact website Support Desk, contact details can be found by following the âContact Usâ option on the left hand menu at http://www.publiccontractsscotland.gov.uk/default.aspx",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-21T00:00:00Z",
+    "deadline": "2027-02-05T12:00:00Z",
+    "value": null,
+    "currency": null,
+    "cpv": [
+      "79132000",
+      "79800000"
+    ],
+    "status": "active",
+    "relevance": 32,
+    "matched": [
+      "portal",
+      "website",
+      "website support"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC571367",
+    "fetched_at": "2026-12-22T13:47:49.148502Z"
   },
   {
     "key": "Find a Tender:114851-2026",
@@ -5625,6 +6074,32 @@
     "fetched_at": "2026-12-22T01:15:55.433837Z"
   },
   {
+    "key": "Public Contracts Scotland:rls-61-DEC570140",
+    "id": "rls-61-DEC570140",
+    "ocid": "ocds-r6ebe6-0000849413",
+    "title": "National Screening Services",
+    "buyer": "The Common Services Agency (more commonly known as Public Services Delivery Scotland) (PSD Scotland)",
+    "description": "PSD Scotland intends to procure a National Screening Services contract for the provision of the digital capabilities required to support the continued delivery and transformation of NHS Scotlandâs national screening services. The service provider will maintain continuity of nationally critical screening services and establish a future-ready platform capable of supporting evolving screening policy, service and technology requirements.",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-03T00:00:00Z",
+    "deadline": "2027-01-05T17:00:00Z",
+    "value": 88300000.0,
+    "currency": "GBP",
+    "cpv": [
+      "48000000",
+      "72000000"
+    ],
+    "status": "active",
+    "relevance": 30,
+    "matched": [
+      "CPV 48000000",
+      "CPV 72000000"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570140",
+    "fetched_at": "2026-12-22T13:47:49.154292Z"
+  },
+  {
     "key": "eTenders Ireland / TED:878262-2026",
     "id": "878262-2026",
     "ocid": null,
@@ -5649,7 +6124,38 @@
       "CPV 72322000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/878262-2026",
-    "fetched_at": "2026-12-22T01:16:09.845843Z"
+    "fetched_at": "2026-12-22T13:48:05.160707Z"
+  },
+  {
+    "key": "eTenders Ireland / TED:890706-2026",
+    "id": "890706-2026",
+    "ocid": null,
+    "title": "Ireland – Advertising and marketing services – Provision of Services to Monitor Compliance with Advertising, Marketing and related Obligations for the Gambling Regulatory Authority of Ireland (GRAI)",
+    "buyer": "Gambling Regulatory Authority of Ireland",
+    "description": "Active Irish public procurement notice published through TED/eTenders.",
+    "source": "eTenders Ireland / TED",
+    "country": "Ireland",
+    "published_at": "2026-12-22T01:00:00Z",
+    "deadline": "2027-01-22T15:00:00Z",
+    "value": null,
+    "currency": "EUR",
+    "cpv": [
+      "79340000",
+      "79000000",
+      "48170000",
+      "75110000",
+      "79340000",
+      "79000000",
+      "48170000",
+      "75110000"
+    ],
+    "status": "active",
+    "relevance": 30,
+    "matched": [
+      "CPV 48170000"
+    ],
+    "url": "https://ted.europa.eu/en/notice/-/detail/890706-2026",
+    "fetched_at": "2026-12-22T13:48:05.145883Z"
   },
   {
     "key": "eTenders Ireland / TED:886794-2026",
@@ -5680,7 +6186,7 @@
       "CPV 48000000"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/886794-2026",
-    "fetched_at": "2026-12-22T01:16:09.837523Z"
+    "fetched_at": "2026-12-22T13:48:05.147494Z"
   },
   {
     "key": "Public Contracts Scotland:rls-3-DEC571233",
@@ -5758,7 +6264,7 @@
       "CPV 30237240"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC571233",
-    "fetched_at": "2026-12-22T01:16:09.233947Z"
+    "fetched_at": "2026-12-22T13:48:03.321109Z"
   },
   {
     "key": "Find a Tender:116251-2026",
@@ -6049,6 +6555,30 @@
     "fetched_at": "2026-12-22T01:15:55.433293Z"
   },
   {
+    "key": "Public Contracts Scotland:rls-52-DEC570505",
+    "id": "rls-52-DEC570505",
+    "ocid": "ocds-r6ebe6-0000849919",
+    "title": "Hospitality and Events Management System",
+    "buyer": "Historic Environment Scotland",
+    "description": "Hospitality and Events Management System",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-08T00:00:00Z",
+    "deadline": "2027-01-19T12:00:00Z",
+    "value": 100000.0,
+    "currency": "GBP",
+    "cpv": [
+      "72000000"
+    ],
+    "status": "active",
+    "relevance": 25,
+    "matched": [
+      "CPV 72000000"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570505",
+    "fetched_at": "2026-12-22T13:47:49.153509Z"
+  },
+  {
     "key": "Find a Tender:119412-2026",
     "id": "119412-2026",
     "ocid": "ocds-h6vhtk-07d495",
@@ -6217,6 +6747,30 @@
     "fetched_at": "2026-12-22T01:15:55.431018Z"
   },
   {
+    "key": "Public Contracts Scotland:rls-20-DEC571067",
+    "id": "rls-20-DEC571067",
+    "ocid": "ocds-r6ebe6-0000851406",
+    "title": "IOSH and NEBOSH E-learning Licenses & Associated Services",
+    "buyer": "Fife College",
+    "description": "E-Learning Licenses.",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-16T00:00:00Z",
+    "deadline": "2027-02-08T12:00:00Z",
+    "value": null,
+    "currency": null,
+    "cpv": [
+      "48218000"
+    ],
+    "status": "active",
+    "relevance": 25,
+    "matched": [
+      "CPV 48218000"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC571067",
+    "fetched_at": "2026-12-22T13:47:49.150219Z"
+  },
+  {
     "key": "eTenders Ireland / TED:889765-2026",
     "id": "889765-2026",
     "ocid": null,
@@ -6247,7 +6801,38 @@
       "artificial intelligence"
     ],
     "url": "https://ted.europa.eu/en/notice/-/detail/889765-2026",
-    "fetched_at": "2026-12-22T01:16:09.838666Z"
+    "fetched_at": "2026-12-22T13:48:05.149155Z"
+  },
+  {
+    "key": "eTenders Ireland / TED:890390-2026",
+    "id": "890390-2026",
+    "ocid": null,
+    "title": "Ireland – Tickets – 10041 ICT Revenue Equipment Tickets",
+    "buyer": "Iarnród Éireann-Irish Rail",
+    "description": "Active Irish public procurement notice published through TED/eTenders.",
+    "source": "eTenders Ireland / TED",
+    "country": "Ireland",
+    "published_at": "2026-12-22T01:00:00Z",
+    "deadline": "2027-01-13T12:00:00Z",
+    "value": null,
+    "currency": "EUR",
+    "cpv": [
+      "22459000",
+      "34980000",
+      "63512000",
+      "34900000",
+      "22459000",
+      "34980000",
+      "63512000",
+      "34900000"
+    ],
+    "status": "active",
+    "relevance": 13,
+    "matched": [
+      "ict"
+    ],
+    "url": "https://ted.europa.eu/en/notice/-/detail/890390-2026",
+    "fetched_at": "2026-12-22T13:48:05.143626Z"
   },
   {
     "key": "Public Contracts Scotland:rls-1-DEC570297",
@@ -6572,7 +7157,7 @@
       "software"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570297",
-    "fetched_at": "2026-12-22T01:16:09.238091Z"
+    "fetched_at": "2026-12-22T13:48:03.327009Z"
   },
   {
     "key": "Find a Tender:116721-2026",
@@ -6875,6 +7460,31 @@
     "fetched_at": "2026-12-22T01:15:55.432616Z"
   },
   {
+    "key": "Public Contracts Scotland:rls-44-DEC570553",
+    "id": "rls-44-DEC570553",
+    "ocid": "ocds-r6ebe6-0000848366",
+    "title": "DFS - Emma Caldwell Public Inquiry - Support and Counselling Service",
+    "buyer": "Scottish Government",
+    "description": "The Scottish Ministers require a professional psychological first aid and counselling service on behalf of the Emma Caldwell Inquiry (âECIâ or the âInquiryâ). The Inquiry will take witness statements at an early stage and lead oral evidence at its hearings venue which will be broadcast via its website and YouTube channel. During the witness statement taking phase, at Public Hearings and at all other stages, the Inquiry requires psychological first aid and counselling services to be available in order to support those providing evidence. The appointed Service Provider must have the necessary experience, ability, capacity, and resilience to perform the services described in this specification.",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-09T00:00:00Z",
+    "deadline": "2027-01-18T14:00:00Z",
+    "value": 275000.0,
+    "currency": "GBP",
+    "cpv": [
+      "85312300",
+      "85312320"
+    ],
+    "status": "active",
+    "relevance": 13,
+    "matched": [
+      "website"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570553",
+    "fetched_at": "2026-12-22T13:47:49.152540Z"
+  },
+  {
     "key": "Find a Tender:119877-2026",
     "id": "119877-2026",
     "ocid": "ocds-h6vhtk-07d5a3",
@@ -7017,7 +7627,31 @@
       "software"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC571360",
-    "fetched_at": "2026-12-22T01:16:09.233292Z"
+    "fetched_at": "2026-12-22T13:48:03.320215Z"
+  },
+  {
+    "key": "Public Contracts Scotland:rls-17-DEC571168",
+    "id": "rls-17-DEC571168",
+    "ocid": "ocds-r6ebe6-0000851336",
+    "title": "Supply and Delivery of Laser Scanners and Maintenance",
+    "buyer": "Scottish Police Authority",
+    "description": "Supply and Delivery of Laser Scanners including maintenance and software/software support",
+    "source": "Public Contracts Scotland",
+    "country": "Scotland",
+    "published_at": "2026-12-17T00:00:00Z",
+    "deadline": "2027-02-01T12:00:00Z",
+    "value": null,
+    "currency": null,
+    "cpv": [
+      "38296000"
+    ],
+    "status": "active",
+    "relevance": 13,
+    "matched": [
+      "software"
+    ],
+    "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC571168",
+    "fetched_at": "2026-12-22T13:47:49.149986Z"
   },
   {
     "key": "Public Contracts Scotland:rls-2-DEC570819",
@@ -7209,7 +7843,7 @@
       "cloud"
     ],
     "url": "https://www.publiccontractsscotland.gov.uk/search/show/search_view.aspx?ID=DEC570819",
-    "fetched_at": "2026-12-22T01:16:09.235968Z"
+    "fetched_at": "2026-12-22T13:48:03.323943Z"
   },
   {
     "key": "Public Contracts Scotland:rls-7-NOV569612",
